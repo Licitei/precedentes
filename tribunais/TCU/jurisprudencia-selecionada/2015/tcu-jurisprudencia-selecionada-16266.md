@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-16266
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-16266`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-16266`
+- **Número do acórdão:** 2158
+- **Ano do acórdão:** 2015
+- **Colegiado:** Plenário
+- **Área:** Responsabilidade
+- **Tema:** Licitação
+- **Subtema:** Projeto básico
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-16266) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A realização de licitação, a assinatura de contrato e o início de obras com adoção de projeto básico deficiente, sem os elementos exigidos em lei, por si só, caracterizam irregularidade grave passível de aplicação de multa aos responsáveis.

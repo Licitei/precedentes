@@ -61,3 +61,9 @@ A PGERO é distinta do TJRO, do TCERO e das Procuradorias de outros entes. O enu
 - SHA-256 do texto jurídico normalizado (idêntico nas duas): `e86f544d6af6469b4a699588b0e4929d75a29a92ac32ad07294c1a91db5ffb11`
 
 Não se infere vigência, vinculação ou completude. Somente Markdown é público; capturas permanecem privadas.
+
+## Ato de edição da série
+
+A Portaria PGE nº 348, de 1º de agosto de 2024, editou as orientações de seu Anexo Único e revogou a Portaria nº 346/2024. O art. 1º apresenta as orientações como posição do Procurador-Geral, de observância facultativa pelos procuradores estaduais. Pelo art. 2º, a manifestação que aplica a orientação dispensa aprovação no gabinete. Quando a orientação deixa de ser aplicada, a manifestação deve seguir ao gabinete com indicação dos atos normativos ou julgados que fundamentam a decisão. [Portaria nº 348/2024 compilada](https://pge.ro.gov.br/wp-content/uploads/2026/02/Portaria-no-348-de-01-de-agosto-de-2024.pdf)
+
+O cabeçalho da compilação indica alterações pelas Portarias nº 111, 246 e 642 de 2025 e nº 62 de 2026. A compilação documenta esse recorte. Alterações posteriores são acompanhadas nas fichas da série conforme a fonte de cada orientação.

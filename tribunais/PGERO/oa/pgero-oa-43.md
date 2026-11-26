@@ -18,3 +18,7 @@ Orientação Administrativa 43 I – A dispensa de ressarcimento ao erário deco
 Texto do bloco da orientação no catálogo HTML oficial, com espaços e quebras normalizados. Entidades HTML foram decodificadas pelo parser. O vínculo FONACON e outros atos apenas citados aparecem com o rótulo visível na página, inclusive identificadores numéricos de anexo quando publicados assim; esses atos não receberam identificador próprio neste lote e não foram atribuídos à PGERO. Não houve PDF nem OCR nesta série. A nota de revogação, quando impressa no catálogo, permanece atribuída. A presença no catálogo não confirma vigência atual, força vinculante ou exaustividade da série.
 
 [Índice da série](README.md) · [Índice da PGERO](../README.md)
+
+## Referência relacionada
+
+O catálogo cita a [Súmula AGU nº 34](../../AGU/sum/agu-sum-34.md). A referência ao Parecer nº 00004/2026/CNASP/CGU/AGU aparece associada ao identificador 70273786. O endereço publicado para esse identificador contém apenas o número como domínio e o inteiro teor segue por localizar.

@@ -1,0 +1,225 @@
+# Decisões monocráticas do TCM-BA
+
+- [Processo 11700e26](tcmba-dm-11700e26.md) · Superintendência de Trânsito de Salvador (Transalvador).
+- [Processo 21446e24](tcmba-dm-21446e24.md) · Carinhanha.
+- [Processo 10568e26](tcmba-dm-10568e26.md) · Alagoinhas.
+- [Processo 13342e26](tcmba-dm-13342e26.md) · Ribeira do Pombal.
+- [Processo 13486e26](tcmba-dm-13486e26.md) · Camacã.
+- [Processo 33328e25](tcmba-dm-33328e25.md) · Lamarão.
+- [Processo 31482e25](tcmba-dm-31482e25.md) · Coronel João Sá.
+- [Processo 10710e26](tcmba-dm-10710e26.md) · Itapetinga.
+- [Processo 13053e26](tcmba-dm-13053e26.md) · Santa Cruz Cabrália.
+- [Processo 12448e26](tcmba-dm-12448e26.md) · Câmara Municipal de Inhambupe.
+- [Processo 11918e26](tcmba-dm-11918e26.md) · Prefeitura Municipal de Jeremoabo.
+- [Processo 12273e26](tcmba-dm-12273e26.md) · Prefeitura Municipal de Monte Santo.
+- [Processo 11922e26](tcmba-dm-11922e26.md) · Autarquia Municipal de Abastecimento de Juazeiro.
+- [Processo 12175e26](tcmba-dm-12175e26.md) · Prefeitura Municipal de Valente.
+- [Processo 12080e26](tcmba-dm-12080e26.md) · Prefeitura Municipal de Quijingue.
+- [Processo 10688e26](tcmba-dm-10688e26.md) · Prefeitura Municipal de Riachão das Neves.
+- [Processo 10426e26](tcmba-dm-10426e26.md) · Prefeitura Municipal de Ilhéus.
+- [Processo 08804e26](tcmba-dm-08804e26.md) · Prefeitura Municipal de Alagoinhas.
+- [Processo 08785e26](tcmba-dm-08785e26.md) · Prefeitura Municipal de Mata de São João.
+- [Processo 11881e26](tcmba-dm-11881e26.md) · Barra da Estiva.
+- [Processo 11913e26](tcmba-dm-11913e26.md) · Jequié.
+- [Processo 11651e26](tcmba-dm-11651e26.md) · São Felipe.
+- [Processo 11888e26](tcmba-dm-11888e26.md) · CONEP.
+- [Processo 09192e26](tcmba-dm-09192e26.md) · Apuarema.
+- [Processo 08375e26](tcmba-dm-08375e26.md) · Curaçá.
+- [Processo 10945e26](tcmba-dm-10945e26.md) · Formosa do Rio Preto.
+- [Processo 11035e26](tcmba-dm-11035e26.md) · Inhambupe.
+- [Processo 31833e25](tcmba-dm-31833e25.md) · Camaçari.
+- [Processo 31982e25](tcmba-dm-31982e25.md) · Canarana.
+- [Processo 06916e26](tcmba-dm-06916e26.md) · Santo Estêvão.
+- [Processo 05974e26](tcmba-dm-05974e26.md) · Santo Estêvão.
+- [Processo 10898e26](tcmba-dm-10898e26.md) · Casa Nova.
+- [Processo 11146e26](tcmba-dm-11146e26.md) · Barreiras.
+- [Processo 08614e26](tcmba-dm-08614e26.md) · Morro do Chapéu. Suspensão de pregão.
+- [Processo 10633e26](tcmba-dm-10633e26.md) · Abaré.
+- [Processo 09086e26](tcmba-dm-09086e26.md) · Aracatu.
+- [Processo 07751e26](tcmba-dm-07751e26.md) · Bom Jesus da Serra.
+- [Processo 34445e25](tcmba-dm-34445e25.md) · Pindobaçu.
+- [Processo 10644e26](tcmba-dm-10644e26.md) · Camaçari.
+- [Processo 10804e26](tcmba-dm-10804e26.md) · Lauro de Freitas.
+- [Processo 10947e26](tcmba-dm-10947e26.md) · Lauro de Freitas.
+- [Processo 07505e26](tcmba-dm-07505e26.md) · Fundação Hospitalar de Feira de Santana.
+- [Processo 06626e26](tcmba-dm-06626e26.md) · Prefeitura Municipal de Madre de Deus.
+- [Processo 06051e26](tcmba-dm-06051e26.md) · Prefeitura Municipal de Pojuca.
+- [Processo 31367e25](tcmba-dm-31367e25.md) · Prefeitura Municipal de Ilhéus.
+- [Processo 30691e25](tcmba-dm-30691e25.md) · Prefeitura Municipal de Riachão das Neves.
+- [Processo 10629e26](tcmba-dm-10629e26.md) · Lapão.
+- [Processo 10583e26](tcmba-dm-10583e26.md) · Eunápolis.
+- [Processo 02867e26](tcmba-dm-02867e26.md) · Boa Vista do Tupim. Publicações em rede social institucional.
+- [Processo 09812e26](tcmba-dm-09812e26.md) · Serrinha.
+- [Processo 09223e26](tcmba-dm-09223e26.md) · Monte Santo.
+- [Processo 07754e26](tcmba-dm-07754e26.md) · Jacobina.
+- [Processo 30216e25](tcmba-dm-30216e25.md) · Ituberá.
+- [Processo 06681e26](tcmba-dm-06681e26.md) · Salvador.
+- [Processo 05156e26](tcmba-dm-05156e26.md) · Mulungu do Morro.
+- [Processo 00495e26](tcmba-dm-00495e26.md) · Mucuri.
+- [Processo 10383e26](tcmba-dm-10383e26.md) · Cafarnaum.
+- [Processo 10251e26](tcmba-dm-10251e26.md) · Caetanos.
+- [Processo 10415e26](tcmba-dm-10415e26.md) · Itaberaba.
+- [Processo 05909e26](tcmba-dm-05909e26.md) · Riachão das Neves. Revogação de cautelar sobre credenciamento.
+- [Processo 08366e26](tcmba-dm-08366e26.md) · Ilhéus.
+- [Processo 07477e26](tcmba-dm-07477e26.md) · Riachão das Neves.
+- [Processo 07640e26](tcmba-dm-07640e26.md) · Paulo Afonso.
+- [Processo 06342e26](tcmba-dm-06342e26.md) · Maracás.
+- [Processo 07778e26](tcmba-dm-07778e26.md) · Conceição do Coité.
+- [Processo 08396e26](tcmba-dm-08396e26.md) · Caraíbas.
+- [Processo 07369e26](tcmba-dm-07369e26.md) · Santaluz.
+- [Processo 04715e26](tcmba-dm-04715e26.md) · Ibicoara.
+- [Processo 00996e26](tcmba-dm-00996e26.md) · Consórcio do Velho Chico.
+- [Processo 00995e26](tcmba-dm-00995e26.md) · Consórcio do Velho Chico.
+- [Processo 21966e25](tcmba-dm-21966e25.md) · Jeremoabo.
+- [Processo 30987e25](tcmba-dm-30987e25.md) · Ilhéus.
+- [Processo 06489e26](tcmba-dm-06489e26.md) · Buritirama.
+- [Processo 05170e26](tcmba-dm-05170e26.md) · Salvador.
+- [Processo 01889e26](tcmba-dm-01889e26.md) · Cristópolis.
+- [Processo 02171e26](tcmba-dm-02171e26.md) · Luís Eduardo Magalhães.
+- [Processo 08808e26](tcmba-dm-08808e26.md) · Belmonte.
+- [Processo 02837e26](tcmba-dm-02837e26.md) · Ibicoara.
+- [Processo 04549e26](tcmba-dm-04549e26.md) · Madre de Deus.
+- [Processo 08601e26](tcmba-dm-08601e26.md) · Juazeiro.
+- [Processo 08648e26](tcmba-dm-08648e26.md) · Água Fria.
+- [Processo 08136e26](tcmba-dm-08136e26.md) · Santa Maria da Vitória.
+- [Processo 04253e26](tcmba-dm-04253e26.md) · Tapiramutá.
+- [Processo 34956e25](tcmba-dm-34956e25.md) · Licínio de Almeida.
+- [Processo 08411e26](tcmba-dm-08411e26.md) · Ibipitanga. Operação de crédito autorizada por lei municipal.
+- [Processo 08391e26](tcmba-dm-08391e26.md) · Rafael Jambeiro. Pregão para aquisição de kits escolares.
+- [Processo 08422e26](tcmba-dm-08422e26.md) · Tapiramutá. Pregão para aquisição de oxigênio medicinal.
+- [Processo 08429e26](tcmba-dm-08429e26.md) · Juazeiro. Diligência sobre contrato para feira de saúde.
+- [Processo 24828e25](tcmba-dm-24828e25.md) · Aplicação de receitas de royalties em Itapitanga.
+- [Processo 22612e25](tcmba-dm-22612e25.md) · Prefeitura Municipal de Entre Rios.
+- [Processo 24483e25](tcmba-dm-24483e25.md) · Prefeitura Municipal de Teixeira de Freitas.
+- [Processo 15378e25](tcmba-dm-15378e25.md) · Câmara Municipal de Maracás.
+- [Processo 19182e25](tcmba-dm-19182e25.md) · Prefeitura Municipal de Coronel João Sá.
+- [Processo 22695e25](tcmba-dm-22695e25.md) · Guanambi.
+- [Processo 24293e25](tcmba-dm-24293e25.md) · Aiquara.
+- [Processo 20109e25](tcmba-dm-20109e25.md) · Credenciamento para assistência oftalmológica em Brumado.
+- [Processo 24116e25](tcmba-dm-24116e25.md) · Retirolândia.
+- [Processo 23249e25](tcmba-dm-23249e25.md) · Brumado.
+- [Processo 22098e25](tcmba-dm-22098e25.md) · Brumado.
+- [Processo 14977e25](tcmba-dm-14977e25.md) · Santa Terezinha.
+- [Processo 14970e25](tcmba-dm-14970e25.md) · Mortugaba.
+- [Processo 23969e25](tcmba-dm-23969e25.md) · Pregão de medicamentos em Livramento de Nossa Senhora.
+- [Processo 23930e25](tcmba-dm-23930e25.md) · Santo Antônio de Jesus.
+- [Processo 25733e25](tcmba-dm-25733e25.md) · Riachão das Neves.
+- [Processo 25552e25](tcmba-dm-25552e25.md) · Potiraguá.
+- [Processo 18538e25](tcmba-dm-18538e25.md) · Renovação de contrato de limpeza pública em Queimadas.
+- [Processo 30935e25](tcmba-dm-30935e25.md) · Vera Cruz.
+- [Processo 30752e25](tcmba-dm-30752e25.md) · Seabra.
+- [Processo 27706e25](tcmba-dm-27706e25.md) · Salvador.
+- [Processo 28750e25](tcmba-dm-28750e25.md) · João Dourado.
+- [Processo 28539e25](tcmba-dm-28539e25.md) · João Dourado.
+- [Processo 28537e25](tcmba-dm-28537e25.md) · João Dourado.
+- [Processo 27126e25](tcmba-dm-27126e25.md) · João Dourado.
+- [Processo 30785e25](tcmba-dm-30785e25.md) · Retirolândia.
+- [Processo 24743e25](tcmba-dm-24743e25.md) · João Dourado.
+- [Processo 27119e25](tcmba-dm-27119e25.md) · João Dourado.
+- [Processo 30529e25](tcmba-dm-30529e25.md) · Vera Cruz.
+- [Processo 29781e25](tcmba-dm-29781e25.md) · Caravelas.
+- [Processo 24910e25](tcmba-dm-24910e25.md) · Correntina.
+- [Processo 21322e25](tcmba-dm-21322e25.md) · Ipirá.
+- [Processo 28819e25](tcmba-dm-28819e25.md) · Garantia de proposta por lote em Remanso.
+- [Processo 29018e25](tcmba-dm-29018e25.md) · Rafael Jambeiro.
+- [Processo 29972e25](tcmba-dm-29972e25.md) · Itamari.
+- [Processo 30340e25](tcmba-dm-30340e25.md) · Heliópolis.
+- [Processo 15838e25](tcmba-dm-15838e25.md) · Prefeitura Municipal de Mundo Novo.
+- [Processo 24784e25](tcmba-dm-24784e25.md) · João Dourado.
+- [Processo 24811e25](tcmba-dm-24811e25.md) · João Dourado.
+- [Processo 24773e25](tcmba-dm-24773e25.md) · João Dourado.
+- [Processo 14931e25](tcmba-dm-14931e25.md) · Conde.
+- [Processo 29866e25](tcmba-dm-29866e25.md) · Presidente Tancredo Neves.
+- [Processo 30022e25](tcmba-dm-30022e25.md) · Barra do Mendes.
+- [Processo 22103e25](tcmba-dm-22103e25.md) · Luís Eduardo Magalhães.
+- [Processo 21002e25](tcmba-dm-21002e25.md) · Serrolândia.
+- [Processo 29707e25](tcmba-dm-29707e25.md) · Publicações em perfil pessoal do prefeito de Santo Amaro.
+- [Processo 22606e25](tcmba-dm-22606e25.md) · Jandaíra.
+- [Processo 29672e25](tcmba-dm-29672e25.md) · Barra do Mendes.
+- [Processo 23188e25](tcmba-dm-23188e25.md) · Itapitanga.
+- [Processo 25098e25](tcmba-dm-25098e25.md) · Piripá.
+- [Processo 20210e25](tcmba-dm-20210e25.md) · Correntina, suspensão do Pregão Eletrônico nº 026/2025.
+- [Processo 30860e25](tcmba-dm-30860e25.md) · Prefeitura e Câmara Municipal de Inhambupe.
+- [Processo 30933e25](tcmba-dm-30933e25.md) · SAAE de Juazeiro.
+- [Processo 31147e25](tcmba-dm-31147e25.md) · Prefeitura Municipal de Macarani.
+- [Processo 25434e25](tcmba-dm-25434e25.md) · Prefeitura Municipal de Barra do Choça.
+- [Processo 32298e25](tcmba-dm-32298e25.md) · Prefeitura Municipal de Luís Eduardo Magalhães.
+- [Processo 31625e25](tcmba-dm-31625e25.md) · Caturama.
+- [Processo 31798e25](tcmba-dm-31798e25.md) · Acajutiba.
+- [Processo 32112e25](tcmba-dm-32112e25.md) · Baianópolis.
+- [Processo 31710e25](tcmba-dm-31710e25.md) · Rio de Contas.
+- [Processo 30382e25](tcmba-dm-30382e25.md) · Mutuípe.
+- [Processo 31097e25](tcmba-dm-31097e25.md) · Prefeitura Municipal de São Felipe.
+- [Processo 25405e25](tcmba-dm-25405e25.md) · Prefeitura Municipal de Correntina.
+- [Processo 31654e25](tcmba-dm-31654e25.md) · Prefeitura Municipal de Piritiba.
+- [Processo 32033e25](tcmba-dm-32033e25.md) · Prefeitura e Câmara Municipal de Capim Grosso.
+- [Processo 19370e25](tcmba-dm-19370e25.md) · Pregão de materiais de expediente em Serra do Ramalho.
+- [Processo 26118e25](tcmba-dm-26118e25.md) · Cautelar sobre pregão em Cabaceiras do Paraguaçu.
+- [Processo 26967e25](tcmba-dm-26967e25.md) · Ordem cronológica de pagamentos em Mucuri.
+- [Processo 31530e25](tcmba-dm-31530e25.md) · Taperoá. Perda de objeto da cautelar sobre o piso da enfermagem.
+- [Processo 30164e25](tcmba-dm-30164e25.md) · Teixeira de Freitas. Admissibilidade e apensamento de denúncia sobre concurso público.
+- [Processo 23674e25](tcmba-dm-23674e25.md) · Jaguarari. Suspensão de pagamentos em contratação emergencial de veículos.
+- [Processo 30349e25](tcmba-dm-30349e25.md) · Caetanos. Indeferimento de cautelar sobre desclassificação por divergência no BDI.
+- [Processo 25780e25](tcmba-dm-25780e25.md) · Governador Mangabeira. Indeferimento de cautelar sobre pregão eletrônico.
+
+- [Processo 31494e25](tcmba-dm-31494e25.md) · Cautelar sobre especificações de pregão em Simões Filho.
+
+- [Processo 04403e26](tcmba-dm-04403e26.md) · Terceirização de mão de obra em Cotegipe.
+- [Processo 30041e25](tcmba-dm-30041e25.md) · Pagamentos por materiais de construção em Brejões.
+
+No processo 03559e26, de Itagibá, a Presidência tornou sem efeito a publicação do ato monocrático e do Edital nº 222/2026. O Edital nº 255/2026 notificou o gestor para se manifestar sobre o pedido cautelar em cinco dias. O dispositivo sobre o pedido cautelar segue por localizar. [Ato que tornou sem efeito a publicação, Diário nº 2.761, página 20](https://egbanet.egba.ba.gov.br/tcm/portal/edicoes/download/21509#page=20) · [Edital nº 255/2026, Diário nº 2.766, página 9](https://egbanet.egba.ba.gov.br/tcm/portal/edicoes/download/21545#page=9).
+
+- [Processo 03254e26](tcmba-dm-03254e26.md) · Curaçá.
+- [Processo 02902e26](tcmba-dm-02902e26.md) · Mansidão.
+- [Processo 02661e26](tcmba-dm-02661e26.md) · Lagoa Real.
+- [Processo 01061e26](tcmba-dm-01061e26.md) · Conceição do Coité.
+- [Processo 02517e26](tcmba-dm-02517e26.md) · Santana.
+
+- [Processo 04887e26](tcmba-dm-04887e26.md) · Construção de quadra poliesportiva em Valente.
+- [Processo 05168e26](tcmba-dm-05168e26.md) · Contratação de cartões de vale-alimentação pelo CPISBTS.
+
+- [Processo 17001e26](tcmba-dm-17001e26.md) · Riachão das Neves.
+- [Processo 16547e26](tcmba-dm-16547e26.md) · Itarantim.
+- [Processo 15272e26](tcmba-dm-15272e26.md) · Ilhéus.
+
+- [Processo 20279e26](tcmba-dm-20279e26.md) · Credenciamento de agentes de integração de estágio pelo CIVALERG.
+- [Processo 15857e26](tcmba-dm-15857e26.md) · Repasse do duodécimo à Câmara de João Dourado.
+
+- [Processo 20874e26](tcmba-dm-20874e26.md) · Consórcio de Desenvolvimento Sustentável Território Costa do Descobrimento (CONDESC).
+- [Processo 14103e26](tcmba-dm-14103e26.md) · Prefeitura Municipal de Quijingue.
+- [Processo 18585e26](tcmba-dm-18585e26.md) · Prefeitura Municipal de Nova Soure.
+- [Processo 18588e26](tcmba-dm-18588e26.md) · Prefeitura Municipal de Nova Itarana.
+
+- [Processo 14110e26](tcmba-dm-14110e26.md) · Contratações temporárias em Prado.
+
+- [Processo 26617e26](tcmba-dm-26617e26.md) · Prefeitura de Barra do Mendes.
+- [Processo 25416e26](tcmba-dm-25416e26.md) · Prefeitura de Pé de Serra.
+- [Processo 27192e26](tcmba-dm-27192e26.md) · Câmara Municipal de Santaluz.
+
+- [Processo 14096e26](tcmba-dm-14096e26.md) · Contratações temporárias em Guanambi.
+- [Processo 27073e26](tcmba-dm-27073e26.md) · Suspensão do lote de pregão em Tucano.
+
+- [Processo 26620e26](tcmba-dm-26620e26.md) · Tanquinho.
+- [Processo 26625e26](tcmba-dm-26625e26.md) · Tanquinho.
+- [Processo 26622e26](tcmba-dm-26622e26.md) · Tanquinho.
+
+- [Processo 27426e26](tcmba-dm-27426e26.md) · Teofilândia.
+- [Processo 26100e26](tcmba-dm-26100e26.md) · Palmeiras.
+- [Processo 27322e26](tcmba-dm-27322e26.md) · Canudos.
+
+- [Processo 26357e26](tcmba-dm-26357e26.md) · Prefeitura Municipal de Candeias.
+- [Processo 14836e26](tcmba-dm-14836e26.md) · Superintendência Municipal de Trânsito de Feira de Santana.
+- [Processo 17183e26](tcmba-dm-17183e26.md) · Prefeitura Municipal de Itamaraju.
+
+- [Processo 24979e26](tcmba-dm-24979e26.md) · Várzea Nova.
+- [Processo 26610e26](tcmba-dm-26610e26.md) · Tanquinho.
+- [Processo 27076e26](tcmba-dm-27076e26.md) · Antas.
+
+- [Processo 22816e26](tcmba-dm-22816e26.md) · Registro de preços para materiais de pintura e expediente em Salvador.
+
+- [Processo 26496e26](tcmba-dm-26496e26.md) · Cautelar sobre a contratação de sistema de gestão educacional em Candeias.
+
+- [Processo 23139e26](tcmba-dm-23139e26.md) · Contratações temporárias em Pedro Alexandre.
+- [Processo 34796e25](tcmba-dm-34796e25.md) · Licitação para reforma de escolas em Retirolândia.
+
+- [Processo 26122e26](tcmba-dm-26122e26.md) · Cautelar sobre lote único para edição, diagramação e publicação de atos oficiais.

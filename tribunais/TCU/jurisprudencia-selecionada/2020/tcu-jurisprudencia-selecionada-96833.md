@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-96833
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-96833`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-96833`
+- **Número do acórdão:** 8549
+- **Ano do acórdão:** 2020
+- **Colegiado:** Primeira Câmara
+- **Área:** Pessoal
+- **Tema:** Pensão civil
+- **Subtema:** União estável
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-96833) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A existência de filho do instituidor da pensão com a alegada companheira é apenas um indício, não sendo suficiente para caracterizar a união estável e habilitar a companheira como beneficiária da pensão.

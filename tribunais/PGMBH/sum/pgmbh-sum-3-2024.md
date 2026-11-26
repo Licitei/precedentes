@@ -4,7 +4,7 @@
 - **Espécie:** Súmula
 - **Número:** 03/2024
 - **Identificador:** `pgmbh-sum-3-2024`
-- **Situação na fonte:** A página Súmulas não atribui situação. A entrada 03/2024 reúne dois vínculos: “Súmula” (este ato) e “Parecer Jurídico AJU-OBI nº 037/2024” (documento correlato, sem ID nesta integração).
+- **Situação na fonte:** A página Súmulas não atribui situação. A entrada 03/2024 reúne dois vínculos: “Súmula” (este ato) e “Parecer Jurídico AJU-OBI nº 037/2024” (documento correlato).
 - **Data indicada no documento:** 20/08/2024 (fecho “Belo Horizonte, 20 de agosto de 2024”).
 - **Título no registro do DOM:** `SÚMULA Nº 03/2024`
 - **Página de origem:** [Súmulas — PGM/BH](https://prefeitura.pbh.gov.br/procuradoria/sumulas)
@@ -14,7 +14,7 @@
 - **Capturas do ato:** duas respostas HTTP 200 em 19/11/2026; 6759 bytes cada; SHA-256 `9ce1c884948d0154db4a23b3c307b1aaf612c82a87b07bacd593b62a2a6f6f80`; dual-match=sim.
 - **Captura da página:** duas respostas HTTP 200 em 19/11/2026; 86182 bytes cada; SHA-256 `b5de1afede734d633881336b4227455992426dc57dcd61a9b4ac17b2dc539973`; dual-match=sim.
 - **Camada textual:** HTML oficial do DOM-BH; entidades decodificadas; nenhuma correção, paráfrase ou renumeração.
-- **Documento correlato na mesma entrada:** [Parecer Jurídico AJU-OBI nº 037/2024](https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/procuradoria/2024/parecer-juridico-aju-obi-no-037-2024-contratacao-direta-por-dispensa-de-licitacao-em-razao-do-valor-manutencao-de-elevadores-do-bh-resolve-lei-no-14.133-2021.pdf) — 36 páginas; duas capturas HTTP 200 em 19/11/2026, 570694 bytes cada, SHA-256 `8389339bf24a5c8a8f0941992239ee3971ae3ab4bdfe41540d530e1ce2f17aee`; não recebe ID nesta integração por ser peça de apoio da entrada 03/2024.
+- **Documento correlato na mesma entrada:** [Parecer Jurídico AJU-OBI nº 037/2024](https://prefeitura.pbh.gov.br/sites/default/files/estrutura-de-governo/procuradoria/2024/parecer-juridico-aju-obi-no-037-2024-contratacao-direta-por-dispensa-de-licitacao-em-razao-do-valor-manutencao-de-elevadores-do-bh-resolve-lei-no-14.133-2021.pdf) — 36 páginas; duas capturas HTTP 200 em 19/11/2026, 570694 bytes cada, SHA-256 `8389339bf24a5c8a8f0941992239ee3971ae3ab4bdfe41540d530e1ce2f17aee`; possui [ficha própria](../parecer-ref/pgmbh-parecer-aju-obi-37-2024.md).
 
 ## Texto documental
 

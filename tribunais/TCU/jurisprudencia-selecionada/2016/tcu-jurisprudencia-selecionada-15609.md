@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-15609
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-15609`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-15609`
+- **Número do acórdão:** 8800
+- **Ano do acórdão:** 2016
+- **Colegiado:** Segunda Câmara
+- **Área:** Convênio
+- **Tema:** Execução financeira
+- **Subtema:** Nexo de causalidade
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-15609) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A congruência entre a movimentação bancária e os comprovantes de despesas é elemento crucial para o estabelecimento do nexo de causalidade entre as despesas realizadas e os recursos transferidos, indispensável para a aprovação das contas.

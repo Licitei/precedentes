@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-18261
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-18261`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-18261`
+- **Número do acórdão:** 2749
+- **Ano do acórdão:** 2011
+- **Colegiado:** Plenário
+- **Área:** Licitação
+- **Tema:** Edital de licitação
+- **Subtema:** Preço
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-18261) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A cobrança pelo fornecimento de edital deve estar limitada ao montante necessário para cobrir o custo efetivo da reprodução gráfica fornecida.

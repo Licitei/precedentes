@@ -1,0 +1,14 @@
+# TCU · Boletim de Jurisprudência 304/2020 · BOLETIM-JURISPRUDENCIA-7144-7
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado do Boletim de Jurisprudência
+- **Identificador:** `tcu-boletim-jurisprudencia-7144-7`
+- **Registro na fonte:** `BOLETIM-JURISPRUDENCIA-7144-7`
+- **Edição:** Boletim de Jurisprudência 304/2020
+- **Julgado no boletim:** Acórdão 765/2020 Plenário (Representação, Relator Ministro-Substituto Augusto Sherman)
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [CSV oficial do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/boletim-jurisprudencia/boletim-jurisprudencia.csv)
+
+## Enunciado disponibilizado pela fonte
+
+O TCU não detém competência para fiscalizar a aplicação de recursos de compensação ambiental indireta (art. 36 da Lei 9.985/2000 c/c art. 14-A da Lei 11.516/2007, acrescido pela Lei 13.668/2018) recolhidos por empresas estatais da União a órgãos ambientais de outra esfera de governo.

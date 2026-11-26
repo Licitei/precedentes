@@ -1,6 +1,8 @@
 # CNPG/COPEVID — enunciados reproduzidos pelo MPPR
 
-Cinquenta e sete enunciados da Comissão Permanente de Promotores da Violência Doméstica do Brasil (COPEVID), no âmbito do GNDH/CNPG, e um enunciado conjunto do GNDH (COPEDUC, COPEI, COPEDH e COPEVID), reproduzidos na [página institucional do MPPR](https://site.mppr.mp.br/direito/Pagina/Enunciados).
+**82 registros: 81 enunciados COPEVID e um conjunto GNDH.**
+
+O lote inicial contém cinquenta e sete enunciados da Comissão Permanente de Promotores da Violência Doméstica do Brasil (COPEVID), no âmbito do GNDH/CNPG, e um enunciado conjunto do GNDH (COPEDUC, COPEI, COPEDH e COPEVID), reproduzidos na [página institucional do MPPR](https://site.mppr.mp.br/direito/Pagina/Enunciados).
 
 Duas capturas HTTP 200 em 2026-11-04: 86034 e 86034 bytes; SHA-256 `d3e0f839b63fe934847ca372e73b6dd6d2660dbfa70f7bdda52547dcc6382ea6` e `432cda8ce1db23a8f98bf649509971747fc26726fb7b2ea8d42a5c25e32a4be0`. O bloco textual principal é idêntico nas duas capturas. O MPPR é hospedeiro da reprodução; não é tratado como emissor. Esta série é distinta da FONAVID e da série GNCCRIM já publicada em `en-gnccrim/`.
 
@@ -66,3 +68,34 @@ Duas capturas HTTP 200 em 2026-11-04: 86034 e 86034 bytes; SHA-256 `d3e0f839b63f
 | Conjunto 01/2018 | 01/2018 | [Enunciado conjunto](cnpg-en-gndh-conjunto-1-2018.md) |
 
 A página não informa cancelamentos, redações posteriores nem situação jurídica atual por verbete. Ausência de número na página não foi inventada. Não houve PDF ou OCR neste lote. Vigência, efeito vinculante e exaustividade histórica não foram inferidos.
+
+## Ampliação em 25/11/2026 — números 58–81
+
+A [página atual do MPPR](https://site.mppr.mp.br/direito/Pagina/Textos-de-ApoioEnunciados) publica 24 identidades adicionais, 58–81, com códigos de 2022, 2023, 2024 e 2026. Os corpos dos 24 itens coincidem integralmente nas duas coletas HTTP 200; o nº 61 está repetido de forma idêntica no HTML e gera um único registro. Notas de aprovação só são atribuídas quando presentes. O nº 58 declara a revogação do nº 20 aprovado em 2015; o registro histórico foi preservado. O nº 64 imprime “Lei 11.304/06”, sem correção editorial. O nº 68 termina sem ponto. Os nºs 73–81 conservam os prefixos “1)”–“9)” da reprodução. Não se declara completude histórica ou vigência.
+
+| Número | Código na fonte | Registro |
+| --- | --- | --- |
+| 58 | 20/2022 | [Enunciado 58](cnpg-en-copevid-58.md) |
+| 59 | 21/2022 | [Enunciado 59](cnpg-en-copevid-59.md) |
+| 60 | 01/2023 | [Enunciado 60](cnpg-en-copevid-60.md) |
+| 61 | 02/2023 | [Enunciado 61](cnpg-en-copevid-61.md) |
+| 62 | 03/2023 | [Enunciado 62](cnpg-en-copevid-62.md) |
+| 63 | 04/2023 | [Enunciado 63](cnpg-en-copevid-63.md) |
+| 64 | 05/2023 | [Enunciado 64](cnpg-en-copevid-64.md) |
+| 65 | 06/2023 | [Enunciado 65](cnpg-en-copevid-65.md) |
+| 66 | 07/2023 | [Enunciado 66](cnpg-en-copevid-66.md) |
+| 67 | 08/2023 | [Enunciado 67](cnpg-en-copevid-67.md) |
+| 68 | 01/2024 | [Enunciado 68](cnpg-en-copevid-68.md) |
+| 69 | 02/2024 | [Enunciado 69](cnpg-en-copevid-69.md) |
+| 70 | 03/2024 | [Enunciado 70](cnpg-en-copevid-70.md) |
+| 71 | 04/2024 | [Enunciado 71](cnpg-en-copevid-71.md) |
+| 72 | 05/2024 | [Enunciado 72](cnpg-en-copevid-72.md) |
+| 73 | 01/2026 | [Enunciado 73](cnpg-en-copevid-73.md) |
+| 74 | 02/2026 | [Enunciado 74](cnpg-en-copevid-74.md) |
+| 75 | 03/2026 | [Enunciado 75](cnpg-en-copevid-75.md) |
+| 76 | 04/2026 | [Enunciado 76](cnpg-en-copevid-76.md) |
+| 77 | 05/2026 | [Enunciado 77](cnpg-en-copevid-77.md) |
+| 78 | 06/2026 | [Enunciado 78](cnpg-en-copevid-78.md) |
+| 79 | 07/2026 | [Enunciado 79](cnpg-en-copevid-79.md) |
+| 80 | 08/2026 | [Enunciado 80](cnpg-en-copevid-80.md) |
+| 81 | 09/2026 | [Enunciado 81](cnpg-en-copevid-81.md) |

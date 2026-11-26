@@ -1,9 +1,10 @@
 # STJ
 
-Superior Tribunal de Justiça. **3.705 registros.**
+Superior Tribunal de Justiça. **3.738 registros.**
 
 | Espécie | Registros |
 | --- | ---: |
+| [Julgado citado em boletim oficial](julgados-em-boletins/) | 33 |
 | [Enunciados científicos do 1º Congresso da Primeira Instância](en-congresso-primeira-i/) | 257 |
 | [Enunciados científicos do 2º Congresso da Primeira Instância](en-congresso-primeira-ii/) | 148 |
 | [Enunciados científicos — 2º Congresso STJ da Segunda Instância Federal e Estadual](en-congresso-segunda-ii/) | 126 |

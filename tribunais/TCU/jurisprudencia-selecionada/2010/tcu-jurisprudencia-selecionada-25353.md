@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-25353
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-25353`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-25353`
+- **Número do acórdão:** 759
+- **Ano do acórdão:** 2010
+- **Colegiado:** Segunda Câmara
+- **Área:** Direito Processual
+- **Tema:** Tomada de contas especial
+- **Subtema:** Intempestividade
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-25353) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A notificação de gestor sobre irregularidades ocorridas em convênio mais de doze anos após o término de sua vigência estreita a possibilidade de apresentação de justificativas baseadas em documentos consistentes, restringindo o direito do responsável ao contraditório e à ampla defesa.

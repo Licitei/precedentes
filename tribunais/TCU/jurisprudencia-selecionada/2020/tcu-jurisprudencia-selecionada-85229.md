@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-85229
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-85229`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-85229`
+- **Número do acórdão:** 842
+- **Ano do acórdão:** 2020
+- **Colegiado:** Primeira Câmara
+- **Área:** Pessoal
+- **Tema:** Aposentadoria
+- **Subtema:** Anistia
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-85229) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+São irregulares a reintegração e a aposentação de servidores anistiados com base na Lei 8.878/1994, oriundos de empresas públicas extintas, com transposição do regime de trabalho, de celetista para estatutário.

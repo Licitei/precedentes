@@ -11,6 +11,7 @@
 - **Fonte:** [PGE/MS — Consultoria Jurídica](https://www.pge.ms.gov.br/consultoria-juridica/)
 - **Fonte documental:** [https://www.pge.ms.gov.br/wp-content/uploads/2024/07/1.-Parecer-Ref-PAA-003-2021-DEC-GAB-121-2021.pdf](https://www.pge.ms.gov.br/wp-content/uploads/2024/07/1.-Parecer-Ref-PAA-003-2021-DEC-GAB-121-2021.pdf)
 - **Páginas do PDF:** 32; camada textual extraída (pdftotext)
+- **Segunda entrada no catálogo:** [PDF sobre aquisição de medicamentos em demandas judiciais](https://www.pge.ms.gov.br/wp-content/uploads/2025/09/Parecer-Referencial-PAA-003-2021-DEC-GAB-121-2021-Aquisicao-de-medicamentos-demandas-judiciais.pdf), com o mesmo SHA-256 da captura abaixo.
 - **Capturas:** HTTP 200 em 04/11/2026; 1364358 bytes; SHA-256 `c57921aef07fddda2fec6d95bd1d70577d112a0d87f0abca3d20aff860571555`
 - **Captura do catálogo:** HTTP 200; 722442 bytes; SHA-256 `801e54cb941b7c227c14fbc70b04f58d1d3c9c001968b459a819b887a59d3a04`
 - **Estado da revisão:** Proposta parcial. O Opus 5.5 não certificou a integralidade deste registro; trechos retidos abaixo não são texto jurídico transcrito.

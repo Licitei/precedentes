@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-17184
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-17184`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-17184`
+- **Número do acórdão:** 601
+- **Ano do acórdão:** 2013
+- **Colegiado:** Plenário
+- **Área:** Responsabilidade
+- **Tema:** SUS
+- **Subtema:** Fundo Municipal de Saúde
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-17184) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A gestão dos recursos do Fundo Municipal de Saúde é de responsabilidade do Secretário Municipal de Saúde, conforme preconizam os art. 198, inciso I, da Constituição da República c/c o art. 9º, inciso III, da Lei 8.080/1990.

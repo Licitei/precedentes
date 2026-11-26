@@ -1,5 +1,11 @@
 # PGESC · Pareceres Referenciais
 
+## Atos revogados identificados no catálogo
+
+- [PGE-SC nº 5/2024](pgesc-parecer-ref-central-5-2024.md) — Análise de minutas de termos de fomento e colaboração.
+- [PGE/NUAJ/SDC nº 3/2024](pgesc-parecer-ref-nuaj-sdc-3-2024.md) — Homologação de situação de emergência ou de calamidade pública.
+- [PGE/NUAJ/SAS nº 1/2024](pgesc-parecer-ref-nuaj-sas-1-2024.md) — Análise de aditivo para prorrogar a vigência de termo de fomento.
+
 **60 registros** publicados com texto integral extraído da camada textual dos PDFs oficiais (pdftotext -layout), após captura dual com SHA-256 coincidente em 04/11/2026.
 
 Exceção: `pgesc-parecer-ref-ssp-4-2024` — páginas 2–35 digitalizadas (imagens embutidas); texto por **transcrição direta** das imagens/PDF (Read), com trechos ilegíveis/comprimidos marcados; páginas 1 e 36–38 via `pdftotext -layout`.

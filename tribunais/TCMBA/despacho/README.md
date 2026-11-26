@@ -1,0 +1,183 @@
+# Despachos do TCM-BA
+
+- [Processo 11777e26](tcmba-despacho-11777e26.md) · Prefeitura Municipal de Salvador.
+- [Processo 11769e26](tcmba-despacho-11769e26.md) · Prefeitura Municipal de Salvador.
+- [Processo 13304e26](tcmba-despacho-13304e26.md) · Prefeitura Municipal de Salvador.
+- [Processo 11491e25](tcmba-despacho-11491e25.md) · Prefeitura Municipal de Campo Formoso.
+- [Processo 19679e24](tcmba-despacho-19679e24.md) · Prefeitura Municipal de Campo Formoso.
+- [Processo 03317e26, pedido 13064e26](tcmba-despacho-03317e26-13064e26.md) · São Sebastião do Passé.
+- [Processo 14380e24, pedido 11984e26](tcmba-despacho-14380e24.md) · Laje.
+- [Processo 25205e25](tcmba-despacho-25205e25.md) · Pilão Arcado.
+- [Processo 12313e26](tcmba-despacho-12313e26.md) · Eunápolis.
+- [Processo 12279e26](tcmba-despacho-12279e26.md) · Prado.
+- [Processo 11685e26](tcmba-despacho-11685e26.md) · Mirangaba.
+- [Processo 11995e26](tcmba-despacho-11995e26.md) · Pilão Arcado.
+- [Processo 13505e26](tcmba-despacho-13505e26.md) · João Dourado.
+- [Processo 34445e25](tcmba-despacho-34445e25.md) · Pindobaçu.
+- [Processo 12567e26, despacho de 07/05/2026](tcmba-despacho-12567e26-2026-05-07.md) · Cícero Dantas.
+- [Processo 12967e26](tcmba-despacho-12967e26.md) · Jaborandi.
+- [Processo 12935e26](tcmba-despacho-12935e26.md) · Cafarnaum.
+- [Processo 13009e26](tcmba-despacho-13009e26.md) · Cafarnaum.
+- [Processo 06561e26](tcmba-despacho-06561e26.md) · Porto Seguro.
+- [Processo 17990e23](tcmba-despacho-17990e23.md) · Presidente Tancredo Neves.
+- [Processo 29662e25, despacho de 27/03/2026](tcmba-despacho-29662e25-2026-03-27.md) · Jussiape.
+- [Processo 08810e26](tcmba-despacho-08810e26.md) · Camaçari.
+- [Processo 02139e24](tcmba-despacho-02139e24.md) · Antônio Gonçalves.
+- [Processo 11185e26](tcmba-despacho-11185e26.md) · Feira de Santana.
+- [Processo 12759e26](tcmba-despacho-12759e26.md) · Ruy Barbosa.
+- [Processo 12567e26](tcmba-despacho-12567e26.md) · Cícero Dantas.
+- [Processo 02171e26](tcmba-despacho-02171e26.md) · Luís Eduardo Magalhães.
+- [Processo 32150e25](tcmba-despacho-32150e25.md) · Cairu.
+- [Processo 11994e26](tcmba-despacho-11994e26.md) · Prefeitura Municipal de Tapiramutá.
+- [Processo 07201e26, despacho de 30/04/2026](tcmba-despacho-07201e26-2026-04-30.md) · Prefeitura Municipal de Conceição da Feira.
+- [Processo 07555e26](tcmba-despacho-07555e26.md) · Prefeitura Municipal de Jequié.
+- [Processo 00767e26](tcmba-despacho-00767e26.md) · Câmara Municipal de Itiruçu.
+- [Processo 12014e26](tcmba-despacho-12014e26.md) · Companhia de Desenvolvimento Urbano de Salvador (DESAL).
+- [Processo 12641e26](tcmba-despacho-12641e26.md) · Prefeitura Municipal de Quixabeira.
+- [Processo 22771e25, despacho de 29/04/2026](tcmba-despacho-22771e25-2026-04-29.md) · Maracás.
+- [Processo 12336e26](tcmba-despacho-12336e26.md) · Quijingue.
+- [Processo 01528e24](tcmba-despacho-01528e24.md) · Teixeira de Freitas.
+- [Processo 03094e23](tcmba-despacho-03094e23.md) · Cândido Sales.
+- [Processo 09125e26](tcmba-despacho-09125e26.md) · Madre de Deus.
+- [Processo 08491e26](tcmba-despacho-08491e26.md) · Cordeiros.
+- [Processo 23674e25, despacho de 28/04/2026](tcmba-despacho-23674e25-2026-04-28.md) · Jaguarari.
+- [Processo 11928e26](tcmba-despacho-11928e26.md) · Mansidão.
+- [Processo 12096e26](tcmba-despacho-12096e26.md) · Uauá.
+- [Processo 01549e26](tcmba-despacho-01549e26.md) · Prefeitura Municipal de Ubaitaba.
+- [Processo 05213e26](tcmba-despacho-05213e26.md) · Prefeitura Municipal de Camaçari.
+- [Processo 23426e24](tcmba-despacho-23426e24.md) · Câmara Municipal de Mansidão.
+- [Processo 20941e24](tcmba-despacho-20941e24.md) · Prefeitura Municipal de Morro do Chapéu.
+- [Processo 18811e20](tcmba-despacho-18811e20.md) · Prefeitura Municipal de Mirangaba.
+- [Processo 11768e26](tcmba-despacho-11768e26.md) · Prefeitura Municipal de Queimadas.
+- [Processo 11700e26](tcmba-despacho-11700e26.md) · Superintendência de Trânsito de Salvador (Transalvador).
+- [Processo 11865e26](tcmba-despacho-11865e26.md) · Prefeitura Municipal de Valença.
+- [Processo 11049e26](tcmba-despacho-11049e26.md) · Prefeitura Municipal de Mutuípe.
+- [Processo 11733e26](tcmba-despacho-11733e26.md) · Prefeitura Municipal de Salvador.
+- [Processo 03849e25](tcmba-despacho-03849e25.md) · Prefeitura Municipal de Araci.
+- [Processo 27839e25](tcmba-despacho-27839e25.md) · Câmara Municipal de Itamaraju.
+- [Processo 06898e26](tcmba-despacho-06898e26.md) · Amélia Rodrigues.
+- [Processo 11448e26](tcmba-despacho-11448e26.md) · Mansidão.
+- [Processo 05335e26](tcmba-despacho-05335e26.md) · Câmara Municipal de Paripiranga.
+- [Processo 02958e26](tcmba-despacho-02958e26.md) · Prefeitura Municipal de Terra Nova.
+- [Processo 09199e26](tcmba-despacho-09199e26.md) · Prefeitura Municipal de Eunápolis.
+- [Processo 14792e23](tcmba-despacho-14792e23.md) · Prefeitura Municipal de Juazeiro.
+- [Processo 11061e26](tcmba-despacho-11061e26.md) · Prefeitura Municipal de Ibicuí.
+- [Processo 09243e26](tcmba-despacho-09243e26.md) · Câmara Municipal de Cristópolis.
+- [Processo 09098e26](tcmba-despacho-09098e26.md) · Prefeitura Municipal de Simões Filho.
+- [Processo 11372e26](tcmba-despacho-11372e26.md) · Prefeitura Municipal de Pilão Arcado.
+- [Processo 07201e26](tcmba-despacho-07201e26.md) · Conceição da Feira. Prorrogação de prazo.
+- [Processo 06923e26](tcmba-despacho-06923e26.md) · Filadélfia.
+- [Processo 31750e25](tcmba-despacho-31750e25.md) · Serrinha.
+- [Processo 08113e26](tcmba-despacho-08113e26.md) · Candeias.
+- [Processo 07610e26](tcmba-despacho-07610e26.md) · Santo Estêvão.
+- [Processo 09102e26](tcmba-despacho-09102e26.md) · Simões Filho.
+- [Processo 08766e26](tcmba-despacho-08766e26.md) · Camamu.
+- [Processo 08575e26](tcmba-despacho-08575e26.md) · Souto Soares.
+- [Processo 09035e26](tcmba-despacho-09035e26.md) · Biritinga.
+- [Processo 08767e26](tcmba-despacho-08767e26.md) · Camamu.
+- [Processo 09229e26](tcmba-despacho-09229e26.md) · Cipó.
+- [Processo 09247e26](tcmba-despacho-09247e26.md) · Nordestina.
+- [Processo 02858e26](tcmba-despacho-02858e26.md) · Terra Nova.
+- [Processo 25937e25](tcmba-despacho-25937e25.md) · Água Fria.
+- [Processo 24899e25](tcmba-despacho-24899e25.md) · Água Fria.
+- [Processo 27458e23](tcmba-despacho-27458e23.md) · Ubaitaba.
+- [Processo 21614e22](tcmba-despacho-21614e22.md) · Piatã.
+- [Processo 23674e25, despacho de 09/04/2026](tcmba-despacho-23674e25-2026-04-09.md) · Jaguarari.
+- [Processo 00692e25](tcmba-despacho-00692e25.md) · Santaluz.
+- [Processo 02544e26](tcmba-despacho-02544e26.md) · Araci.
+- [Processo 05344e26](tcmba-despacho-05344e26.md) · Jaborandi.
+- [Processo 09184e26](tcmba-despacho-09184e26.md) · Araçás. Diligência sobre contrato de comunicação institucional.
+- [Processo 01990e26](tcmba-despacho-01990e26.md) · Biritinga. Prorrogação de prazo.
+- [Processo 09022e26](tcmba-despacho-09022e26.md) · Ibipitanga. Pedido de cópia.
+- [Processo 04954e26](tcmba-despacho-04954e26.md) · Salvador.
+- [Processo 04803e26](tcmba-despacho-04803e26.md) · Salvador.
+- [Processo 08555e26](tcmba-despacho-08555e26.md) · Cordeiros.
+- [Processo 07787e26](tcmba-despacho-07787e26.md) · Salvador.
+- [Processo 08320e26](tcmba-despacho-08320e26.md) · Ipiaú.
+- [Processo 08187e26](tcmba-despacho-08187e26.md) · Tremedal.
+- [Processo 08353e26](tcmba-despacho-08353e26.md) · Andorinha.
+- [Processo 08487e26](tcmba-despacho-08487e26.md) · Boa Vista do Tupim.
+- [Processo 12264e24](tcmba-despacho-12264e24.md) · Aracatu. Prorrogação do prazo de defesa.
+- [Processo 08363e26](tcmba-despacho-08363e26.md) · Ipiaú. Qualificação técnica em licitação de unidades habitacionais.
+- [Processo 08383e26](tcmba-despacho-08383e26.md) · Queimadas. Credenciamento de serviços médicos.
+- [Processo 08227e26](tcmba-despacho-08227e26.md) · Pedido de prorrogação de prazo em Santaluz.
+- [Processo 23674e25, despacho de 27/03/2026](tcmba-despacho-23674e25-2026-03-27.md) · Pedido no expediente 07621e26 em Jaguarari.
+- [Processo 24828e25](tcmba-despacho-24828e25.md) · Manifestação sobre pedido cautelar em Itapitanga.
+- [Processo 16125e25](tcmba-despacho-16125e25.md) · Serrinha.
+- [Processo 12944e25](tcmba-despacho-12944e25.md) · Pindobaçu.
+- [Processo 23674e25](tcmba-despacho-23674e25.md) · Jaguarari.
+- [Processo 24135e25](tcmba-despacho-24135e25.md) · Ponto Novo.
+- [Processo 23936e25](tcmba-despacho-23936e25.md) · Santa Bárbara.
+- [Processo 23938e25](tcmba-despacho-23938e25.md) · Santa Bárbara.
+- [Processo 23100e25](tcmba-despacho-23100e25.md) · Vitória da Conquista.
+- [Processo 24101e25](tcmba-despacho-24101e25.md) · Conceição do Coité.
+- [Processo 24132e25](tcmba-despacho-24132e25.md) · Mairi.
+- [Processo 23763e25](tcmba-despacho-23763e25.md) · Barro Alto.
+- [Processo 03328e22](tcmba-despacho-03328e22.md) · Camacã.
+- [Processo 23962e25](tcmba-despacho-23962e25.md) · Prefeitura Municipal de Correntina.
+- [Processo 23975e25](tcmba-despacho-23975e25.md) · Prefeitura Municipal de Juazeiro.
+- [Processo 24250e25](tcmba-despacho-24250e25.md) · Empresa Municipal de Urbanização de Vitória da Conquista.
+- [Processo 23591e25](tcmba-despacho-23591e25.md) · Câmara Municipal de Barra do Choça.
+- [Processo 22599e25](tcmba-despacho-22599e25.md) · Prefeitura Municipal de São Félix.
+- [Processo 23455e25](tcmba-despacho-23455e25.md) · Prefeitura Municipal de Miguel Calmon.
+- [Processo 23423e25](tcmba-despacho-23423e25.md) · Prorrogação do prazo de defesa do Consórcio Público do Território Litoral Norte e Agreste Baiano.
+- [Processo 23444e25](tcmba-despacho-23444e25.md) · Apuarema.
+- [Processo 24142e25](tcmba-despacho-24142e25.md) · Irecê.
+- [Processo 25376e25](tcmba-despacho-25376e25.md) · Serra do Ramalho.
+- [Processo 25252e25](tcmba-despacho-25252e25.md) · Nova Viçosa.
+- [Processo 25385e25](tcmba-despacho-25385e25.md) · Nova Viçosa.
+- [Processo 30857e25](tcmba-despacho-30857e25.md) · Prefeitura Municipal de Serra Preta.
+- [Processo 30932e25](tcmba-despacho-30932e25.md) · Câmara Municipal de Cristópolis.
+- [Processo 28439e25](tcmba-despacho-28439e25.md) · Prefeitura Municipal de Ibipeba.
+- [Processo 30163e25](tcmba-despacho-30163e25.md) · Câmara Municipal de Teixeira de Freitas.
+- [Processo 24762e25](tcmba-despacho-24762e25.md) · João Dourado.
+- [Processo 30929e25](tcmba-despacho-30929e25.md) · Andorinha.
+- [Processo 00614e24](tcmba-despacho-00614e24.md) · Pilão Arcado.
+- [Processo 21244e25](tcmba-despacho-21244e25.md) · Governador Mangabeira.
+- [Processo 00503e24](tcmba-despacho-00503e24.md) · Malhada de Pedras.
+- [Processo 04370e25](tcmba-despacho-04370e25.md) · Curaçá.
+- [Processo 23246e25](tcmba-despacho-23246e25.md) · Jeremoabo.
+- [Processo 21959e25](tcmba-despacho-21959e25.md) · Jeremoabo.
+- [Processo 25879e25](tcmba-despacho-25879e25.md) · Lençóis.
+- [Processo 23448e25](tcmba-despacho-23448e25.md) · Conceição do Coité.
+- [Processo 23602e25](tcmba-despacho-23602e25.md) · Aramari.
+- [Processo 07334e25](tcmba-despacho-07334e25.md) · Amargosa.
+- [Processo 16732e25](tcmba-despacho-16732e25.md) · Catolândia.
+- [Processo 24983e25](tcmba-despacho-24983e25.md) · Filadélfia.
+- [Processo 30997e23](tcmba-despacho-30997e23.md) · Ipirá.
+- [Processo 19201e25](tcmba-despacho-19201e25.md) · Camaçari.
+- [Processo 30212e25](tcmba-despacho-30212e25.md) · Candeias.
+- [Processo 30349e25](tcmba-despacho-30349e25.md) · Caetanos.
+- [Processo 30205e25](tcmba-despacho-30205e25.md) · Consórcio Público de Desenvolvimento Sustentável do Extremo Sul da Bahia.
+- [Processo 29749e25](tcmba-despacho-29749e25.md) · Prefeitura Municipal de Itamaraju.
+- [Processo 25590e25](tcmba-despacho-25590e25.md) · Prefeitura Municipal de Porto Seguro.
+- [Processo 26174e25](tcmba-despacho-26174e25.md) · Prefeitura Municipal de Governador Mangabeira.
+- [Processo 00014-25](tcmba-despacho-00014-25.md) · Prefeitura Municipal de Barra do Choça.
+- [Processo 25483e25](tcmba-despacho-25483e25.md) · Prefeitura Municipal de Sento Sé.
+- [Processo 27706e25](tcmba-despacho-27706e25.md) · Prefeitura Municipal de Salvador.
+- [Processo 30139e25](tcmba-despacho-30139e25.md) · Consórcio Intermunicipal do Mosaico das APAs do Baixo Sul (CIAPRA).
+- [Processo 29521e25](tcmba-despacho-29521e25.md) · Prefeitura Municipal de Mata de São João.
+- [Processo 28555e25](tcmba-despacho-28555e25.md) · Apuarema.
+- [Processo 29714e25](tcmba-despacho-29714e25.md) · Maraú.
+- [Processo 29258e25](tcmba-despacho-29258e25.md) · Brejões.
+- [Processo 25243e25](tcmba-despacho-25243e25.md) · Maragogipe.
+- [Processo 18458e21](tcmba-despacho-18458e21.md) · Candeias.
+- [Processo 29725e25](tcmba-despacho-29725e25.md) · Luís Eduardo Magalhães.
+- [Processo 29662e25](tcmba-despacho-29662e25.md) · Jussiape.
+- [Processo 02604e18](tcmba-despacho-02604e18.md) · Urandi.
+- [Processo 29077e25](tcmba-despacho-29077e25.md) · Luís Eduardo Magalhães.
+- [Processo 22771e25](tcmba-despacho-22771e25.md) · Maracás.
+- [Processo 00499e24](tcmba-despacho-00499e24.md) · Malhada de Pedras.
+- [Processo 22368e23](tcmba-despacho-22368e23.md) · Ilhéus.
+- [Processo 12075e24](tcmba-despacho-12075e24.md) · Ilhéus.
+- [Processo 13909e23](tcmba-despacho-13909e23.md) · Ilhéus.
+- [Processo 06034e20](tcmba-despacho-06034e20.md) · Mundo Novo.
+- [Processo 31739e25](tcmba-despacho-31739e25.md) · Conceição do Coité.
+- [Processo 31821e25](tcmba-despacho-31821e25.md) · Conceição do Coité.
+- [Processo 32031e25](tcmba-despacho-32031e25.md) · Conceição do Coité.
+- [Processo 32044e25](tcmba-despacho-32044e25.md) · Urandi.
+- [Processo 02248e25](tcmba-despacho-02248e25.md) · Prorrogação do prazo de defesa em Riachão do Jacuípe.
+- [Processo 29531e25](tcmba-despacho-29531e25.md) · Reabertura do SIGA para correção de dados das contas de Piritiba.
+- [Processo 31769e25](tcmba-despacho-31769e25.md) · Qualificação de licitantes na aquisição de equipamentos de informática em Mairi.
+- [Processo 31651e25](tcmba-despacho-31651e25.md) · Garantia da proposta no pregão para aquisição de carnes em Adustina.
+- [Processo 04943e26](tcmba-despacho-04943e26.md) · Prorrogação de contrato emergencial de transporte de pacientes em Jaguarari.

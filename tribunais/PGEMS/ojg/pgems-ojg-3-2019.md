@@ -4,6 +4,7 @@
 - **Série:** Orientações Jurídicas Gerais
 - **Espécie:** Orientação Jurídica Geral
 - **Número:** 3/2019
+- **Situação:** Revogada em 13 de maio de 2026, data de publicação da Resolução PGE/MS nº 503/2026, que expediu a [OJG nº 001/2026](pgems-ojg-1-2026.md).
 - **Rótulo no catálogo:** Orientação Jurídica Geral nº 003/2019
 - **Assunto no catálogo:** Vacância do cargo público em razão de posse em outro cargo ou emprego inacumulável e direito à recondução à luz da Lei Estadual nº 1.102/90.
 - **Identificador:** `pgems-ojg-3-2019`

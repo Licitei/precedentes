@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-77148
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-77148`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-77148`
+- **Número do acórdão:** 7065
+- **Ano do acórdão:** 2019
+- **Colegiado:** Primeira Câmara
+- **Área:** Pessoal
+- **Tema:** Aposentadoria proporcional
+- **Subtema:** Proventos
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-77148) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É ilegal a concessão da vantagem pecuniária individual (VPI) instituída pela [Lei 10.698/2003](<http://www.planalto.gov.br/ccivil_03/LEIS/2003/L10.698.htm>), de forma integral, em aposentadorias concedidas com proventos proporcionais, e, por conseguinte, nas pensões delas derivadas.

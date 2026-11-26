@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-29674
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-29674`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-29674`
+- **Número do acórdão:** 1859
+- **Ano do acórdão:** 2012
+- **Colegiado:** Primeira Câmara
+- **Área:** Pessoal
+- **Tema:** Tempo de serviço
+- **Subtema:** Certidão pública
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-29674) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A averbação de tempo de serviço prestado no âmbito da iniciativa privada se dá por meio de Certidões de Tempo de Contribuição expedidas pelo INSS com a observância de todas as formalidades estabelecidas para tal fim.

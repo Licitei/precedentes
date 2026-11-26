@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-32026
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-32026`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-32026`
+- **Número do acórdão:** 2878
+- **Ano do acórdão:** 2008
+- **Colegiado:** Plenário
+- **Área:** Pessoal
+- **Tema:** Aposentadoria proporcional
+- **Subtema:** Proventos
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-32026) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É irregular a inclusão da vantagem pecuniária individual instituída pela Lei 10.698/2003, de forma integral, em proventos proporcionais.

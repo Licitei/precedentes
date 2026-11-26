@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-76051
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-76051`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-76051`
+- **Número do acórdão:** 5280
+- **Ano do acórdão:** 2019
+- **Colegiado:** Segunda Câmara
+- **Área:** Pessoal
+- **Tema:** Acumulação de cargo público
+- **Subtema:** Professor
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-76051) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É irregular a acumulação de cargo de professor com de técnico de nível médio para o qual não se exige qualquer formação específica. O cargo técnico ou científico (art. 37, inciso XVI, alínea b, da [Constituição Federal](<http://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm>)) é aquele cujas atribuições não possuem natureza eminentemente burocrática ou repetitiva e para cujo exercício são exigidos conhecimentos técnicos específicos e habilitação legal, não necessariamente em nível superior. A expressão "técnico" em nome de cargo não é suficiente, por si só, para classificá-lo na categoria de cargo técnico ou científico a que se refere aquele dispositivo constitucional.

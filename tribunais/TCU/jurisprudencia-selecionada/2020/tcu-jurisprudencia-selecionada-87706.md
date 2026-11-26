@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-87706
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-87706`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-87706`
+- **Número do acórdão:** 662
+- **Ano do acórdão:** 2020
+- **Colegiado:** Plenário
+- **Área:** Convênio
+- **Tema:** Prestação de contas
+- **Subtema:** FNDE
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-87706) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A ausência de parecer do Conselho de Alimentação Escolar na prestação de contas do Programa Nacional de Alimentação Escolar gera presunção relativa de dano ao erário, não impedindo que a comprovação da boa e regular utilização dos recursos se faça por intermédio de outros meios lícitos de prova.

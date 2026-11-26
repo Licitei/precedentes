@@ -53,6 +53,17 @@ Catálogo oficial [Pareceres Referenciais](https://advocaciageral.mg.gov.br/legi
 | [agemg-par-ref-16-789](agemg-par-ref-16-789.md) | Parecer 16.789 | 9 | Corpo textual herdado |
 | [agemg-par-ref-16-794](agemg-par-ref-16-794.md) | Parecer 16.794 | 12 | Corpo textual herdado |
 
+## Fichas baseadas na ementa do catálogo
+
+- [Parecer nº 16.038](agemg-par-ref-16-038.md) — Pagamento de benefício a dependente de segurado facultativo da CBGC e requisitos de vínculo para assunção pelo Estado.
+- [Parecer nº 16.042](agemg-par-ref-16-042.md) — Construção de faixas de domínio de rodovias estaduais, identificação de terras devolutas e riscos de indenização.
+- [Parecer nº 16.100](agemg-par-ref-16-100.md) — Inclusão de gratificação de produtividade nos proventos de advogado autárquico, com exame da paridade e da integralidade.
+- [Parecer nº 16.441](agemg-par-ref-16-441.md) — Acordo de cooperação entre a Polícia Civil de Minas Gerais e municípios para apoio administrativo.
+- [Parecer nº 16.640](agemg-par-ref-16-640.md) — Sucessão em contratos administrativos após transferência de competências na reforma administrativa estadual.
+- [Parecer nº 16.678](agemg-par-ref-16-678.md) — Minuta padronizada de termo de doação de bens móveis. O catálogo indica que foi superado pelo [Parecer nº 16.682](agemg-par-ref-16-682.md).
+- [Parecer nº 16.718](agemg-par-ref-16-718.md) — Padronização de convênios administrativos relacionados a emendas parlamentares.
+- [Parecer nº 16.784](agemg-par-ref-16-784.md) — Padronização de termo aditivo relativo à alienação ou ao desfazimento de bem móvel doado.
+
 ## Inventário do catálogo (04/11/2026)
 
 | Número | Rótulo | PDF |

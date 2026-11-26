@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-28113
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-28113`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-28113`
+- **Número do acórdão:** 872
+- **Ano do acórdão:** 2012
+- **Colegiado:** Primeira Câmara
+- **Área:** Pessoal
+- **Tema:** Ato sujeito a registro
+- **Subtema:** Princípio da ampla defesa
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-28113) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+Havendo julgamento de ato de concessão em período inferior a 5 anos desde a sua entrada no TCU, é dispensável o estabelecimento do contraditório e da ampla defesa do interessado.

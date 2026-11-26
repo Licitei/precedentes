@@ -1,0 +1,15 @@
+# TCU · Boletim de Jurisprudência 41/2014 · BOLETIM-JURISPRUDENCIA-130-3
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado do Boletim de Jurisprudência
+- **Identificador:** `tcu-boletim-jurisprudencia-130-3`
+- **Registro na fonte:** `BOLETIM-JURISPRUDENCIA-130-3`
+- **Edição:** Boletim de Jurisprudência 41/2014
+- **Julgado no boletim:** Acórdão 1540/2014 Plenário (Consulta, Relator Ministro Walton Alencar Rodrigues)
+- **Referência no boletim:** § 1o As obras, serviços e compras efetuadas pela Administração serão divididas em tantas parcelas quantas se comprovarem técnica e economicamente viáveis, procedendo-se à licitação com vistas ao melhor aproveitamento dos recursos disponíveis no mercado e à ampliação da competitividade sem perda da economia de escala. (Redação dada pela Lei nº 8.883, de 1994)§ 5o É vedada a utilização da modalidade "convite" ou "tomada de preços", conforme o caso, para parcelas de uma mesma obra ou serviço, ou ainda para obras e serviços da mesma natureza e no mesmo local que possam ser realizadas conjunta e concomitantemente, sempre que o somatório de seus valores caracterizar o caso de "tomada de preços" ou "concorrência", respectivamente, nos termos deste artigo, exceto para as parcelas de natureza específica que possam ser executadas por pessoas ou empresas de especialidade diversa daquela do executor da obra ou serviço. (Redação dada pela Lei nº 8.883, de 1994)Art. 23. As modalidades de licitação a que se referem os incisos I a III do artigo anterior serão determinadas em função dos seguintes limites, tendo em vista o valor estimado da contratação:I - para obras e serviços de engenharia: (Redação dada pela Lei nº 9.648, de 1998)a) convite - até R$ 150.000,00 (cento e cinqüenta mil reais); (Redação dada pela Lei nº 9.648, de 1998)b) tomada de preços - até R$ 1.500.000,00 (um milhão e quinhentos mil reais); (Redação dada pela Lei nº 9.648, de 1998)c) concorrência: acima de R$ 1.500.000,00 (um milhão e quinhentos mil reais); (Redação dada pela Lei nº 9.648, de 1998)II - para compras e serviços não referidos no inciso anterior: (Redação dada pela Lei nº 9.648, de 1998)a) convite - até R$ 80.000,00 (oitenta mil reais); (Redação dada pela Lei nº 9.648, de 1998)b) tomada de preços - até R$ 650.000,00 (seiscentos e cinqüenta mil reais); (Redação dada pela Lei nº 9.648, de 1998)c) concorrência - acima de R$ 650.000,00 (seiscentos e cinqüenta mil reais). (Redação dada pela Lei nº 9.648, de 1998)
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [CSV oficial do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/boletim-jurisprudencia/boletim-jurisprudencia.csv)
+
+## Enunciado disponibilizado pela fonte
+
+Não há conflito entre os parágrafos 1º e 5º do art. 23 da Lei 8.666/1993, que devem ser interpretados em conjunto: o parágrafo 1º trata o parcelamento como regra a ser observada, sendo prestigiado quando são feitas várias licitações, ou então uma única adjudicando-se por grupos ou lotes; já o parágrafo 5º trata especificamente da modalidade licitatória a ser adotada em cada uma das parcelas em que o objeto vier a ser dividido em mais de uma licitação.

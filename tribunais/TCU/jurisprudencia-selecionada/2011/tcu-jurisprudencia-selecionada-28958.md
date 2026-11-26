@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-28958
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-28958`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-28958`
+- **Número do acórdão:** 2613
+- **Ano do acórdão:** 2011
+- **Colegiado:** Plenário
+- **Área:** Gestão Administrativa
+- **Tema:** Governança de TI
+- **Subtema:** Planejamento
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-28958) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É recomendável à Administração implementar processo de gestão de configuração de serviços de tecnologia da informação, à semelhança do Cobit 4.1, processo DS9 - Gerenciar configuração, e de outras boas práticas de mercado, como ITIL e NBR ISO/IEC 20000.

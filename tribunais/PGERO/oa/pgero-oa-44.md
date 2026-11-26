@@ -18,3 +18,7 @@ ORIENTAÇÃO ADMINISTRATIVA 44 O limite de acréscimo contratual previsto no art
 Texto do bloco da orientação no catálogo HTML oficial, com espaços e quebras normalizados. Entidades HTML foram decodificadas pelo parser. O vínculo FONACON e outros atos apenas citados aparecem com o rótulo visível na página, inclusive identificadores numéricos de anexo quando publicados assim; esses atos não receberam identificador próprio neste lote e não foram atribuídos à PGERO. Não houve PDF nem OCR nesta série. A nota de revogação, quando impressa no catálogo, permanece atribuída. A presença no catálogo não confirma vigência atual, força vinculante ou exaustividade da série.
 
 [Índice da série](README.md) · [Índice da PGERO](../README.md)
+
+## Referências relacionadas
+
+O catálogo cita a [Orientação Normativa AGU nº 45/2014](../../AGU/on/agu-on-45-2014.md). Para o parecer e o despacho estaduais, o catálogo aponta a rotas de visualização de protocolo no SEI de Rondônia. O inteiro teor desses dois documentos segue por conferir.

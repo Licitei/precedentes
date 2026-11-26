@@ -1,0 +1,95 @@
+# Pareceres prévios do TCM-BA
+
+- [Parecer prévio nº PCO09730e25APR](tcmba-parecer-previo-09730e25.md) · Barra do Mendes.
+- [Parecer prévio nº PCO09685e25APR](tcmba-parecer-previo-09685e25.md) · Nilo Peçanha.
+- [Parecer prévio nº PCO09782e25APR](tcmba-parecer-previo-09782e25.md) · Conde.
+- [Parecer prévio nº PCO09654e25APR](tcmba-parecer-previo-09654e25.md) · Firmino Alves.
+- [Parecer prévio nº PCO09531e24APR](tcmba-parecer-previo-09531e24.md) · Taperoá.
+- [Parecer prévio nº PCO09917e25APR](tcmba-parecer-previo-09917e25.md) · Morro do Chapéu.
+- [Parecer prévio nº PCO09663e25APR](tcmba-parecer-previo-09663e25.md) · Gavião.
+- [Parecer prévio nº PCO09893e25APR](tcmba-parecer-previo-09893e25.md) · Presidente Tancredo Neves.
+- [Parecer prévio nº PCO12515e25APR](tcmba-parecer-previo-12515e25.md) · Mulungu do Morro.
+- [Parecer prévio nº PCO09966e25APR](tcmba-parecer-previo-09966e25.md) · Serrolândia.
+- [Parecer prévio nº PCO09809e25APR](tcmba-parecer-previo-09809e25.md) · Souto Soares.
+- [Parecer prévio nº PCO09970e25REC](tcmba-parecer-previo-09970e25.md) · Luís Eduardo Magalhães.
+- [Parecer prévio nº PCO09815e25APR](tcmba-parecer-previo-09815e25.md) · Teixeira de Freitas.
+- [Parecer prévio nº PCO09767e25APR](tcmba-parecer-previo-09767e25.md) · Igrapiúna.
+- [Parecer prévio nº PCO09941e25APR](tcmba-parecer-previo-09941e25.md) · Rio Real.
+- [Parecer prévio nº PCO07662e24APR](tcmba-parecer-previo-07662e24.md) · Ibotirama.
+- [Parecer prévio nº PCO09837e25APR](tcmba-parecer-previo-09837e25.md) · Várzea do Poço.
+- [Parecer prévio nº PCO10019e25APR](tcmba-parecer-previo-10019e25.md) · Candeal.
+- [Parecer prévio nº PCO09763e25APR](tcmba-parecer-previo-09763e25.md) · Ibitiara.
+- [Parecer prévio nº PCO09712e25APR](tcmba-parecer-previo-09712e25.md) · Ipirá.
+- [Parecer prévio nº PCO10011e25APR](tcmba-parecer-previo-10011e25.md) · Aramari.
+- [Parecer prévio nº PCO10018e25APR](tcmba-parecer-previo-10018e25.md) · Jacaraci.
+- [Parecer prévio nº PCO10031e25APR](tcmba-parecer-previo-10031e25.md) · Ubatã.
+- [Parecer prévio nº PCO08016e23APR](tcmba-parecer-previo-08016e23.md) · Xique-Xique.
+- [Parecer prévio nº PCO09713e25APR](tcmba-parecer-previo-09713e25.md) · Ipupiara.
+- [Parecer prévio nº PCO07572e24APR](tcmba-parecer-previo-07572e24.md) · Caatiba.
+- [Parecer prévio nº PCO09884e25APR](tcmba-parecer-previo-09884e25.md) · Planalto.
+- [Parecer prévio nº PCO07729e24APR](tcmba-parecer-previo-07729e24.md) · Macarani.
+- [Parecer prévio nº PCO12512e25APR](tcmba-parecer-previo-12512e25.md) · João Dourado.
+- [Parecer prévio nº PCO09784e25APR](tcmba-parecer-previo-09784e25.md) · Mansidão.
+- [Parecer prévio nº PCO09923e25APR](tcmba-parecer-previo-09923e25.md) · Muquém do São Francisco.
+- [Parecer prévio nº PCO09878e25APR](tcmba-parecer-previo-09878e25.md) · Caatiba.
+- [Parecer prévio nº PCO09982e25APR](tcmba-parecer-previo-09982e25.md) · Guanambi.
+- [Parecer prévio nº PCO09716e25APR](tcmba-parecer-previo-09716e25.md) · Ituaçu.
+- [Parecer prévio nº PCO09113e24APR](tcmba-parecer-previo-09113e24.md) · Santa Brígida.
+- [Parecer prévio nº PCO12498e25APR](tcmba-parecer-previo-12498e25.md) · Ibicuí.
+- [Parecer prévio nº PCO09818e25APR](tcmba-parecer-previo-09818e25.md) · Cordeiros.
+- [Parecer prévio nº PCO07868e23APR](tcmba-parecer-previo-07868e23.md) · Mortugaba.
+- [Parecer prévio nº PCO07772e24APR](tcmba-parecer-previo-07772e24.md) · Olindina.
+- [Parecer prévio nº PCO09793e25APR](tcmba-parecer-previo-09793e25.md) · Itaju do Colônia.
+- [Parecer prévio nº PCO09638e25APR](tcmba-parecer-previo-09638e25.md) · Cardeal da Silva.
+- [Parecer prévio nº PCO10003e25APR](tcmba-parecer-previo-10003e25.md) · Caém.
+- [Parecer prévio nº PCO09911e25APR](tcmba-parecer-previo-09911e25.md) · São José da Vitória.
+- [Parecer prévio nº PCO07976e23APR](tcmba-parecer-previo-07976e23.md) · Serra Preta.
+- [Parecer prévio nº PCO09945e25APR](tcmba-parecer-previo-09945e25.md) · Aurelino Leal.
+- [Parecer prévio nº PCO19552e25APR](tcmba-parecer-previo-19552e25.md) · Novo Triunfo.
+- [Parecer prévio nº PCO09918e25APR](tcmba-parecer-previo-09918e25.md) · Mortugaba.
+- [Parecer prévio nº PCO09900e25APR](tcmba-parecer-previo-09900e25.md) · Madre de Deus.
+- [Parecer prévio nº PCO07731e23APR](tcmba-parecer-previo-07731e23.md) · Érico Cardoso.
+- [Parecer prévio nº PCO07723e24APR](tcmba-parecer-previo-07723e24.md) · Lapão.
+- [Parecer prévio nº PCO09783e25APR](tcmba-parecer-previo-09783e25.md) · Condeúba.
+- [Parecer prévio nº PCO09646e25APR](tcmba-parecer-previo-09646e25.md) · Elísio Medrado.
+- [Parecer prévio nº PCO09851e25APR](tcmba-parecer-previo-09851e25.md) · Salinas da Margarida.
+- [Parecer prévio nº PCO23226e25APR](tcmba-parecer-previo-23226e25.md) · Itapebi.
+- [Parecer prévio nº PCO09662e25APR](tcmba-parecer-previo-09662e25.md) · Gandu.
+- [Parecer prévio nº PCO09719e25APR](tcmba-parecer-previo-09719e25.md) · Malhada de Pedras.
+- [Parecer prévio nº PCO07601e24APR](tcmba-parecer-previo-07601e24.md) · Caturama.
+- [Parecer prévio nº PCO12014e22APR](tcmba-parecer-previo-12014e22.md) · Itororó.
+- [Parecer prévio nº PCO07721e24APR](tcmba-parecer-previo-07721e24.md) · Lajedo do Tabocal.
+- [Parecer prévio nº PCO07986e23APR](tcmba-parecer-previo-07986e23.md) · Teixeira de Freitas.
+- [Parecer prévio nº PCO12062e22APR](tcmba-parecer-previo-12062e22.md) · Macururé.
+- [Parecer prévio nº PCO07660e24APR](tcmba-parecer-previo-07660e24.md) · Ibitiara.
+- [Parecer prévio nº PCO07681e24APR](tcmba-parecer-previo-07681e24.md) · Itagi.
+- [Parecer prévio nº PCO07809e24APR](tcmba-parecer-previo-07809e24.md) · Ribeira do Amparo.
+- [Parecer prévio nº PCO07661e23APR](tcmba-parecer-previo-07661e23.md) · Prefeitura Municipal de Cabaceiras do Paraguaçu.
+- [Parecer prévio nº PCO09951e25APR](tcmba-parecer-previo-09951e25.md) · Senhor do Bonfim.
+- [Parecer prévio nº PCO11954e22APR](tcmba-parecer-previo-11954e22.md) · Fátima.
+- [Parecer prévio nº PCO07756e24APR](tcmba-parecer-previo-07756e24.md) · Mucuri.
+- [Parecer prévio nº PCO09656e25APR](tcmba-parecer-previo-09656e25.md) · Formosa do Rio Preto.
+- [Parecer prévio nº PCO07841e24APR](tcmba-parecer-previo-07841e24.md) · São Miguel das Matas.
+- [Parecer prévio nº PCO09668e25APR](tcmba-parecer-previo-09668e25.md) · Ibicoara.
+- [Parecer prévio nº PCO07855e24APR](tcmba-parecer-previo-07855e24.md) · Sítio do Mato.
+- [Parecer prévio nº PCO07531e24APR](tcmba-parecer-previo-07531e24.md) · Andorinha.
+- [Parecer prévio nº PCO07865e24REC](tcmba-parecer-previo-07865e24.md) · Teodoro Sampaio.
+- [Parecer prévio nº PCO07702e24APR](tcmba-parecer-previo-07702e24.md) · Iuiu.
+- [Parecer prévio nº PCO09869e21APR](tcmba-parecer-previo-09869e21.md) · Jeremoabo.
+- [Parecer prévio nº PCO07687e23APR](tcmba-parecer-previo-07687e23.md) · Catu.
+- [Parecer prévio nº PCO07591e24APR](tcmba-parecer-previo-07591e24.md) · Cansanção.
+- [Parecer Prévio nº PCO10021e25APR](tcmba-parecer-previo-10021e25.md) · Prefeitura Municipal de Candiba.
+- [Parecer Prévio nº PCO10032e25APR](tcmba-parecer-previo-10032e25.md) · Prefeitura Municipal de Miguel Calmon.
+- [Parecer Prévio nº PCO09896e25APR](tcmba-parecer-previo-09896e25.md) · Prefeitura Municipal de Macajuba.
+- [Parecer Prévio nº PCO09879e25APR](tcmba-parecer-previo-09879e25.md) · Prefeitura Municipal de Cabaceiras do Paraguaçu.
+- [Parecer Prévio nº PCO12216e22APR](tcmba-parecer-previo-12216e22.md) · Prefeitura Municipal de Tucano.
+- [Parecer Prévio nº PCO07757e24APR](tcmba-parecer-previo-07757e24.md) · Prefeitura Municipal de Mundo Novo.
+- [Parecer Prévio nº PCO07877e24APR](tcmba-parecer-previo-07877e24.md) · Urandi.
+- [Parecer Prévio nº PCO09981e25APR](tcmba-parecer-previo-09981e25.md) · Guajeru.
+- [Parecer Prévio nº PCO09680e25APR](tcmba-parecer-previo-09680e25.md) · Lagoa Real.
+- [Parecer Prévio nº PCO09808e25APR](tcmba-parecer-previo-09808e25.md) · Sobradinho.
+- [Parecer Prévio nº PCO07797e24APR](tcmba-parecer-previo-07797e24.md) · Ponto Novo.
+- [Parecer Prévio nº PCO09770e25APR](tcmba-parecer-previo-09770e25.md) · Catu.
+- [Parecer Prévio nº PCO09788e25APR](tcmba-parecer-previo-09788e25.md) · Itaetê.
+- [Parecer Prévio nº PCO09844e25APR](tcmba-parecer-previo-09844e25.md) · Wagner.
+- [Parecer Prévio nº PCO07849e23APR](tcmba-parecer-previo-07849e23.md) · Mairi.

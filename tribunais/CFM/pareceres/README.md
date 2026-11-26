@@ -1,12 +1,224 @@
 # CFM · Pareceres
 
-**81 registros.** [Voltar ao órgão](../)
+**1.386 registros.** [Voltar ao órgão](../)
 
-Fase 1 da série: pareceres de 2024 (27), 2025 (28) e 2026 (26), com texto integral transcrito da camada textual dos PDFs oficiais. O [inventário completo](INVENTARIO.md) enumera os 1.384 registros exibidos pela busca oficial em 19/11/2026, com número/ano, data, ementa e URL do PDF de cada um; os anos anteriores a 2024 permanecem pendentes de ficha.
+O [inventário do catálogo](INVENTARIO.md) contém 1.385 entradas vinculadas a fichas. A ficha do [Parecer nº 12/2010](cfm-parecer-12-2010.md) foi identificada em cópia oficial indexada separadamente e fica fora dessa contagem do catálogo.
 
-Ementa, relator(es), processo-consulta, conclusão e notas de atualização de cada parecer constam do bloco transcrito em cada ficha. O campo DATA da busca oficial diverge, em regra, da data impressa de assinatura; nenhuma das duas datas foi convertida em data de vigência ou aprovação. Não há CPF, CRM pessoal de particulares nem endereços de pessoas naturais a ocultar nos PDFs do lote; nomes de conselheiros e relatores seguem como impressos.
+Fase 1 da série: pareceres de 2024 (27), 2025 (28) e 2026 (26), com texto integral transcrito da camada textual dos PDFs oficiais. O [inventário completo](INVENTARIO.md) enumera os 1.384 registros exibidos pela busca oficial em 19/11/2026, com número/ano, data, ementa e URL do PDF de cada um; as linhas sem link na coluna Ficha permanecem pendentes.
+
+Ementa, relator(es), processo-consulta, conclusão e notas de atualização de cada parecer constam do bloco transcrito em cada ficha. O campo DATA da busca oficial diverge, em regra, da data impressa de assinatura; nenhuma das duas datas foi convertida em data de vigência ou aprovação. A revisão do lote de 2024–2026 não identificou CPF, CRM pessoal de particulares nem endereços de pessoas naturais a ocultar; nomes de conselheiros e relatores seguem como impressos.
+
+A segunda etapa incorpora os 53 pareceres de 2020–2023, com 287 páginas na camada textual dos PDFs oficiais, sem cotejo visual integral. A busca oficial por ano confirmou os totais de 24, 16, 7 e 6.
+
+A etapa seguinte incorpora os 41 pareceres de 2019 listados pela busca, com 241 páginas extraídas dos PDFs oficiais. No parecer 17/2020, as iniciais e a data de nascimento de uma criança foram omitidas da cópia publicada.
+
+Nesta rodada entraram 43 de 50 pareceres de 2017 (413 páginas) e 39 de 40 de 2018 (227 páginas), pela camada textual dos PDFs oficiais. O [9/2018](cfm-parecer-9-2018.md) tem ficha baseada na ementa e página sem texto extraível. O [PDF do parecer](https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2018/9_2018.pdf) vincula o documento ao Processo-Consulta 10/2018. A transferência direta voltou a exceder o tempo de resposta e a leitura integral da página segue pendente. A [Resolução CFM nº 2.181/2018](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2018/2181_2018.pdf) cita a aprovação desse parecer e foi expressamente revogada pela [Resolução CFM nº 2.445/2025](https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2025/2445_2025.pdf). A nota de revogação se refere à resolução de 2018. O inventário registra separadamente o campo de situação do parecer. Os pareceres 44–50/2017 foram recuperados e têm fichas com síntese. Os 55 pareceres de 2016 têm fichas com síntese. Os pareceres nº 24, 40 e 48 foram sintetizados a partir das ementas do catálogo e ainda aguardam conferência nos PDFs.
 
 Índice por ano:
+
+## 2017
+
+- [1/2017](cfm-parecer-1-2017.md)
+- [2/2017](cfm-parecer-2-2017.md)
+- [3/2017](cfm-parecer-3-2017.md)
+- [4/2017](cfm-parecer-4-2017.md)
+- [5/2017](cfm-parecer-5-2017.md)
+- [6/2017](cfm-parecer-6-2017.md)
+- [7/2017](cfm-parecer-7-2017.md)
+- [8/2017](cfm-parecer-8-2017.md)
+- [9/2017](cfm-parecer-9-2017.md)
+- [10/2017](cfm-parecer-10-2017.md)
+- [11/2017](cfm-parecer-11-2017.md)
+- [12/2017](cfm-parecer-12-2017.md)
+- [13/2017](cfm-parecer-13-2017.md)
+- [14/2017](cfm-parecer-14-2017.md)
+- [15/2017](cfm-parecer-15-2017.md)
+- [16/2017](cfm-parecer-16-2017.md)
+- [17/2017](cfm-parecer-17-2017.md)
+- [18/2017](cfm-parecer-18-2017.md)
+- [19/2017](cfm-parecer-19-2017.md)
+- [20/2017](cfm-parecer-20-2017.md)
+- [21/2017](cfm-parecer-21-2017.md)
+- [22/2017](cfm-parecer-22-2017.md)
+- [23/2017](cfm-parecer-23-2017.md)
+- [24/2017](cfm-parecer-24-2017.md)
+- [25/2017](cfm-parecer-25-2017.md)
+- [26/2017](cfm-parecer-26-2017.md)
+- [27/2017](cfm-parecer-27-2017.md)
+- [28/2017](cfm-parecer-28-2017.md)
+- [29/2017](cfm-parecer-29-2017.md)
+- [30/2017](cfm-parecer-30-2017.md)
+- [31/2017](cfm-parecer-31-2017.md)
+- [32/2017](cfm-parecer-32-2017.md)
+- [33/2017](cfm-parecer-33-2017.md)
+- [34/2017](cfm-parecer-34-2017.md)
+- [35/2017](cfm-parecer-35-2017.md)
+- [36/2017](cfm-parecer-36-2017.md)
+- [37/2017](cfm-parecer-37-2017.md)
+- [38/2017](cfm-parecer-38-2017.md)
+- [39/2017](cfm-parecer-39-2017.md)
+- [40/2017](cfm-parecer-40-2017.md)
+- [41/2017](cfm-parecer-41-2017.md)
+- [42/2017](cfm-parecer-42-2017.md)
+- [43/2017](cfm-parecer-43-2017.md)
+- [44/2017](cfm-parecer-44-2017.md) — Síntese a partir do PDF oficial.
+- [45/2017](cfm-parecer-45-2017.md) — Síntese a partir do PDF oficial.
+- [46/2017](cfm-parecer-46-2017.md) — Síntese a partir do PDF oficial.
+- [47/2017](cfm-parecer-47-2017.md) — Síntese a partir do PDF oficial.
+- [48/2017](cfm-parecer-48-2017.md) — Síntese a partir do PDF oficial.
+- [49/2017](cfm-parecer-49-2017.md) — Síntese a partir do PDF oficial.
+- [50/2017](cfm-parecer-50-2017.md) — Síntese a partir do PDF oficial.
+
+## 2018
+
+- [1/2018](cfm-parecer-1-2018.md)
+- [2/2018](cfm-parecer-2-2018.md)
+- [3/2018](cfm-parecer-3-2018.md)
+- [4/2018](cfm-parecer-4-2018.md)
+- [5/2018](cfm-parecer-5-2018.md)
+- [6/2018](cfm-parecer-6-2018.md)
+- [7/2018](cfm-parecer-7-2018.md)
+- [8/2018](cfm-parecer-8-2018.md)
+- [10/2018](cfm-parecer-10-2018.md)
+- [11/2018](cfm-parecer-11-2018.md)
+- [12/2018](cfm-parecer-12-2018.md)
+- [13/2018](cfm-parecer-13-2018.md)
+- [14/2018](cfm-parecer-14-2018.md)
+- [15/2018](cfm-parecer-15-2018.md)
+- [16/2018](cfm-parecer-16-2018.md)
+- [17/2018](cfm-parecer-17-2018.md)
+- [18/2018](cfm-parecer-18-2018.md)
+- [19/2018](cfm-parecer-19-2018.md)
+- [20/2018](cfm-parecer-20-2018.md)
+- [21/2018](cfm-parecer-21-2018.md)
+- [22/2018](cfm-parecer-22-2018.md)
+- [23/2018](cfm-parecer-23-2018.md)
+- [24/2018](cfm-parecer-24-2018.md)
+- [25/2018](cfm-parecer-25-2018.md)
+- [26/2018](cfm-parecer-26-2018.md)
+- [27/2018](cfm-parecer-27-2018.md)
+- [28/2018](cfm-parecer-28-2018.md)
+- [29/2018](cfm-parecer-29-2018.md)
+- [30/2018](cfm-parecer-30-2018.md)
+- [31/2018](cfm-parecer-31-2018.md)
+- [32/2018](cfm-parecer-32-2018.md)
+- [33/2018](cfm-parecer-33-2018.md)
+- [34/2018](cfm-parecer-34-2018.md)
+- [35/2018](cfm-parecer-35-2018.md)
+- [36/2018](cfm-parecer-36-2018.md)
+- [37/2018](cfm-parecer-37-2018.md)
+- [38/2018](cfm-parecer-38-2018.md)
+- [39/2018](cfm-parecer-39-2018.md)
+- [40/2018](cfm-parecer-40-2018.md)
+
+## 2019
+
+- [1/2019](cfm-parecer-1-2019.md)
+- [2/2019](cfm-parecer-2-2019.md)
+- [3/2019](cfm-parecer-3-2019.md)
+- [4/2019](cfm-parecer-4-2019.md)
+- [5/2019](cfm-parecer-5-2019.md)
+- [6/2019](cfm-parecer-6-2019.md)
+- [7/2019](cfm-parecer-7-2019.md)
+- [8/2019](cfm-parecer-8-2019.md)
+- [9/2019](cfm-parecer-9-2019.md)
+- [10/2019](cfm-parecer-10-2019.md)
+- [11/2019](cfm-parecer-11-2019.md)
+- [12/2019](cfm-parecer-12-2019.md)
+- [13/2019](cfm-parecer-13-2019.md)
+- [14/2019](cfm-parecer-14-2019.md)
+- [15/2019](cfm-parecer-15-2019.md)
+- [16/2019](cfm-parecer-16-2019.md)
+- [17/2019](cfm-parecer-17-2019.md)
+- [18/2019](cfm-parecer-18-2019.md)
+- [19/2019](cfm-parecer-19-2019.md)
+- [20/2019](cfm-parecer-20-2019.md)
+- [21/2019](cfm-parecer-21-2019.md)
+- [22/2019](cfm-parecer-22-2019.md)
+- [23/2019](cfm-parecer-23-2019.md)
+- [24/2019](cfm-parecer-24-2019.md)
+- [25/2019](cfm-parecer-25-2019.md)
+- [26/2019](cfm-parecer-26-2019.md)
+- [27/2019](cfm-parecer-27-2019.md)
+- [28/2019](cfm-parecer-28-2019.md)
+- [29/2019](cfm-parecer-29-2019.md)
+- [30/2019](cfm-parecer-30-2019.md)
+- [31/2019](cfm-parecer-31-2019.md)
+- [32/2019](cfm-parecer-32-2019.md)
+- [33/2019](cfm-parecer-33-2019.md)
+- [34/2019](cfm-parecer-34-2019.md)
+- [35/2019](cfm-parecer-35-2019.md)
+- [36/2019](cfm-parecer-36-2019.md)
+- [37/2019](cfm-parecer-37-2019.md)
+- [38/2019](cfm-parecer-38-2019.md)
+- [39/2019](cfm-parecer-39-2019.md)
+- [40/2019](cfm-parecer-40-2019.md)
+- [41/2019](cfm-parecer-41-2019.md)
+
+## 2020
+
+- [1/2020](cfm-parecer-1-2020.md)
+- [2/2020](cfm-parecer-2-2020.md)
+- [3/2020](cfm-parecer-3-2020.md)
+- [4/2020](cfm-parecer-4-2020.md)
+- [5/2020](cfm-parecer-5-2020.md)
+- [6/2020](cfm-parecer-6-2020.md)
+- [8/2020](cfm-parecer-8-2020.md)
+- [9/2020](cfm-parecer-9-2020.md)
+- [10/2020](cfm-parecer-10-2020.md)
+- [11/2020](cfm-parecer-11-2020.md)
+- [12/2020](cfm-parecer-12-2020.md)
+- [13/2020](cfm-parecer-13-2020.md)
+- [14/2020](cfm-parecer-14-2020.md)
+- [15/2020](cfm-parecer-15-2020.md)
+- [16/2020](cfm-parecer-16-2020.md)
+- [17/2020](cfm-parecer-17-2020.md)
+- [18/2020](cfm-parecer-18-2020.md)
+- [19/2020](cfm-parecer-19-2020.md)
+- [20/2020](cfm-parecer-20-2020.md)
+- [21/2020](cfm-parecer-21-2020.md)
+- [22/2020](cfm-parecer-22-2020.md)
+- [23/2020](cfm-parecer-23-2020.md)
+- [24/2020](cfm-parecer-24-2020.md)
+- [25/2020](cfm-parecer-25-2020.md)
+
+## 2021
+
+- [1/2021](cfm-parecer-1-2021.md)
+- [2/2021](cfm-parecer-2-2021.md)
+- [3/2021](cfm-parecer-3-2021.md)
+- [4/2021](cfm-parecer-4-2021.md)
+- [5/2021](cfm-parecer-5-2021.md)
+- [6/2021](cfm-parecer-6-2021.md)
+- [7/2021](cfm-parecer-7-2021.md)
+- [8/2021](cfm-parecer-8-2021.md)
+- [9/2021](cfm-parecer-9-2021.md)
+- [10/2021](cfm-parecer-10-2021.md)
+- [11/2021](cfm-parecer-11-2021.md)
+- [12/2021](cfm-parecer-12-2021.md)
+- [13/2021](cfm-parecer-13-2021.md)
+- [14/2021](cfm-parecer-14-2021.md)
+- [15/2021](cfm-parecer-15-2021.md)
+- [16/2021](cfm-parecer-16-2021.md)
+
+## 2022
+
+- [1/2022](cfm-parecer-1-2022.md)
+- [2/2022](cfm-parecer-2-2022.md)
+- [3/2022](cfm-parecer-3-2022.md)
+- [4/2022](cfm-parecer-4-2022.md)
+- [5/2022](cfm-parecer-5-2022.md)
+- [6/2022](cfm-parecer-6-2022.md)
+- [7/2022](cfm-parecer-7-2022.md)
+
+## 2023
+
+- [1/2023](cfm-parecer-1-2023.md)
+- [2/2023](cfm-parecer-2-2023.md)
+- [3/2023](cfm-parecer-3-2023.md)
+- [4/2023](cfm-parecer-4-2023.md)
+- [5/2023](cfm-parecer-5-2023.md)
+- [6/2023](cfm-parecer-6-2023.md)
 
 ## 2024
 

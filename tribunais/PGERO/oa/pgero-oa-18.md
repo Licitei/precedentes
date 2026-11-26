@@ -4,6 +4,7 @@
 - **Espécie:** Orientação Administrativa
 - **Número:** 18
 - **Identificador:** `pgero-oa-18`
+- **Referência histórica:** [Início da orientação no Anexo Único da Portaria nº 348/2024 compilada, p. 6](https://pge.ro.gov.br/wp-content/uploads/2026/02/Portaria-no-348-de-01-de-agosto-de-2024.pdf#page=6).
 - **Situação na fonte:** Sem nota expressa de revogação neste catálogo HTML. A ausência não confirma vigência atual.
 - **Fonte:** [Orientações Administrativas — PGE/RO](https://pge.ro.gov.br/orientacoes-administrativas/)
 - **Capturas:** duas respostas HTTP 200 em 04/11/2026; 147129 bytes cada no HTML bruto. Os SHA-256 brutos diferem por marcadores dinâmicos da página; o texto jurídico normalizado das duas capturas é idêntico, SHA-256 `e86f544d6af6469b4a699588b0e4929d75a29a92ac32ad07294c1a91db5ffb11`.

@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-31796
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-31796`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-31796`
+- **Número do acórdão:** 3108
+- **Ano do acórdão:** 2008
+- **Colegiado:** Segunda Câmara
+- **Área:** Pessoal
+- **Tema:** Acumulação de cargo público
+- **Subtema:** Licença sem remuneração
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-31796) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A licença sem vencimentos não afasta a ilegalidade da acumulação de cargos inacumuláveis, ainda que sem recebimento de remuneração.

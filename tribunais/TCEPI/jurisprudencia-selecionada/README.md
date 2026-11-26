@@ -1,0 +1,1515 @@
+# TCE-PI · Jurisprudência selecionada
+
+[Voltar ao órgão](../). As fichas remetem ao resumo editorial do Tribunal e identificam o acórdão e a edição do Diário Oficial citada na fonte.
+
+## Outubro de 2026
+
+- [Acórdão 512/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-512-2026.md). Contratação direta de livros e demonstração de inviabilidade de competição.
+- [Acórdão 418/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-418-2026.md). Preferência para microempresas locais e rastreabilidade de propostas recebidas por e-mail.
+- [Acórdão 402/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-402-2026.md). Execução de funcionalidades tecnológicas e fiscalização contratual.
+- [Acórdão 398/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-398-2026.md). Garantia da proposta e exigência de comprovação do pagamento do prêmio do seguro-garantia.
+- [Acórdão 397/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-397-2026.md). Código-fonte, licença perpétua e transferência de tecnologia em contratação de software.
+- [Acórdão 403-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-403-a-2026.md). Critérios de avaliação, habilitação e justificativa para contratação em item único.
+- [Acórdão 311/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-311-2026.md). Divergência entre valores contratuais e receitas declaradas na habilitação.
+
+### Demais referências da edição
+
+- [Acórdão 513/2026 · Pleno](../cons/tcepi-consulta-64193.md) · TC/010407/2025 · ficha de consulta existente.
+- [Acórdão 522/2026 · Pleno](../cons/tcepi-consulta-64041.md) · TC/006619/2026 · ficha de consulta existente.
+- [Acórdão 517/2026 · Pleno](../cons/tcepi-consulta-63995.md) · TC/006085/2026 · ficha de consulta existente.
+- [Acórdão 515/2026 · Pleno](../cons/tcepi-consulta-62882.md) · TC/010182/2026 · ficha de consulta existente.
+- [Acórdão 312/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-312-2026.md) · TC/003934/2026.
+- [Acórdão 313/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-313-2026.md) · TC/004485/2026.
+- [Acórdão 309/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-309-2026.md) · TC/001512/2026.
+- [Acórdão 385-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-385-a-2026.md) · TC/003130/2026.
+- [Acórdão 385/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-385-2026.md) · TC/003130/2026.
+- [Acórdão 380-D/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-380-d-2026.md) · TC/012065/2025.
+- [Acórdão 485/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-485-2026.md) · TC/010281/2026.
+- [Acórdão 504/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-504-2026.md) · TC/013701/2025.
+- [Acórdão 317-A/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-317-a-2026.md) · TC/003356/2026.
+- [Acórdão 373/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-373-2026.md) · TC/015114/2025.
+- [Acórdão 314/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-314-2026.md) · TC/000091/2026.
+- [Acórdão 300/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-300-2026.md) · TC/009829/2026.
+- [Acórdão 296/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-296-2026.md) · TC/011573/2026.
+- [Acórdão 508/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-508-2026.md) · TC/004412/2025.
+- [Acórdão 418-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-418-a-2026.md) · TC/005910/2026.
+- [Acórdão 408/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-408-2026.md) · TC/011139/2026.
+- [Acórdão 518/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-518-2026.md) · TC/011059/2026.
+- [Acórdão 380-F/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-380-f-2026.md) · TC/012065/2025.
+- [Acórdão 398-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-398-a-2026.md) · TC/006890/2026.
+- [Acórdão 308-A/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-308-a-2026.md) · TC/003478/2024.
+- [Acórdão 519/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-519-2026.md) · TC/015092/2025.
+- [Acórdão 295-C/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-295-c-2026.md) · TC/006278/2025.
+- [Acórdão 295/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-295-2026.md) · TC/006278/2025.
+- [Acórdão 516/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-516-2026.md) · TC/010253/2026.
+- [Acórdão 381-B/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-381-b-2026.md) · TC/013020/2025.
+- [Acórdão 493/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-493-2026.md) · TC/010971/2026.
+- [Acórdão 321/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-321-2026.md) · TC/004445/2026.
+
+## Julho a setembro de 2026
+
+- [Acórdão 348/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-348-2026.md) · TC/012749/2025. [Setembro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-10)
+- [Acórdão 352-C/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-352-c-2026.md) · TC/015652/2025. [Setembro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-12)
+- [Acórdão 326-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-326-a-2026.md) · TC/015464/2025. [Setembro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-14)
+- [Acórdão 448-B/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-448-b-2026.md) · TC/015282/2025. [Setembro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-16)
+- [Acórdão 283/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-283-2026.md) · TC/008353/2026. [Setembro, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-20)
+- [Acórdão 292/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-292-2026.md) · TC/003105/2026. [Setembro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-22)
+- [Acórdão 487/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-487-2026.md) · TC/002459/2026. [Setembro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-24)
+- [Acórdão 349/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-349-2026.md) · TC/014814/2025. [Setembro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-26)
+- [Acórdão 448-A/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-448-a-2026.md) · TC/015282/2025. [Setembro, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-28)
+- [Acórdão 460/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-460-2026.md) · TC/007488/2025. [Setembro, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-30)
+- [Acórdão 341/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-341-2026.md) · TC/002871/2026. [Setembro, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-31)
+- [Acórdão 280/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-280-2026.md) · TC/009721/2026. [Setembro, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-33)
+- [Acórdão 343/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-343-2026.md) · TC/013186/2025. [Setembro, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-35)
+- [Acórdão 447/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-447-2026.md) · TC/003357/2026. [Setembro, p. 36](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-36)
+- [Acórdão 395-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-395-a-2026.md) · TC/015305/2025. [Setembro, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-38)
+- [Acórdão 326/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-326-2026.md) · TC/015464/2025. [Setembro, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-40)
+- [Acórdão 418/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-418-2026.md) · TC/001776/2026. [Setembro, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-41)
+- [Acórdão 329/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-329-2026.md) · TC/003115/2026. [Setembro, p. 43](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-43)
+- [Acórdão 273/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-273-2026.md) · TC/007529/2026. [Setembro, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-46)
+- [Acórdão 471/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-471-2026.md) · TC/015666/2025. [Setembro, p. 50](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-50)
+- [Acórdão 449/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-449-2026.md) · TC/003104/2026. [Setembro, p. 52](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-52)
+- [Acórdão 315/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-315-2026.md) · TC/001753/2015. [Setembro, p. 53](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-53)
+- [Acórdão 357/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-357-2026.md) · TC/009982/2025. [Setembro, p. 55](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-55)
+- [Acórdão 338/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-338-2026.md) · TC/012914/2025. [Setembro, p. 56](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-56)
+- [Acórdão 264/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-264-2026.md) · TC/007147/2026. [Setembro, p. 57](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-57)
+- [Acórdão 445/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-445-2026.md) · TC/002366/2026. [Setembro, p. 59](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-59)
+- [Acórdão 323/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-323-2026.md) · TC/013831/2025. [Setembro, p. 60](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-60)
+- [Acórdão 322/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-322-2026.md) · TC/006691/2026. [Setembro, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-61)
+- [Acórdão 277/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-277-2026.md) · TC/008048/2026. [Setembro, p. 66](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-66)
+- [Acórdão 286/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-286-2026.md) · TC/010599/2025. [Setembro, p. 67](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-67)
+- [Acórdão 282/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-282-2026.md) · TC/010530/2025. [Setembro, p. 69](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-69)
+- [Acórdão 461/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-461-2026.md) · TC/006614/2026. [Setembro, p. 71](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-71)
+- [Acórdão 473/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-473-2026.md) · TC/009976/2026. [Setembro, p. 73](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-73)
+- [Acórdão 450/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-450-2026.md) · TC/010267/2026. [Setembro, p. 76](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-76)
+- [Acórdão 458/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-458-2026.md) · TC/009393/2026. [Setembro, p. 77](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-77)
+- [Acórdão 468/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-468-2026.md) · TC/009468/2026. [Setembro, p. 79](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-79)
+- Acórdão 443/2026 · Pleno. Referências divergentes: TC/000487/2026, TC/013527/2025. [Setembro, p. 80](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-80) · [Setembro, p. 93](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-93)
+- [Acórdão 432/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-432-2026.md) · TC/008090/2026. [Setembro, p. 81](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-81)
+- [Acórdão 454/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-454-2026.md) · TC/007781/2026. [Setembro, p. 83](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-83)
+- [Acórdão 345/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-345-2026.md) · TC/000494/2023. [Setembro, p. 84](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-84)
+- [Acórdão 469/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-469-2026.md) · TC/009494/2026. [Setembro, p. 86](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-86)
+- [Acórdão 488/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-488-2026.md) · TC/011342/2026. [Setembro, p. 87](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-87)
+- [Acórdão 448/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-448-2026.md) · TC/015282/2025. [Setembro, p. 90](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-90)
+- [Acórdão 335/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-335-2026.md) · TC/015465/2025. [Setembro, p. 92](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-92)
+- [Acórdão 331/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-331-2026.md) · TC/000202/2026. [Setembro, p. 95](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-95)
+- [Acórdão 314-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-314-a-2026.md) · TC/007405/2023. [Setembro, p. 96](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-96)
+- [Acórdão 326-E/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-326-e-2026.md) · TC/015464/2025. [Setembro, p. 97](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-97)
+- [Acórdão 333/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-333-2026.md) · TC/011502/2025. [Setembro, p. 101](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2026.md#página-101)
+- [Acórdão 394/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-394-2026.md) · TC/007773/2026. [Agosto, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-9)
+- [Acórdão 243/2026 · 1ª Câmara](../sum/tcepi-sum-19.md) · TC/005754/2025. [Agosto, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-12) · [Julho, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-18)
+- [Acórdão 412/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-412-2026.md) · TC/008011/2026. [Agosto, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-14)
+- [Acórdão 383/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-383-2026.md) · TC/015618/2025. [Agosto, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-16)
+- [Acórdão 383/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-383-2026.md) · TC/013536/2025. [Agosto, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-18)
+- [Acórdão 269/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-269-2026.md) · TC/001260/2026. [Agosto, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-20)
+- [Acórdão 297/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-297-2026.md) · TC/014749/2025. [Agosto, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-22)
+- [Acórdão 409/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-409-2026.md) · TC/009040/2026. [Agosto, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-26)
+- [Acórdão 256/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-256-2026.md) · TC/014908/2025. [Agosto, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-28)
+- [Acórdão 373/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-373-2026.md) · TC/007402/2026. [Agosto, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-31)
+- [Acórdão 253/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-253-2026.md) · TC/015287/2025. [Agosto, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-33)
+- [Acórdão 416/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-416-2026.md) · TC/003676/2026. [Agosto, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-35)
+- [Acórdão 282/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-282-2026.md) · TC/002304/2026. [Agosto, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-37)
+- [Acórdão 268/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-268-2026.md) · TC/014614/2025. [Agosto, p. 39](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-39)
+- [Acórdão 330/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-330-2026.md) · TC/004354/2026. [Agosto, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-40)
+- [Acórdão 296/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-296-2026.md) · TC/014247/2024. [Agosto, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-42)
+- [Acórdão 287/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-287-2026.md) · TC/012575/2024. [Agosto, p. 43](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-43)
+- [Acórdão 398/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-398-2026.md) · TC/008526/2026. [Agosto, p. 45](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-45)
+- [Acórdão 275/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-275-2026.md) · TC/006559/2026. [Agosto, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-46)
+- [Acórdão 271/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-271-2026.md) · TC/008431/2026. [Agosto, p. 48](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-48)
+- [Acórdão 295/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-295-2026.md) · TC/008638/2026. [Agosto, p. 50](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-50)
+- [Acórdão 408/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-408-2026.md) · TC/009792/2026. [Agosto, p. 52](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-52)
+- [Acórdão 407/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-407-2026.md) · TC/009853/2026. [Agosto, p. 55](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-55)
+- [Acórdão 410/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-410-2026.md) · TC/009028/2026. [Agosto, p. 57](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-57)
+- [Acórdão 403/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-403-2026.md) · TC/009027/2026. [Agosto, p. 59](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-59)
+- [Acórdão 377/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-377-2026.md) · TC/006734/2026. [Agosto, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-61)
+- [Acórdão 376/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-376-2026.md) · TC/012301/2025. [Agosto, p. 63](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-63)
+- [Acórdão 245/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-245-2026.md) · TC/004403/2026. [Agosto, p. 64](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-64) · [Julho, p. 113](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-113)
+- [Acórdão 298/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-298-2026.md) · TC/013975/2025. [Agosto, p. 66](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-66)
+- [Acórdão 430/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-430-2026.md) · TC/009719/2026. [Agosto, p. 68](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-68)
+- [Acórdão 400/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-400-2026.md) · TC/009093/2024. [Agosto, p. 70](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-70)
+- [Acórdão 366/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-366-2026.md) · TC/008943/2026. [Agosto, p. 72](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2026.md#página-72)
+- [Acórdão 362/2026 · Pleno](../cons/tcepi-consulta-62882.md) · TC/003509/2026. [Julho, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-15)
+- [Acórdão 317/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-317-2026.md) · TC/015301/2025. [Julho, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-20)
+- [Acórdão 270/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-270-2026.md) · TC/013770/2025. [Julho, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-23)
+- [Acórdão 226/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-226-2026.md) · TC/007981/2024. [Julho, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-25)
+- [Acórdão 271/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-271-2026.md) · TC/013343/2025. [Julho, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-29)
+- [Acórdão 348/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-348-2026.md) · TC/007039/2024. [Julho, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-31)
+- [Acórdão 236/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-236-2026.md) · TC/001811/2026. [Julho, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-33)
+- [Acórdão 263-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-263-a-2026.md) · TC/010500/2025. [Julho, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-35)
+- [Acórdão 268-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-268-a-2026.md) · TC/001395/2026. [Julho, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-37)
+- [Acórdão 214/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-214-2026.md) · TC/000135/2026. [Julho, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-38)
+- [Acórdão 213/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-213-2026.md) · TC/000052/2026. [Julho, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-40)
+- [Acórdão 200/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-200-2026.md) · TC/006507/2025. [Julho, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-42)
+- [Acórdão 218/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-218-2026.md) · TC/014786/2025. [Julho, p. 49](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-49)
+- [Acórdão 321/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-321-2026.md) · TC/015905/2025. [Julho, p. 56](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-56)
+- [Acórdão 335/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-335-2026.md) · TC/015905/2025. [Julho, p. 58](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-58)
+- [Acórdão 261/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-261-2026.md) · TC/009497/2025. [Julho, p. 59](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-59)
+- [Acórdão 260-B/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-260-b-2026.md) · TC/005775/2025. [Julho, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-61) · [Julho, p. 66](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-66)
+- [Acórdão 260-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-260-a-2026.md) · TC/005775/2025. [Julho, p. 62](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-62) · [Julho, p. 67](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-67)
+- [Acórdão 235/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-235-2026.md) · TC/009403/2025. [Julho, p. 63](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-63)
+- [Acórdão 260-D/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-260-d-2026.md) · TC/005775/2025. [Julho, p. 64](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-64)
+- [Acórdão 217/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-217-2026.md) · TC/011935/2024. [Julho, p. 69](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-69)
+- [Acórdão 245/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-245-2026.md) · TC/013906/2025. [Julho, p. 71](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-71)
+- [Acórdão 242/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-242-2026.md) · TC/010857/2025. [Julho, p. 72](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-72)
+- [Acórdão 264/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-264-2026.md) · TC/000216/2026. [Julho, p. 73](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-73)
+- [Acórdão 223/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-223-2026.md) · TC/004725/2026. [Julho, p. 76](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-76)
+- [Acórdão 210/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-210-2026.md) · TC/006468/2026. [Julho, p. 78](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-78)
+- [Acórdão 211/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-211-2026.md) · TC/008208/2025. [Julho, p. 80](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-80) · [Julho, p. 82](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-82)
+- [Acórdão 314/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-314-2026.md) · TC/005857/2026. [Julho, p. 84](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-84)
+- [Acórdão 323/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-323-2026.md) · TC/009026/2024. [Julho, p. 88](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-88)
+- [Acórdão 322/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-322-2026.md) · TC/006311/2026. [Julho, p. 90](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-90)
+- [Acórdão 344/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-344-2026.md) · TC/004334/2026. [Julho, p. 91](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-91)
+- [Acórdão 251/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-251-2026.md) · TC/005575/2026. [Julho, p. 93](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-93)
+- [Acórdão 345/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-345-2026.md) · TC/006909/2025. [Julho, p. 94](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-94)
+- [Acórdão 228/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-228-2026.md) · TC/005310/2026. [Julho, p. 96](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-96)
+- [Acórdão 225/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-225-2026.md) · TC/006475/2026. [Julho, p. 98](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-98)
+- [Acórdão 236/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-236-2026.md) · TC/009571/2023. [Julho, p. 99](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-99)
+- [Acórdão 239/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-239-2026.md) · TC/006174/2023. [Julho, p. 100](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-100)
+- [Acórdão 201/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-201-2026.md) · TC/002057/2025. [Julho, p. 102](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-102)
+- [Acórdão 352/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-352-2026.md) · TC/008151/2026. [Julho, p. 104](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-104)
+- [Acórdão 325/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-325-2026.md) · TC/009077/2024. [Julho, p. 105](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-105)
+- [Acórdão 232/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-232-2026.md) · TC/005561/2026. [Julho, p. 107](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-107)
+- [Acórdão 250/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-250-2026.md) · TC/013814/2024. [Julho, p. 108](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-108)
+- [Acórdão 237/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-237-2026.md) · TC/001994/2026. [Julho, p. 109](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-109)
+- [Acórdão 232/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-232-2026.md) · TC/013167/2025. [Julho, p. 116](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-116)
+- [Acórdão 244/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-244-2026.md) · TC/012157/2025. [Julho, p. 120](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-120)
+- [Acórdão 243/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-243-2026.md) · TC/008864/2024. [Julho, p. 122](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-122)
+- [Acórdão 258/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-258-2026.md) · TC/001780/2026. [Julho, p. 124](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-124)
+- [Acórdão 260/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-260-2026.md) · TC/005775/2025. [Julho, p. 126](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-126)
+- [Acórdão 244/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-244-2026.md) · TC/014488/2025. [Julho, p. 127](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-127)
+- [Acórdão 268/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-268-2026.md) · TC/001395/2026. [Julho, p. 128](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-128)
+- [Acórdão 319/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-319-2026.md) · TC/007782/2026. [Julho, p. 133](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-133)
+- [Acórdão 231/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-231-2026.md) · TC/000163/2026. [Julho, p. 135](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-135)
+- [Acórdão 241/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-241-2026.md) · TC/010004/2025. [Julho, p. 137](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-137)
+- [Acórdão 259/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-259-2026.md) · TC/014963/2025. [Julho, p. 139](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2026.md#página-139)
+
+## Janeiro a junho de 2026
+
+- [Acórdão 490/2025 · Pleno](../cons/tcepi-consulta-59921.md) · TC/008662/2025. [Janeiro, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-6)
+- [Acórdão 528/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-528-2025.md) · TC/005754/2025. [Janeiro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-8)
+- [Acórdão 502/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-502-2025.md) · TC/003951/2024. [Janeiro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-11)
+- [Acórdão 502-A/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-502-a-2025.md) · TC/003951/2024. [Janeiro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-13)
+- [Acórdão 481-B/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-481-b-2025.md) · TC/003950/2024. [Janeiro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-14)
+- [Acórdão 9/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-9-2025.md) · TC/000423/2025. [Janeiro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-16)
+- [Acórdão 510/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-510-2025.md) · TC/013352/2025. [Janeiro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-18)
+- [Acórdão 535/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-535-2025.md) · TC/008080/2023. [Janeiro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-21)
+- [Acórdão 500/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-500-2025.md) · TC/010383/2025. [Janeiro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2026.md#página-23)
+- [Acórdão 16/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-16-2026.md) · TC/006336/2020. [Fevereiro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-7)
+- [Acórdão 38/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-38-2026.md) · TC/013395/2023. [Fevereiro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-8)
+- [Acórdão 23/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-23-2026.md) · TC/010542/2025. [Fevereiro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-10)
+- [Acórdão 1/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1-2026.md) · TC/008480/2025. [Fevereiro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-12)
+- [Acórdão 40/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-40-2026.md) · TC/010612/2025. [Fevereiro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-14)
+- [Acórdão 3/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3-2026.md) · TC/014598/2025. [Fevereiro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-16)
+- [Acórdão 36/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-36-2026.md) · TC/001517/2025. [Fevereiro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-17)
+- [Acórdão 13/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-13-2026.md) · TC/015267/2024. [Fevereiro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-19)
+- [Acórdão 58/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-58-2026.md) · TC/004436/2025. [Fevereiro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-21)
+- [Acórdão 25/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-25-2026.md) · TC/018191/2021. [Fevereiro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-24)
+- [Acórdão 46/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-46-2026.md) · TC/013141/2025. [Fevereiro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-26)
+- [Acórdão 60/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-60-2026.md) · TC/006101/2025. [Fevereiro, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-27)
+- [Acórdão 22/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-22-2026.md) · TC/010052/2025. [Fevereiro, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-29)
+- [Acórdão 36/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-36-2026.md) · TC/015119/2025. [Fevereiro, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-31)
+- [Acórdão 24/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-24-2026.md) · TC/009615/2025. [Fevereiro, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-33)
+- [Acórdão 1-B/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1-b-2026.md) · TC/008480/2025. [Fevereiro, p. 34](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-34)
+- [Acórdão 33/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-33-2026.md) · TC/006920/2025. [Fevereiro, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-35)
+- [Acórdão 30/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-30-2026.md) · TC/012464/2024. [Fevereiro, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2026.md#página-38)
+- [Acórdão 79/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-79-2026.md) · TC/013340/2024. [Marco, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-7)
+- [Acórdão 66-D/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-66-d-2026.md) · TC/009332/2024. [Marco, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-9)
+- [Acórdão 63/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-63-2026.md) · TC/012398/2025. [Marco, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-10)
+- [Acórdão 58-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-58-a-2026.md) · TC/006027/2024. [Marco, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-11)
+- Acórdão 61/2026 · 2ª Câmara. Processos divergentes no boletim: TC/003432/2025, TC/003896/2026. [Marco, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-13) · [Maio, p. 134](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-134)
+- [Acórdão 59/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-59-2026.md) · TC/014924/2024. [Marco, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-14)
+- [Acórdão 79/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-79-2026.md) · TC/003474/2025. [Marco, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-15)
+- [Acórdão 103/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-103-2026.md) · TC/012890/2025. [Marco, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-16)
+- [Acórdão 46/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-46-2026.md) · TC/009854/2025. [Marco, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-18)
+- [Acórdão 57/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-57-2026.md) · TC/000696/2026. [Marco, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-19)
+- [Acórdão 41/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-41-2026.md) · TC/001517/2025. [Marco, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-20)
+- [Acórdão 67/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-67-2026.md) · TC/007754/2025. [Marco, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-22)
+- [Acórdão 43/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-43-2026.md) · TC/004149/2025. [Marco, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-24)
+- [Acórdão 42/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-42-2026.md) · TC/008450/2025. [Marco, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-26)
+- [Acórdão 83/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-83-2026.md) · TC/001334/2026. [Marco, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-28)
+- [Acórdão 72/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-72-2026.md) · TC/000235/2026. [Marco, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-30)
+- [Acórdão 87/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-87-2026.md) · TC/001730/2026. [Marco, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-31)
+- [Acórdão 74/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-74-2026.md) · TC/001428/2026. [Marco, p. 34](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-34)
+- [Acórdão 76/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-76-2026.md) · TC/011944/2025. [Marco, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-35)
+- [Acórdão 84/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-84-2026.md) · TC/010804/2024. [Marco, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-37)
+- [Acórdão 94/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-94-2026.md) · TC/015457/2025. [Marco, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-38)
+- [Acórdão 82/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-82-2026.md) · TC/011560/2024. [Marco, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-40)
+- [Acórdão 120/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-120-2026.md) · TC/013306/2020. [Marco, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-41)
+- [Acórdão 2/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2-2026.md) · TC/009435/2025. [Marco, p. 43](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-43)
+- [Acórdão 65/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-65-2026.md) · TC/005246/2025. [Marco, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2026.md#página-46)
+- [Acórdão 121/2026 · Pleno](../cons/tcepi-consulta-61609.md) · TC/011909/2025. [Abril, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-7)
+- [Acórdão 135/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-135-2026.md) · TC/001790/2026. [Abril, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-10)
+- [Acórdão 143/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-143-2026.md) · TC/004914/2025. [Abril, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-12) · [Abril, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-14)
+- [Acórdão 119/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-119-2026.md) · TC/015869/2025. [Abril, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-15)
+- [Acórdão 110/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-110-2026.md) · TC/010015/2025. [Abril, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-18)
+- [Acórdão 105/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-105-2026.md) · TC/010350/2025. [Abril, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-19)
+- [Acórdão 115-B/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-115-b-2026.md) · TC/010611/2025. [Abril, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-20)
+- [Acórdão 94/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-94-2026.md) · TC/010792/2025. [Abril, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-21)
+- [Acórdão 97/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-97-2026.md) · TC/004398/2025. [Abril, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-23)
+- [Acórdão 100/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-100-2026.md) · TC/001290/2026. [Abril, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-25)
+- [Acórdão 99/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-99-2026.md) · TC/012538/2025. [Abril, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-27)
+- [Acórdão 95/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-95-2026.md) · TC/009989/2025. [Abril, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-27)
+- [Acórdão 94-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-94-a-2026.md) · TC/006201/2024. [Abril, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-29)
+- [Acórdão 92/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-92-2026.md) · TC/009481/2025. [Abril, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-31)
+- [Acórdão 145/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-145-2026.md) · TC/002239/2026. [Abril, p. 34](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-34)
+- [Acórdão 146/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-146-2026.md) · TC/002248/2026. [Abril, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-37)
+- [Acórdão 140/2026 · Pleno](../pu/tcepi-pu-007047-2026.md) · TC/009074/2024. [Abril, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-40)
+- [Acórdão 154/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-154-2026.md) · TC/014549/2024. [Abril, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-41)
+- [Acórdão 99/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-99-2026.md) · TC/008158/2025. [Abril, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-42)
+- [Acórdão 155/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-155-2026.md) · TC/001272/2026. [Abril, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2026.md#página-46)
+- Acórdão 216/2026 · Pleno · TC/002022/2026. Mais de uma ficha candidata. [Maio, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-11)
+- [Acórdão 217-A/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-217-a-2026.md) · TC/005752/2025. [Maio, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-13)
+- [Acórdão 103/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-103-2026.md) · TC/010649/2025. [Maio, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-15)
+- [Acórdão 148/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-148-2026.md) · TC/011563/2025. [Maio, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-18)
+- [Acórdão 144/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-144-2026.md) · TC/007873/2025. [Maio, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-20)
+- [Acórdão 153/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-153-2026.md) · TC/011048/2025. [Maio, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-21)
+- [Acórdão 168/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-168-2026.md) · TC/013203/2025. [Maio, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-29)
+- [Acórdão 145/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-145-2026.md) · TC/009865/2024. [Maio, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-31)
+- [Acórdão 167/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-167-2026.md) · TC/012993/2025. [Maio, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-33)
+- [Acórdão 163/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-163-2026.md) · TC/013047/2025. [Maio, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-35)
+- [Acórdão 103-B/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-103-b-2026.md) · TC/010649/2025. [Maio, p. 36](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-36)
+- [Acórdão 141/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-141-2026.md) · TC/015159/2025. [Maio, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-38)
+- [Acórdão 130/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-130-2026.md) · TC/006985/2025. [Maio, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-40)
+- [Acórdão 132/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-132-2026.md) · TC/014159/2025. [Maio, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-42)
+- [Acórdão 176/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-176-2026.md) · TC/001080/2026. [Maio, p. 43](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-43)
+- [Acórdão 154/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-154-2026.md) · TC/010692/2025. [Maio, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-46)
+- [Acórdão 109/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-109-2026.md) · TC/004691/2025. [Maio, p. 48](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-48)
+- [Acórdão 126-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-126-a-2026.md) · TC/003917/2025. [Maio, p. 50](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-50)
+- Acórdão 166/2026 · Pleno. Processos divergentes no boletim: TC/011893/2025, TC/013067/2025. [Maio, p. 53](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-53) · [Maio, p. 72](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-72)
+- [Acórdão 193/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-193-2026.md) · TC/006678/2025. [Maio, p. 57](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-57)
+- [Acórdão 156/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-156-2026.md) · TC/010406/2025. [Maio, p. 59](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-59)
+- [Acórdão 234/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-234-2026.md) · TC/001707/2026. [Maio, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-61)
+- [Acórdão 138/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-138-2026.md) · TC/002105/2025. [Maio, p. 63](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-63)
+- [Acórdão 196/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-196-2026.md) · TC/012634/2024. [Maio, p. 64](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-64)
+- [Acórdão 129/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-129-2026.md) · TC/000334/2026. [Maio, p. 65](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-65)
+- [Acórdão 199/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-199-2026.md) · TC/011960/2025. [Maio, p. 67](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-67)
+- [Acórdão 126/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-126-2026.md) · TC/010930/2025. [Maio, p. 69](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-69)
+- [Acórdão 136/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-136-2026.md) · TC/009162/2025. [Maio, p. 71](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-71)
+- [Acórdão 204/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-204-2026.md) · TC/009094/2024. [Maio, p. 78](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-78)
+- [Acórdão 225/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-225-2026.md) · TC/009476/2025. [Maio, p. 82](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-82)
+- [Acórdão 212/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-212-2026.md) · TC/010901/2025. [Maio, p. 88](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-88)
+- [Acórdão 171/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-171-2026.md) · TC/009099/2024. [Maio, p. 90](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-90)
+- [Acórdão 187/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-187-2026.md) · TC/003580/2026. [Maio, p. 92](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-92)
+- [Acórdão 161/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-161-2026.md) · TC/000923/2026. [Maio, p. 96](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-96)
+- [Acórdão 145/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-145-2026.md) · TC/012357/2025. [Maio, p. 98](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-98)
+- [Acórdão 121/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-121-2026.md) · TC/012079/2025. [Maio, p. 100](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-100)
+- [Acórdão 195/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-195-2026.md) · TC/003008/2026. [Maio, p. 102](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-102)
+- [Acórdão 243/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-243-2026.md) · TC/000126/2026. [Maio, p. 104](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-104) · [Junho, p. 71](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-71)
+- [Acórdão 236/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-236-2026.md) · TC/003134/2026. [Maio, p. 105](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-105)
+- [Acórdão 235/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-235-2026.md) · TC/000848/2026. [Maio, p. 107](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-107)
+- [Acórdão 215/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-215-2026.md) · TC/002640/2026. [Maio, p. 110](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-110)
+- [Acórdão 232/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-232-2026.md) · TC/004341/2026. [Maio, p. 112](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-112)
+- [Acórdão 223/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-223-2026.md) · TC/013039/2025. [Maio, p. 113](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-113)
+- [Acórdão 202/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-202-2026.md) · TC/002448/2026. [Maio, p. 115](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-115)
+- [Acórdão 201/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-201-2026.md) · TC/015355/2025. [Maio, p. 117](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-117)
+- [Acórdão 158/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-158-2026.md) · TC/013830/2025. [Maio, p. 118](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-118)
+- [Acórdão 30/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-30-2026.md) · TC/006897/2024. [Maio, p. 125](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-125)
+- [Acórdão 164/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-164-2026.md) · TC/010403/2025. [Maio, p. 128](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-128)
+- [Acórdão 155/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-155-2026.md) · TC/015263/2024. [Maio, p. 130](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-130)
+- [Acórdão 192/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-192-2026.md) · TC/005261/2025. [Maio, p. 131](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-131)
+- [Acórdão 179/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-179-2026.md) · TC/003894/2026. [Maio, p. 133](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-133)
+- [Acórdão 162/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-162-2026.md) · TC/010414/2025. [Maio, p. 136](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-136)
+- [Acórdão 173/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-173-2026.md) · TC/012301/2025. [Maio, p. 138](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-138)
+- [Acórdão 189/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-189-2026.md) · TC/015303/2025. [Maio, p. 142](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-142)
+- [Acórdão 129/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-129-2026.md) · TC/013977/2025. [Maio, p. 143](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-143)
+- [Acórdão 131/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-131-2026.md) · TC/013019/2025. [Maio, p. 55](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-55)
+- [Acórdão 183/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-183-2026.md) · TC/009665/2025. [Maio, p. 73](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-73)
+- [Acórdão 93/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-93-2026.md) · TC/014190/2025. [Maio, p. 95](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-95)
+- [Acórdão 113/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-113-2026.md) · TC/015266/2024. [Maio, p. 140](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2026.md#página-140)
+- [Acórdão 182/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-182-2026.md) · TC/014493/2025. [Junho, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-10)
+- [Acórdão 188/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-188-2026.md) · TC/013298/2025. [Junho, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-13)
+- [Acórdão 186-C/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-186-c-2026.md) · TC/013022/2025. [Junho, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-14)
+- [Acórdão 199/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-199-2026.md) · TC/014900/2025. [Junho, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-16)
+- [Acórdão 255/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-255-2026.md) · TC/009289/2025. [Junho, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-18)
+- [Acórdão 191/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-191-2026.md) · TC/015022/2025. [Junho, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-19)
+- [Acórdão 266/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-266-2026.md) · TC/011013/2024. [Junho, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-23)
+- [Acórdão 211/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-211-2026.md) · TC/013578/2025. [Junho, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-27)
+- [Acórdão 210/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-210-2026.md) · TC/009325/2024. [Junho, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-30)
+- [Acórdão 224/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-224-2026.md) · TC/000930/2026. [Junho, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-32)
+- [Acórdão 294-A/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-294-a-2026.md) · TC/010437/2023. [Junho, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-33)
+- [Acórdão 308/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-308-2026.md) · TC/006219/2026. [Junho, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-35)
+- [Acórdão 190/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-190-2026.md) · TC/013829/2025. [Junho, p. 36](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-36)
+- [Acórdão 189/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-189-2026.md) · TC/014788/2025. [Junho, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-38)
+- [Acórdão 191/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-191-2026.md) · TC/001706/2026. [Junho, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-41)
+- [Acórdão 183/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-183-2026.md) · TC/004405/2025. [Junho, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-42)
+- [Acórdão 184/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-184-2026.md) · TC/010647/2025. [Junho, p. 45](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-45)
+- [Acórdão 186/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-186-2026.md) · TC/013022/2025. [Junho, p. 47](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-47)
+- [Acórdão 257/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-257-2026.md) · TC/002582/2026. [Junho, p. 49](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-49)
+- [Acórdão 272-A/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-272-a-2026.md) · TC/004821/2024. [Junho, p. 52](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-52)
+- [Acórdão 189/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-189-2026.md) · TC/010520/2025. [Junho, p. 55](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-55)
+- [Acórdão 293/2026 · Pleno](../prej/tcepi-prej-1.md) · TC/013423/2025. [Junho, p. 58](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-58)
+- [Acórdão 239/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-239-2026.md) · TC/009081/2025. [Junho, p. 59](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-59)
+- [Acórdão 166/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-166-2026.md) · TC/012813/2025. [Junho, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-61)
+- [Acórdão 178/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-178-2026.md) · TC/010879/2025. [Junho, p. 63](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-63)
+- [Acórdão 199/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-199-2026.md) · TC/013065/2024. [Junho, p. 65](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-65)
+- [Acórdão 177/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-177-2026.md) · TC/004141/2026. [Junho, p. 66](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-66)
+- [Acórdão 261/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-261-2026.md) · TC/015141/2024. [Junho, p. 69](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-69)
+- [Acórdão 282/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-282-2026.md) · TC/004895/2026. [Junho, p. 73](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-73)
+- [Acórdão 274/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-274-2026.md) · TC/004883/2025. [Junho, p. 75](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-75)
+- [Acórdão 301/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-301-2026.md) · TC/004692/2026. [Junho, p. 77](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-77)
+- [Acórdão 159-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-159-a-2026.md) · TC/013824/2025. [Junho, p. 78](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-78)
+- [Acórdão 256/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-256-2026.md) · TC/015596/2025. [Junho, p. 80](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-80)
+- [Acórdão 176/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-176-2026.md) · TC/004346/2026. [Junho, p. 81](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-81)
+- [Acórdão 260/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-260-2026.md) · TC/004198/2026. [Junho, p. 82](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-82)
+- [Acórdão 281/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-281-2026.md) · TC/005840/2026. [Junho, p. 85](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-85)
+- [Acórdão 219/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-219-2026.md) · TC/006956/2025. [Junho, p. 88](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-88)
+- [Acórdão 199-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-199-a-2026.md) · TC/014900/2025. [Junho, p. 89](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-89)
+- [Acórdão 303/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-303-2026.md) · TC/005392/2026. [Junho, p. 91](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-91)
+- [Acórdão 280/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-280-2026.md) · TC/005658/2026. [Junho, p. 93](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-93)
+- [Acórdão 283-B/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-283-b-2026.md) · TC/005186/2018. [Junho, p. 95](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-95)
+- [Acórdão 299/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-299-2026.md) · TC/014841/2025. [Junho, p. 97](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-97)
+- [Acórdão 262/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-262-2026.md) · TC/015140/2024. [Junho, p. 102](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-102)
+- [Acórdão 263/2026 · Pleno](tcepi-jurisprudencia-selecionada-pleno-263-2026.md) · TC/004203/2026. [Junho, p. 104](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-104)
+- [Acórdão 182/2026 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-182-2026.md) · TC/005183/2025. [Junho, p. 105](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-105)
+- [Acórdão 215-A/2026 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-215-a-2026.md) · TC/013996/2024. [Junho, p. 107](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2026.md#página-107)
+
+## Boletins de 2025
+
+- [Acórdão 299/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-299-2025.md) · TC/011894/2024. [Agosto, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-12) · [Setembro, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-20)
+- [Acórdão 331/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-331-2025.md) · TC/008145/2023. [Agosto, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-14)
+- [Acórdão 267/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-267-2025.md) · TC/004357/2025. [Agosto, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-17)
+- [Acórdão 300/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-300-2025.md) · TC/012945/2024. [Agosto, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-19)
+- [Acórdão 295/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-295-2025.md) · TC/015247/2024. [Agosto, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-20)
+- [Acórdão 304/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-304-2025.md) · TC/012455/2023. [Agosto, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-24)
+- [Acórdão 305/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-305-2025.md) · TC/003949/2024. [Agosto, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-26)
+- [Acórdão 213-A/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-213-a-2025.md) · TC/007748/2024. [Agosto, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-28)
+- [Acórdão 270/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-270-2025.md) · TC/010825/2023. [Agosto, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-30)
+- [Acórdão 321/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-321-2025.md) · TC/002894/2024. [Agosto, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-31)
+- [Acórdão 321/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-321-2025.md) · TC/014782/2024. [Agosto, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-33)
+- [Acórdão 325/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-325-2025.md) · TC/007820/2024. [Agosto, p. 34](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-34)
+- [Acórdão 272/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-272-2025.md) · TC/013677/2024. [Agosto, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-38)
+- [Acórdão 289/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-289-2025.md) · TC/007834/2025. [Agosto, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-40)
+- [Acórdão 284/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-284-2025.md) · TC/005738/2025. [Agosto, p. 43](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-43)
+- [Acórdão 286/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-286-2025.md) · TC/014797/2024. [Agosto, p. 44](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-44)
+- [Acórdão 515/2025 · Pleno](../cons/tcepi-consulta-59852.md) · TC/006075/2025. [Dezembro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-7)
+- [Acórdão 520/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-520-2025.md) · TC/006497/2024. [Dezembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-9)
+- [Acórdão 512/2025 · Pleno](../cons/tcepi-consulta-59927.md) · TC/008783/2025. [Dezembro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-10)
+- [Acórdão 403/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-403-2025.md) · TC/004199/2025. [Dezembro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-12)
+- [Acórdão 407/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-407-2025.md) · TC/001224/2023. [Dezembro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-13)
+- [Acórdão 481/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-481-2025.md) · TC/013600/2025. [Dezembro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-15)
+- [Acórdão 494/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-494-2025.md) · TC/007226/2025. [Dezembro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-16)
+- [Acórdão 460/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-460-2025.md) · TC/011923/2025. [Dezembro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-18)
+- [Acórdão 481/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-481-2025.md) · TC/003610/2025. [Dezembro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-21)
+- [Acórdão 505/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-505-2025.md) · TC/009294/2025. [Dezembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-23)
+- [Acórdão 495/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-495-2025.md) · TC/006212/2024. [Dezembro, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-25)
+- [Acórdão 457/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-457-2025.md) · TC/010789/2024. [Dezembro, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-27)
+- [Acórdão 456/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-456-2025.md) · TC/012405/2025. [Dezembro, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-29)
+- [Acórdão 462/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-462-2025.md) · TC/010760/2023. [Dezembro, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-31)
+- [Acórdão 496/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-496-2025.md) · TC/005795/2025. [Dezembro, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-33)
+- [Acórdão 467/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-467-2025.md) · TC/006707/2024. [Dezembro, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-35)
+- [Acórdão 458/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-458-2025.md) · TC/004395/2025. [Dezembro, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-37)
+- [Acórdão 483/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-483-2025.md) · TC/007453/2024. [Dezembro, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-38)
+- [Acórdão 487/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-487-2025.md) · TC/013177/2025. [Dezembro, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-40)
+- [Acórdão 465/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-465-2025.md) · TC/005048/2025. [Dezembro, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2025.md#página-42)
+- [Acórdão 206/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-206-2025.md) · TC/001994/2025. [Julho, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-35)
+- [Acórdão 216/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-216-2025.md) · TC/002525/2025. [Julho, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-38)
+- [Acórdão 227/2025 · Pleno](../cons/tcepi-consulta-56687.md) · TC/003371/2025. [Julho, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-9)
+- [Acórdão 208/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-208-2025.md) · TC/005098/2025. [Julho, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-11) · [Junho, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-7)
+- [Acórdão 262/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-262-2025.md) · TC/009865/2024. [Julho, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-16)
+- [Acórdão 231/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-231-2025.md) · TC/012070/2024. [Julho, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-19)
+- [Acórdão 232/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-232-2025.md) · TC/010998/2024. [Julho, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-22)
+- [Acórdão 229/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-229-2025.md) · TC/007204/2024. [Julho, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-23)
+- [Acórdão 192/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-192-2025.md) · TC/002057/2025. [Julho, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-33)
+- [Acórdão 277/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-277-2025.md) · TC/001245/2025. [Julho, p. 36](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-36)
+- [Acórdão 177/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-177-2025.md) · TC/013960/2024. [Junho, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-13)
+- [Acórdão 170/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-170-2025.md) · TC/012682/2024. [Junho, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-16)
+- [Acórdão 222-A/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-222-a-2025.md) · TC/007909/2024. [Junho, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-17)
+- [Acórdão 248/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-248-2025.md) · TC/014476/2024. [Junho, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-21)
+- [Acórdão 253-A/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-253-a-2025.md) · TC/005810/2024. [Junho, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-22)
+- [Acórdão 198/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-198-2025.md) · TC/002355/2024. [Junho, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-24)
+- [Acórdão 215/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-215-2025.md) · TC/000914/2025. [Junho, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-38)
+- [Acórdão 197/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-197-2025.md) · TC/014176/2024. [Junho, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-40)
+- [Acórdão 181-A/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-181-a-2025.md) · TC/005632/2023. [Junho, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-41)
+- [Acórdão 251/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-251-2025.md) · TC/014541/2024. [Junho, p. 47](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-47)
+- [Acórdão 437/2025 · Pleno](../cons/tcepi-consulta-59213.md) · TC/010570/2025. [Novembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-9)
+- [Acórdão 427/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-427-2025.md) · TC/005202/2025. [Novembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-11)
+- [Acórdão 447-A/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-447-a-2025.md) · TC/06276/2025. [Novembro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-13)
+- [Acórdão 444/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-444-2025.md) · TC/009553/2024. [Novembro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-15)
+- [Acórdão 445/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-445-2025.md) · TC/012946/2024. [Novembro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-17)
+- [Acórdão 350-B/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-350-b-2025.md) · TC/001454/2025. [Novembro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-19)
+- [Acórdão 442-A/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-442-a-2025.md) · TC/011777/2024. [Novembro, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-20)
+- [Acórdão 429/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-429-2025.md) · TC/007563/2025. [Novembro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-22)
+- [Acórdão 389/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-389-2025.md) · TC/010620/2025. [Novembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-23)
+- [Acórdão 444/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-444-2025.md) · TC/001502/2025. [Novembro, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-25)
+- [Acórdão 441/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-441-2025.md) · TC/011531/2025. [Novembro, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-29)
+- [Acórdão 436/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-436-2025.md) · TC/003935/2024. [Novembro, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-30)
+- [Acórdão 413/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-413-2025.md) · TC/009675/2025. [Novembro, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-32)
+- [Acórdão 414/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-414-2025.md) · TC/001814/2025. [Novembro, p. 36](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-36)
+- [Acórdão 456/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-456-2025.md) · TC/001483/2025. [Novembro, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-38)
+- [Acórdão 386/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-386-2025.md) · TC/016672/2020. [Novembro, p. 39](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2025.md#página-39)
+- [Acórdão 368/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-368-2025.md) · TC/010180/2025. [Outubro, p. 51](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-51)
+- [Acórdão 383/2025 · Pleno](../cons/tcepi-consulta-58671.md) · TC/006260/2025. [Outubro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-7)
+- [Acórdão 406/2025 · Pleno](../cons/tcepi-consulta-58727.md) · TC/003033/2025. [Outubro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-15)
+- [Acórdão 424/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-424-2025.md) · TC/003101/2024. [Outubro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-17)
+- [Acórdão 380/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-380-2025.md) · TC/003416/2025. [Outubro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-19)
+- [Acórdão 355/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-355-2025.md) · TC/010185/2023. [Outubro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-21)
+- [Acórdão 356/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-356-2025.md) · TC/011743/2024. [Outubro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-24)
+- [Acórdão 359/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-359-2025.md) · TC/003728/2025. [Outubro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-26)
+- [Acórdão 412/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-412-2025.md) · TC/006404/2025. [Outubro, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-27)
+- [Acórdão 363/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-363-2025.md) · TC/003204/2025. [Outubro, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-30)
+- [Acórdão 399/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-399-2025.md) · TC/001281/2025. [Outubro, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-32)
+- [Acórdão 416/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-416-2025.md) · TC/015281/2024. [Outubro, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-33)
+- [Acórdão 421/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-421-2025.md) · TC/005136/2024. [Outubro, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-35)
+- [Acórdão 377/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-377-2025.md) · TC/014727/2024. [Outubro, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-37)
+- [Acórdão 373/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-373-2025.md) · TC/013296/2024. [Outubro, p. 39](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-39)
+- [Acórdão 361/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-361-2025.md) · TC/006539/2025. [Outubro, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-41)
+- [Acórdão 356/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-356-2025.md) · TC/003430/2025. [Outubro, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-42)
+- [Acórdão 408/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-408-2025.md) · TC/003210/2025. [Outubro, p. 44](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-44)
+- [Acórdão 390/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-390-2025.md) · TC/003908/2025. [Outubro, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-46)
+- [Acórdão 357/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-357-2025.md) · TC/009540/2024. [Outubro, p. 48](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-48)
+- [Acórdão 318/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-318-2025.md) · TC/006069/2025. [Outubro, p. 49](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-49)
+- [Acórdão 406/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-406-2025.md) · TC/012531/2022. [Outubro, p. 56](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-56)
+- [Acórdão 403/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-403-2025.md) · TC/010226/2024. [Outubro, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2025.md#página-61)
+- Acórdão 281/2025 · Pleno. Processos divergentes no boletim: TC/003097/2025, TC/008938/2025. [Setembro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-8) · [Setembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-11)
+- [Acórdão 263/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-263-2025.md) · TC/002750/2025. [Setembro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-10)
+- [Acórdão 293/2025 · Pleno](../cons/tcepi-consulta-58195.md) · TC/003453/2025. [Setembro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-13)
+- [Acórdão 324/2025 · Pleno](../cons/tcepi-consulta-59062.md) · TC/004699/2025. [Setembro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-14)
+- [Acórdão 315/2025 · Pleno](../cons/tcepi-consulta-58366.md) · TC/004286/2025. [Setembro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-16)
+- [Acórdão 275/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-275-2025.md) · TC/004944/2025. [Setembro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-18)
+- [Acórdão 340/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-340-2025.md) · TC/007797/2025. [Setembro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-22)
+- [Acórdão 323/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-323-2025.md) · TC/009633/2020. [Setembro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-26)
+- [Acórdão 343/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-343-2025.md) · TC/006560/2024. [Setembro, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-28)
+- [Acórdão 309/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-309-2025.md) · TC/011223/2024. [Setembro, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-32)
+- [Acórdão 340/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-340-2025.md) · TC/000312/2025. [Setembro, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-33)
+- [Acórdão 347/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-347-2025.md) · TC/009331/2024. [Setembro, p. 36](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-36)
+- [Acórdão 294/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-294-2025.md) · TC/012484/2024. [Setembro, p. 37](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-37)
+- [Acórdão 357/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-357-2025.md) · TC/006615/2024. [Setembro, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-41)
+- [Acórdão 317/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-317-2025.md) · TC/001255/2025. [Setembro, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-42)
+- [Acórdão 385/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-385-2025.md) · TC/006709/2024. [Setembro, p. 46](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-46)
+- [Acórdão 337/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-337-2025.md) · TC/004244/2025. [Setembro, p. 48](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-48)
+- [Acórdão 296/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-296-2025.md) · TC/001881/2025. [Setembro, p. 49](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-49)
+- [Acórdão 299/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-299-2025.md) · TC/008259/2025. [Setembro, p. 50](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-50)
+- [Acórdão 355/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-355-2025.md) · TC/003209/2025. [Setembro, p. 52](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-52)
+- [Acórdão 347/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-347-2025.md) · TC/010937/2024. [Setembro, p. 55](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-55)
+- [Acórdão 339/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-339-2025.md) · TC/000447/2025. [Setembro, p. 56](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-56)
+- [Acórdão 331/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-331-2025.md) · TC/011711/2024. [Setembro, p. 59](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-59)
+- [Acórdão 338/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-338-2025.md) · TC/005059/2025. [Setembro, p. 61](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-61)
+- [Acórdão 345/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-345-2025.md) · TC/000283/2025. [Setembro, p. 62](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-62)
+- [Acórdão 282/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-282-2025.md) · TC/007467/2025. [Setembro, p. 63](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-63)
+- [Acórdão 363/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-363-2025.md) · TC/012528/2024. [Setembro, p. 64](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-64)
+- [Acórdão 279/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-279-2025.md) · TC/006464/2025. [Setembro, p. 66](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-66)
+- [Acórdão 314/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-314-2025.md) · TC/002914/2022. [Setembro, p. 70](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-70)
+- [Acórdão 356/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-356-2025.md) · TC/011768/2024. [Setembro, p. 73](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-73)
+- [Acórdão 342/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-342-2025.md) · TC/007101/2025. [Setembro, p. 76](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-76)
+- [Acórdão 308/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-308-2025.md) · TC/009107/2024. [Setembro, p. 78](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-78)
+- [Acórdão 330/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-330-2025.md) · TC/003518/2025. [Setembro, p. 81](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-81)
+- [Acórdão 339/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-339-2025.md) · TC/007801/2025. [Setembro, p. 82](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-82)
+- [Acórdão 267/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-267-2025.md) · TC/013571/2024. [Setembro, p. 84](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-84)
+- [Acórdão 329/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-329-2025.md) · TC/008861/2025. [Setembro, p. 88](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2025.md#página-88)
+- [Acórdão 110/2025 · Pleno](../cons/tcepi-consulta-55084.md) · TC/001812/2025. [Abril, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-7)
+- [Acórdão 123/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-123-2025.md) · TC/003475/2024. [Abril, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-9)
+- [Acórdão 73/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-73-2025.md) · TC/008762/2024. [Abril, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-11)
+- [Acórdão 116/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-116-2025.md) · TC/012091/2024. [Abril, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-12)
+- [Acórdão 86/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-86-2025.md) · TC/008248/2024. [Abril, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-14)
+- [Acórdão 130/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-130-2025.md) · TC/008523/2024. [Abril, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-15)
+- [Acórdão 95/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-95-2025.md) · TC/001284/2025. [Abril, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-16)
+- [Acórdão 97/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-97-2025.md) · TC/006021/2024. [Abril, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-17)
+- [Acórdão 99/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-99-2025.md) · TC/002848/2024. [Abril, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-19)
+- [Acórdão 87/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-87-2025.md) · TC/005148/2024. [Abril, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-20)
+- [Acórdão 100/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-100-2025.md) · TC/014574/2024. [Abril, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-22)
+- [Acórdão 63/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-63-2025.md) · TC/009771/2024. [Abril, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-24)
+- [Acórdão 89/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-89-2025.md) · TC/002633/2025. [Abril, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-26)
+- [Acórdão 90/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-90-2025.md) · TC/000677/2024. [Abril, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-28)
+- [Acórdão 95/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-95-2025.md) · TC/014944/2024. [Abril, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-29)
+- [Acórdão 122/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-122-2025.md) · TC/013979/2024. [Abril, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-30)
+- [Acórdão 162/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-162-2025.md) · TC/002897/2025. [Abril, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-31)
+- [Acórdão 89/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-89-2025.md) · TC/002198/2025. [Abril, p. 33](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-33)
+- [Acórdão 80/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-80-2025.md) · TC/002887/2025. [Abril, p. 34](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-34)
+- [Acórdão 111/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-111-2025.md) · TC/002983/2025. [Abril, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-35)
+- [Acórdão 151/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-151-2025.md) · TC/013172/2024. [Abril, p. 39](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-39)
+- [Acórdão 94/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-94-2025.md) · TC/006458/2024. [Abril, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-41)
+- [Acórdão 102/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-102-2025.md) · TC/005290/2024. [Abril, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2025.md#página-42)
+- [Acórdão 263/2025 · 2ª Câmara](../cons/tcepi-consulta-57656.md) · TC/002750/2025. [Agosto, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2025.md#página-7)
+- [Acórdão 18/2025 · Pleno](../cons/tcepi-consulta-53907.md) · TC/014251/2024. [Fevereiro, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-6)
+- [Acórdão 41/2025 · Pleno](../cons/tcepi-consulta-53904.md) · TC/012894/2024. [Fevereiro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-7)
+- [Acórdão 6/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-6-2025.md) · TC/004400/2024. [Fevereiro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-8)
+- [Acórdão 33/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-33-2025.md) · TC/004658/2023. [Fevereiro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-10)
+- [Acórdão 24/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-24-2025.md) · TC/015016/2024. [Fevereiro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-11)
+- [Acórdão 3/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-3-2025.md) · TC/011323/2023. [Fevereiro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-12)
+- [Acórdão 30/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-30-2025.md) · TC/013515/2024. [Fevereiro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-13)
+- [Acórdão 31/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-31-2025.md) · TC/007529/2024. [Fevereiro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-13)
+- [Acórdão 32/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-32-2025.md) · TC/014820/2024. [Fevereiro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-14)
+- [Acórdão 1/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1-2025.md) · TC/002325/2024. [Fevereiro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-15)
+- [Acórdão 12/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-12-2025.md) · TC/011685/2023. [Fevereiro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-17)
+- [Acórdão 36/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-36-2025.md) · TC/005140/2024. [Fevereiro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-19)
+- [Acórdão 26/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-26-2025.md) · TC/003665/2024. [Fevereiro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-23)
+- [Acórdão 20/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-20-2025.md) · TC/011210/2024. [Fevereiro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-24)
+- [Acórdão 19/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-19-2025.md) · TC/012550/2024. [Fevereiro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-24)
+- [Acórdão 38/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-38-2025.md) · TC/000577/2025. [Fevereiro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-26)
+- [Acórdão 22/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-22-2025.md) · TC/010340/2024. [Fevereiro, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-29)
+- [Acórdão 23/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-23-2025.md) · TC/011542/2024. [Fevereiro, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-29)
+- [Acórdão 24/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-24-2025.md) · TC/003498/2024. [Fevereiro, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2025.md#página-30)
+- [Acórdão 525/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-525-2024.md) · TC/020336/2021. [Janeiro, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-5)
+- [Acórdão 649/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-649-2024.md) · TC/006306/2024. [Janeiro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-7)
+- [Acórdão 510/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-510-2024.md) · TC/007271/2024. [Janeiro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-8)
+- [Acórdão 526/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-526-2024.md) · TC/020336/2021. [Janeiro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-9)
+- [Acórdão 662/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-662-2024.md) · TC/002562/2024. [Janeiro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-10)
+- [Acórdão 521/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-521-2024.md) · TC/020336/2021. [Janeiro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-11)
+- [Acórdão 530/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-530-2024.md) · TC/007144/2024. [Janeiro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2025.md#página-12)
+- [Acórdão 226/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-226-2025.md) · TC/014522/2024. [Julho, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-17)
+- [Acórdão 115/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-115-2025.md) · TC/007822/2024. [Julho, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-18) · [Maio, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-25)
+- [Acórdão 167/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-167-2025.md) · TC/009335/2022. [Julho, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-26) · [Junho, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-27)
+- [Acórdão 203/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-203-2025.md) · TC/015236/2024. [Julho, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-29) · [Junho, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-29)
+- [Acórdão 209/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-209-2025.md) · TC/001051/2025. [Julho, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-30) · [Junho, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-30)
+- Acórdão 210/2025 · 2ª Câmara. Processos divergentes no boletim: TC/002039/2025, TC/004095/2025. [Julho, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-31) · [Julho, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2025.md#página-32) · [Junho, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-31) · [Junho, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-32)
+- [Acórdão 173/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-173-2025.md) · TC/006869/2024. [Junho, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-9)
+- [Acórdão 138/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-138-2025.md) · TC/013431/2024. [Junho, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-11)
+- [Acórdão 178/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-178-2025.md) · TC/012950/2024. [Junho, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-14)
+- [Acórdão 172/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-172-2025.md) · TC/013552/2024. [Junho, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-18)
+- [Acórdão 192-A/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-192-a-2025.md) · TC/009241/2024. [Junho, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-19)
+- [Acórdão 158/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-158-2025.md) · TC/007033/2024. [Junho, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2025.md#página-26)
+- [Acórdão 146/2025 · Pleno](../cons/tcepi-consulta-55582.md) · TC/002664/2025. [Maio, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-8)
+- [Acórdão 106/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-106-2025.md) · TC/004111/2023. [Maio, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-10)
+- [Acórdão 132/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-132-2025.md) · TC/012700/2024. [Maio, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-11)
+- [Acórdão 140/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-140-2025.md) · TC/002755/2025. [Maio, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-13)
+- [Acórdão 189/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-189-2025.md) · TC/010377/2024. [Maio, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-15)
+- [Acórdão 104/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-104-2025.md) · TC/010722/2024. [Maio, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-17)
+- [Acórdão 110/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-110-2025.md) · TC/007919/2024. [Maio, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-18)
+- [Acórdão 134/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-134-2025.md) · TC/014530/2024. [Maio, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-19)
+- [Acórdão 190-C/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-190-c-2025.md) · TC/005147/2024. [Maio, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-20)
+- [Acórdão 81/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-81-2025.md) · TC/006380/2024. [Maio, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-21)
+- [Acórdão 135/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-135-2025.md) · TC/009868/2024. [Maio, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-23)
+- [Acórdão 186/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-186-2025.md) · TC/014258/2024. [Maio, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-27)
+- [Acórdão 119/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-119-2025.md) · TC/003583/2025. [Maio, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-28)
+- [Acórdão 338/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-338-2024.md) · TC/015508/2014. [Maio, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-29)
+- [Acórdão 77/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-77-2025.md) · TC/001297/2022. [Maio, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-31)
+- [Acórdão 62/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-62-2025.md) · TC/002517/2023. [Maio, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2025.md#página-32) · [Marco, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-17)
+- [Acórdão 57/2025 · Pleno](../cons/tcepi-consulta-54025.md) · TC/007868/2024. [Marco, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-5)
+- [Acórdão 27/2025 · Pleno](../cons/tcepi-consulta-54127.md) · TC/013370/2024. [Marco, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-7)
+- [Acórdão 78/2025 · Pleno](../cons/tcepi-consulta-54794.md) · TC/000281/2025. [Marco, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-8)
+- [Acórdão 47/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-47-2025.md) · TC/009733/2024. [Marco, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-10)
+- [Acórdão 32/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-32-2025.md) · TC/007726/2024. [Marco, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-11)
+- [Acórdão 61/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-61-2025.md) · TC/007164/2024. [Marco, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-12) · [Marco, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-13)
+- [Acórdão 63/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-63-2025.md) · TC/006376/2024. [Marco, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-13)
+- [Acórdão 79/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-79-2025.md) · TC/007980/2024. [Marco, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-14)
+- [Acórdão 44/2025 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-44-2025.md) · TC/003342/2023. [Marco, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-15)
+- [Acórdão 116/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-116-2025.md) · TC/009966/2024. [Marco, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-16)
+- [Acórdão 56/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-56-2025.md) · TC/006206/2024. [Marco, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-18)
+- [Acórdão 68/2025 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-68-2025.md) · TC/007260/2024. [Marco, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-20)
+- [Acórdão 49/2025 · Pleno](tcepi-jurisprudencia-selecionada-pleno-49-2025.md) · TC/009266/2021. [Marco, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2025.md#página-20)
+
+## Boletins de 2024
+
+- [Acórdão 360/2024 · Pleno](../cons/tcepi-consulta-50372.md) · TC/006863/2024. [Agosto, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-7)
+- [Acórdão 396/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-396-2024.md) · TC/007361/2024. [Agosto, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-9)
+- [Acórdão 338/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-338-2024.md) · TC/001175/2024. [Agosto, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-11)
+- [Acórdão 361/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-361-2024.md) · TC/020340/2021. [Agosto, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-12)
+- [Acórdão 462/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-462-2024.md) · TC/003729/2024. [Agosto, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-13)
+- [Acórdão 372/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-372-2024.md) · TC/020401/2021. [Agosto, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-13) · [Setembro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-14)
+- [Acórdão 365/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-365-2024.md) · TC/012094/2022. [Agosto, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-14)
+- [Acórdão 373/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-373-2024.md) · TC/004818/2024. [Agosto, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-15)
+- [Acórdão 346/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-346-2024.md) · TC/019548/2014. [Agosto, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-16)
+- [Acórdão 357/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-357-2024.md) · TC/012196/2018. [Agosto, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-22)
+- [Acórdão 398/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-398-2024.md) · TC/006235/2023. [Agosto, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-22)
+- [Acórdão 364/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-364-2024.md) · TC/013477/2023. [Agosto, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-23)
+- [Acórdão 371/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-371-2024.md) · TC/020401/2021. [Agosto, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-23)
+- [Acórdão 352/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-352-2024.md) · TC/015215/2014. [Agosto, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-26)
+- [Acórdão 375/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-375-2024.md) · TC/006863/2022. [Agosto, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-26)
+- [Acórdão 368/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-368-2024.md) · TC/020401/2021. [Agosto, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-27)
+- [Acórdão 369/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-369-2024.md) · TC/020401/2021. [Agosto, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-28) · [Setembro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-13)
+- [Acórdão 336/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-336-2024.md) · TC/006104/2024. [Agosto, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-10)
+- [Acórdão 342/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-342-2024.md) · TC/000628/2024. [Agosto, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-18) · [Setembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-23)
+- [Acórdão 332/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-332-2024.md) · TC/010721/2023. [Agosto, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-19)
+- [Acórdão 334/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-334-2024.md) · TC/000315/2024. [Agosto, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-20)
+- [Acórdão 335/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-335-2024.md) · TC/010093/2023. [Agosto, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-21)
+- [Acórdão 345/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-345-2024.md) · TC/003298/2024. [Agosto, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-21)
+- [Acórdão 337/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-337-2024.md) · TC/007413/2024. [Agosto, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-30)
+- [Acórdão 346/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-346-2024.md) · TC/001921/2024. [Agosto, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-32)
+- [Acórdão 336/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-336-2024.md) · TC/001214/2024. [Agosto, p. 34](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2024.md#página-34)
+- [Acórdão 464/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-464-2024.md) · TC/007337/2024. [Dezembro, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-6)
+- [Acórdão 494/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-494-2024.md) · TC/012602/2023. [Dezembro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-7)
+- [Acórdão 465/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-465-2024.md) · TC/003726/2024. [Dezembro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-8)
+- [Acórdão 593/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-593-2024.md) · TC/002308/2024. [Dezembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-9)
+- [Acórdão 598/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-598-2024.md) · TC/007031/2024. [Dezembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-9)
+- [Acórdão 517/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-517-2024.md) · TC/011596/2023. [Dezembro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-10)
+- [Acórdão 500/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-500-2024.md) · TC/003883/2024. [Dezembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-11)
+- [Acórdão 566/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-566-2024.md) · TC/006621/2023. [Dezembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-11)
+- [Acórdão 480/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-480-2024.md) · TC/005628/2024. [Dezembro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-12)
+- [Acórdão 484/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-484-2024.md) · TC/008243/2024. [Dezembro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-13)
+- [Acórdão 489/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-489-2024.md) · TC/004314/2024. [Dezembro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-14)
+- [Acórdão 539/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-539-2024.md) · TC/005908/2017. [Dezembro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-14)
+- [Acórdão 498/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-498-2024.md) · TC/006086/2024. [Dezembro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-15)
+- [Acórdão 483/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-483-2024.md) · TC/011730/2024. [Dezembro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-18)
+- [Acórdão 602/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-602-2024.md) · TC/003020/2024. [Dezembro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-19)
+- [Acórdão 487/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-487-2024.md) · TC/009038/2022. [Dezembro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-19)
+- [Acórdão 546/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-546-2024.md) · TC/010907/2024. [Dezembro, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-20)
+- [Acórdão 490/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-490-2024.md) · TC/010245/2020. [Dezembro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-21)
+- [Acórdão 491/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-491-2024.md) · TC/006414/2024. [Dezembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-23)
+- [Acórdão 495/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-495-2024.md) · TC/010265/2024. [Dezembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2024.md#página-23)
+- [Acórdão 112/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-112-2024.md) · TC/009759/2022. [Fevereiro, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-5)
+- [Acórdão 92/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-92-2024.md) · TC/006849/2022. [Fevereiro, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-6)
+- [Acórdão 39/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-39-2024.md) · TC/004826/2023. [Fevereiro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-7)
+- [Acórdão 50/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-50-2024.md) · TC/017560/2019. [Fevereiro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-7)
+- [Acórdão 52/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-52-2024.md) · TC/005783/2023. [Fevereiro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-8) · [Marco, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-9)
+- [Acórdão 58/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-58-2024.md) · TC/012218/2023. [Fevereiro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-8)
+- [Acórdão 66/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-66-2024.md) · TC/008495/2023. [Fevereiro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-9)
+- [Acórdão 67/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-67-2024.md) · TC/006246/2023. [Fevereiro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-9)
+- [Acórdão 69/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-69-2024.md) · TC/011324/2023. [Fevereiro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-10)
+- [Acórdão 107/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-107-2024.md) · TC/022499/2019. [Fevereiro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-10) · [Fevereiro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-18)
+- [Acórdão 89/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-89-2024.md) · TC/012494/2023. [Fevereiro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-11)
+- [Acórdão 17/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-17-2024.md) · TC/009045/2023. [Fevereiro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-11)
+- [Acórdão 73/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-73-2024.md) · TC/005919/2017. [Fevereiro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-12)
+- [Acórdão 14/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-14-2024.md) · TC/013502/2023. [Fevereiro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-12)
+- [Acórdão 20/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-20-2024.md) · TC/015153/2022. [Fevereiro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-13)
+- [Acórdão 53/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-53-2024.md) · TC/006608/2023. [Fevereiro, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-13)
+- [Acórdão 83/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-83-2024.md) · TC/005919/2017. [Fevereiro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-14)
+- [Acórdão 103/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-103-2024.md) · TC/003895/2023. [Fevereiro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-14)
+- [Acórdão 66/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-66-2024.md) · TC/003330/2023. [Fevereiro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-15)
+- [Acórdão 11/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-11-2024.md) · TC/003697/2021. [Fevereiro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-16)
+- [Acórdão 9/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-9-2024.md) · TC/006832/2022. [Fevereiro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2024.md#página-17)
+- [Acórdão 576/2023 · Pleno](../cons/tcepi-consulta-45587.md) · TC/011407/2023. [Janeiro, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2024.md#página-5)
+- [Acórdão 575/2023 · Pleno](../cons/tcepi-consulta-46036.md) · TC/000760/2023. [Janeiro, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2024.md#página-5)
+- [Acórdão 276-A/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-276-a-2024.md) · TC/022064/2019. [Julho, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-7)
+- [Acórdão 286/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-286-2024.md) · TC/000402/2023. [Julho, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-9)
+- [Acórdão 283/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-283-2024.md) · TC/007597/2023. [Julho, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-10)
+- [Acórdão 352/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-352-2024.md) · TC/000201/2024. [Julho, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-11)
+- [Acórdão 353/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-353-2024.md) · TC/001696/2024. [Julho, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-11)
+- [Acórdão 385/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-385-2024.md) · TC/006263/2023. [Julho, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-12)
+- [Acórdão 390/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-390-2024.md) · TC/007187/2023. [Julho, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-13)
+- [Acórdão 388/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-388-2024.md) · TC/006370/2023. [Julho, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-14)
+- [Acórdão 322/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-322-2024.md) · TC/007681/2018. [Julho, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-14)
+- [Acórdão 321/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-321-2024.md) · TC/012669/2023. [Julho, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-15)
+- [Acórdão 322/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-322-2024.md) · TC/009288/2023. [Julho, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-16)
+- [Acórdão 323/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-323-2024.md) · TC/008374/2023. [Julho, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-16)
+- [Acórdão 291-B/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-291-b-2024.md) · TC/002844/2024. [Julho, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-18)
+- [Acórdão 344/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-344-2024.md) · TC/020366/2021. [Julho, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-19)
+- [Acórdão 358/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-358-2024.md) · TC/012997/2023. [Julho, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-20)
+- [Acórdão 348/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-348-2024.md) · TC/018682/2021. [Julho, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-21)
+- [Acórdão 386/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-386-2024.md) · TC/011354/2021. [Julho, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-22)
+- [Acórdão 324/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-324-2024.md) · TC/015172/2018. [Julho, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-23)
+- [Acórdão 350/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-350-2024.md) · TC/009187/2023. [Julho, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2024.md#página-23)
+- [Acórdão 288/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-288-2024.md) · TC/020342/2021. [Junho, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-5)
+- [Acórdão 259/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-259-2024.md) · TC/012850/2023. [Junho, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-6)
+- [Acórdão 275/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-275-2024.md) · TC/008622/2023. [Junho, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-8)
+- [Acórdão 270/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-270-2024.md) · TC/000751/2024. [Junho, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-8)
+- [Acórdão 303/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-303-2024.md) · TC/006851/2022. [Junho, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-9)
+- [Acórdão 284/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-284-2024.md) · TC/008182/2023. [Junho, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-10)
+- [Acórdão 280/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-280-2024.md) · TC/004110/2024. [Junho, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-11)
+- [Acórdão 174/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-174-2024.md) · TC/002960/2024. [Junho, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-13)
+- [Acórdão 236/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-236-2024.md) · TC/016944/2021. [Junho, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-14)
+- [Acórdão 268/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-268-2024.md) · TC/013565/2023. [Junho, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-14)
+- [Acórdão 112/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-112-2024.md) · TC/012426/2023. [Junho, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2024.md#página-15)
+- [Acórdão 38/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-38-2021.md) · TC/007605/2018. [Maio, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-6)
+- [Acórdão 206/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-206-2024.md) · TC/020365/2021. [Maio, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-7)
+- [Acórdão 192/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-192-2023.md) · TC/001506/2023. [Maio, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-8)
+- [Acórdão 172/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-172-2024.md) · TC/009631/2020. [Maio, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-9)
+- [Acórdão 130/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-130-2024.md) · TC/008808/2023. [Maio, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-10)
+- [Acórdão 187/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-187-2024.md) · TC/016721/2020. [Maio, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-11)
+- [Acórdão 222/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-222-2024.md) · TC/011019/2023. [Maio, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-12)
+- [Acórdão 241/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-241-2024.md) · TC/002622/2023. [Maio, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-13)
+- [Acórdão 219/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-219-2024.md) · TC/012893/2023. [Maio, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-14)
+- [Acórdão 205/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-205-2024.md) · TC/020365/2021. [Maio, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-14)
+- [Acórdão 170/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-170-2024.md) · TC/001242/2024. [Maio, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-15)
+- [Acórdão 270/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-270-2024.md) · TC/007145/2023. [Maio, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-16)
+- [Acórdão 239/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-239-2024.md) · TC/011530/2023. [Maio, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-17)
+- [Acórdão 253/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-253-2024.md) · TC/013590/2023. [Maio, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-17)
+- [Acórdão 268/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-268-2024.md) · TC/010486/2023. [Maio, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-18)
+- [Acórdão 255/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-255-2024.md) · TC/006680/2023. [Maio, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-19)
+- [Acórdão 203/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-203-2024.md) · TC/011277/2021. [Maio, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-20)
+- [Acórdão 208/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-208-2024.md) · TC/013070/2022. [Maio, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-22)
+- [Acórdão 189/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-189-2024.md) · TC/016721/2020. [Maio, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-26)
+- [Acórdão 122/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-122-2024.md) · TC/004866/2023. [Maio, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2024.md#página-27)
+- [Acórdão 138/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-138-2024.md) · TC/005277/2023. [Marco, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-7)
+- [Acórdão 51/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-51-2024.md) · TC/012286/2022. [Marco, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-8)
+- [Acórdão 121/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-121-2024.md) · TC/006515/2023. [Marco, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-9)
+- [Acórdão 36/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-36-2024.md) · TC/011115/2018. [Marco, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-10)
+- [Acórdão 124/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-124-2024.md) · TC/008878/2023. [Marco, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-10)
+- [Acórdão 127/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-127-2024.md) · TC/020373/2021. [Marco, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-11)
+- [Acórdão 128/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-128-2024.md) · TC/020373/2021. [Marco, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-11)
+- [Acórdão 129/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-129-2024.md) · TC/020373/2021. [Marco, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-12)
+- [Acórdão 135/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-135-2024.md) · TC/001219/2024. [Marco, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-13)
+- [Acórdão 147/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-147-2024.md) · TC/005064/2023. [Marco, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-13)
+- [Acórdão 67-A/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-67-a-2024.md) · TC/001007/2024. [Marco, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-15)
+- [Acórdão 90/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-90-2024.md) · TC/007165/2023. [Marco, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2024.md#página-17)
+- [Acórdão 478/2024 · Pleno](../cons/tcepi-consulta-52235.md) · TC/008378/2024. [Novembro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-7)
+- [Acórdão 473/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-473-2024.md) · TC/002477/2024. [Novembro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-8)
+- [Acórdão 501/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-501-2024.md) · TC/002814/2024. [Novembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-9)
+- [Acórdão 506/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-506-2024.md) · TC/020403/2021. [Novembro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-10)
+- [Acórdão 508/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-508-2024.md) · TC/006332/2020. [Novembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-11)
+- [Acórdão 447/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-447-2024.md) · TC/010675/2024. [Novembro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-12)
+- [Acórdão 476/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-476-2024.md) · TC/011231/2023. [Novembro, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-14)
+- [Acórdão 483/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-483-2024.md) · TC/010506/2023. [Novembro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-15)
+- [Acórdão 550/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-550-2024.md) · TC/016673/2020. [Novembro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-15)
+- [Acórdão 557/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-557-2024.md) · TC/013473/2023. [Novembro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-17)
+- [Acórdão 482/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-482-2024.md) · TC/009930/2024. [Novembro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-18)
+- [Acórdão 505/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-505-2024.md) · TC/010792/2024. [Novembro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-18)
+- [Acórdão 509/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-509-2024.md) · TC/010918/2024. [Novembro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-19)
+- [Acórdão 510/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-510-2024.md) · TC/009570/2024. [Novembro, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-20)
+- [Acórdão 583/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-583-2024.md) · TC/009843/2024. [Novembro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-21)
+- [Acórdão 490/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-490-2024.md) · TC/013287/2023. [Novembro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-22)
+- [Acórdão 485/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-485-2024.md) · TC/009747/2024. [Novembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-23)
+- [Acórdão 500/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-500-2024.md) · TC/007554/2024. [Novembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-23)
+- [Acórdão 492/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-492-2024.md) · TC/008332/2024. [Novembro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-24)
+- [Acórdão 507/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-507-2024.md) · TC/010746/2024. [Novembro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-24)
+- [Acórdão 486/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-486-2024.md) · TC/007998/2024. [Novembro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-26)
+- [Acórdão 469/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-469-2024.md) · TC/011660/2023. [Novembro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-26)
+- [Acórdão 488/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-488-2024.md) · TC/010447/2023. [Novembro, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-12)
+- [Acórdão 556/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-556-2024.md) · TC/003205/2024. [Novembro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2024.md#página-16)
+- [Acórdão 449/2024 · Pleno](../cons/tcepi-consulta-51420.md) · TC/008638/2024. [Outubro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-7)
+- [Acórdão 453/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-453-2024.md) · TC/003387/2024. [Outubro, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-8)
+- [Acórdão 430/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-430-2024.md) · TC/006887/2024. [Outubro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-9)
+- [Acórdão 437/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-437-2024.md) · TC/009561/2024. [Outubro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-10)
+- [Acórdão 412/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-412-2024.md) · TC/006850/2022. [Outubro, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-10)
+- [Acórdão 514/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-514-2024.md) · TC/012102/2023. [Outubro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-15)
+- [Acórdão 426/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-426-2024.md) · TC/004877/2024. [Outubro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-15)
+- [Acórdão 545/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-545-2024.md) · TC/007590/2024. [Outubro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-16)
+- [Acórdão 541/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-541-2024.md) · TC/020390/2021. [Outubro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-17)
+- Acórdão 542/2024 · 2ª Câmara. Processos divergentes no boletim: TC/005793/2024, TC/020390/2021. [Outubro, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-17) · [Outubro, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-18)
+- [Acórdão 420/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-420-2024.md) · TC/010022/2024. [Outubro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-19)
+- Acórdão 438/2024 · 1ª Câmara. Processos divergentes no boletim: TC/010426/2024, TC/011396/2024. [Outubro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-22) · [Outubro, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-28)
+- [Acórdão 443/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-443-2024.md) · TC/009153/2024. [Outubro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-23)
+- [Acórdão 430/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-430-2024.md) · TC/009634/2020. [Outubro, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-24)
+- [Acórdão 448/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-448-2024.md) · TC/011164/2023. [Outubro, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-25)
+- [Acórdão 427/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-427-2024.md) · TC/013101/2023. [Outubro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-26)
+- [Acórdão 465/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-465-2024.md) · TC/010281/2024. [Outubro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-26)
+- [Acórdão 466/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-466-2024.md) · TC/009212/2024. [Outubro, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-27)
+- [Acórdão 468/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-468-2024.md) · TC/009273/2024. [Outubro, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-27)
+- [Acórdão 436-A/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-436-a-2024.md) · TC/007530/2024. [Outubro, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2024.md#página-29)
+- [Acórdão 429/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-429-2024.md) · TC/001169/2024. [Setembro, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-7)
+- [Acórdão 416-A/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-416-a-2024.md) · TC/006866/2022. [Setembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-9)
+- [Acórdão 402/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-402-2024.md) · TC/002488/2024. [Setembro, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-9)
+- [Acórdão 389/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-389-2024.md) · TC/007003/2024. [Setembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-11)
+- [Acórdão 410/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-410-2024.md) · TC/012651/2022. [Setembro, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-11)
+- [Acórdão 390/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-390-2024.md) · TC/004106/2021. [Setembro, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-15)
+- [Acórdão 394/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-394-2024.md) · TC/009658/2023. [Setembro, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-16)
+- [Acórdão 407/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-407-2024.md) · TC/011029/2022. [Setembro, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-19)
+- [Acórdão 450/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-450-2024.md) · TC/000722/2024. [Setembro, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-21)
+- [Acórdão 386/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-386-2024.md) · TC/007775/2024. [Setembro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-22)
+- [Acórdão 390/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-390-2024.md) · TC/007005/2024. [Setembro, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-22)
+- [Acórdão 397/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-397-2024.md) · TC/001186/2024. [Setembro, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-23)
+- [Acórdão 370/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-370-2024.md) · TC/020401/2021. [Setembro, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-26)
+- [Acórdão 484/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-484-2024.md) · TC/001859/2024. [Setembro, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-27)
+- [Acórdão 485/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-485-2024.md) · TC/000883/2024. [Setembro, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-28)
+- [Acórdão 388/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-388-2024.md) · TC/001391/2022. [Setembro, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-30)
+- [Acórdão 400/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-400-2024.md) · TC/006082/2024. [Setembro, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-31)
+- [Acórdão 403/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-403-2024.md) · TC/006954/2024. [Setembro, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-32)
+- [Acórdão 416/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-416-2024.md) · TC/006866/2022. [Setembro, p. 35](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-35)
+- [Acórdão 373/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-373-2024.md) · TC/008230/2024. [Setembro, p. 38](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-38)
+- [Acórdão 382/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-382-2024.md) · TC/007619/2023. [Setembro, p. 40](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-40)
+- [Acórdão 374/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-374-2024.md) · TC/002846/2023. [Setembro, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-41)
+- [Acórdão 387/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-387-2024.md) · TC/007943/2024. [Setembro, p. 41](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-41)
+- [Acórdão 470/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-470-2024.md) · TC/011391/2022. [Setembro, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-42)
+- [Acórdão 399/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-399-2024.md) · TC/000497/2023. [Setembro, p. 42](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-42)
+- [Acórdão 427/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-427-2024.md) · TC/009692/2024. [Setembro, p. 43](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-43)
+- [Acórdão 423/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-423-2024.md) · TC/008557/2024. [Setembro, p. 44](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-44)
+- [Acórdão 426/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-426-2024.md) · TC/007989/2024. [Setembro, p. 45](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-45)
+- [Acórdão 379/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-379-2024.md) · TC/009157/2024. [Setembro, p. 48](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-48)
+- [Acórdão 393/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-393-2024.md) · TC/007941/2024. [Setembro, p. 49](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2024.md#página-49)
+- [Acórdão 150/2024 · Pleno](../cons/tcepi-consulta-48176.md) · TC/000725/2024. [Abril, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-6)
+- [Acórdão 131/2024 · Pleno](../cons/tcepi-consulta-48180.md) · TC/012561/2023. [Abril, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-6)
+- [Acórdão 159/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-159-2024.md) · TC/020382/2021. [Abril, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-7)
+- [Acórdão 69/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-69-2024.md) · TC/020375/2021. [Abril, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-8)
+- [Acórdão 84/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-84-2024.md) · TC/001212/2024. [Abril, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-10)
+- [Acórdão 164/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-164-2024.md) · TC/012603/2023. [Abril, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-11)
+- [Acórdão 106/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-106-2024.md) · TC/014299/2019. [Abril, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-12)
+- [Acórdão 104/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-104-2024.md) · TC/006879/2023. [Abril, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-13)
+- [Acórdão 194/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-194-2024.md) · TC/011691/2023. [Abril, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-13)
+- [Acórdão 180/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-180-2024.md) · TC/007184/2023. [Abril, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-14)
+- [Acórdão 181/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-181-2024.md) · TC/010068/2023. [Abril, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-15)
+- [Acórdão 197/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-197-2024.md) · TC/014991/2022. [Abril, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-15)
+- [Acórdão 171/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-171-2024.md) · TC/015942/2020. [Abril, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-17)
+- [Acórdão 195/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-195-2024.md) · TC/011011/2023. [Abril, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-18)
+- [Acórdão 146/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-146-2024.md) · TC/011728/2023. [Abril, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-19)
+- [Acórdão 82/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-82-2024.md) · TC/007498/2020. [Abril, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-20)
+- [Acórdão 129-A/2024 · Pleno](tcepi-jurisprudencia-selecionada-pleno-129-a-2024.md) · TC/006025/2017. [Abril, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-21)
+- [Acórdão 175/2024 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-175-2024.md) · TC/010609/2023. [Abril, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-21)
+- [Acórdão 170/2024 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-170-2024.md) · TC/003856/2020. [Abril, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2024.md#página-22)
+
+## Boletins de 2022 e 2023
+
+- [Acórdão 189/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-189-2022.md) · TC/008032/2021. [Abril de 2022, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2022.md#página-5)
+- [Acórdão 174/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-174-2022.md) · TC/0022085/2019. [Abril de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2022.md#página-6)
+- [Acórdão 160/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-160-2022.md) · TC/010769/2021. [Abril de 2022, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2022.md#página-8)
+- [Acórdão 137/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-137-2022.md) · TC/014465/2018. [Abril de 2022, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2022.md#página-9)
+- [Acórdão 335/2022 · Pleno](../cons/tcepi-consulta-38110.md) · TC/016994/2021. [Agosto de 2022, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2022.md#página-5)
+- [Acórdão 358/2022 · Pleno](../cons/tcepi-consulta-37475.md) · TC/005841/2022. [Agosto de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2022.md#página-6)
+- [Acórdão 285/2022 · Pleno](../cons/tcepi-consulta-38107.md) · TC/019649/2018. [Agosto de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2022.md#página-6)
+- [Acórdão 350/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-350-2022.md) · TC/009000/2020. [Agosto de 2022, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2022.md#página-7)
+- [Acórdão 388/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-388-2022.md) · TC/003048/2016. [Agosto de 2022, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2022.md#página-8)
+- [Acórdão 601/2022 · Pleno](../cons/tcepi-consulta-40088.md) · TC/011643/2022. [Dezembro de 2022, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2022.md#página-5)
+- [Acórdão 641/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-641-2022.md) · TC/002248/2022. [Dezembro de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2022.md#página-6)
+- Acórdão 909/2021 · Pleno · TC/015882/2021. Vínculo com ficha existente pendente. [Janeiro de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2022.md#página-6)
+- [Acórdão 920/2021 · Pleno](../cons/tcepi-consulta-35449.md) · TC/016850/2021. [Janeiro de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2022.md#página-6)
+- [Acórdão 598/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-598-2021.md) · TC/014432/2020. [Janeiro de 2022, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2022.md#página-7)
+- [Acórdão 438/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-438-2022.md) · TC/011516/2020. [Julho de 2022, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-5)
+- [Acórdão 391/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-391-2022.md) · TC/005640/2020. [Julho de 2022, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-7)
+- Acórdão 439/2022 · 1ª Câmara. Referências a processos divergentes. [Julho de 2022, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-8) · [Julho de 2022, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-9)
+- [Acórdão 255/2022 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-255-2022.md) · TC/012520/2021. [Julho de 2022, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-10)
+- [Acórdão 347/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-347-2022.md) · TC/001898/2022. [Julho de 2022, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-11)
+- [Acórdão 390/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-390-2022.md) · TC/007759/2018. [Julho de 2022, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-12)
+- [Acórdão 298/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-298-2022.md) · TC/0022591/2019. [Julho de 2022, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2022.md#página-12)
+- [Acórdão 190/2022 · Pleno](../cons/tcepi-consulta-36738.md) · TC/001990/2022. [Maio de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2022.md#página-6)
+- [Acórdão 191/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-191-2022.md) · TC/003688/2017. [Maio de 2022, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2022.md#página-8)
+- [Acórdão 263/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-263-2022.md) · TC/007939/2021. [Maio de 2022, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2022.md#página-9)
+- [Acórdão 210/2022 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-210-2022.md) · TC/011790/2020. [Maio de 2022, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2022.md#página-10)
+- [Acórdão 232/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-232-2022.md) · TC/002986/2016. [Maio de 2022, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2022.md#página-14)
+- [Acórdão 50/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-50-2022.md) · TC/005379/2015. [Marco de 2022, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-5)
+- [Acórdão 140/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-140-2022.md) · TC/004500/2021. [Marco de 2022, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-5)
+- [Acórdão 60/2022 · Pleno](../cons/tcepi-consulta-36033.md) · TC/013162/2021. [Marco de 2022, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-7)
+- [Acórdão 121/2022 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-121-2022.md) · TC/017722/2021. [Marco de 2022, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-8)
+- [Acórdão 98/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-98-2022.md) · TC/022047/2019. [Marco de 2022, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-9)
+- [Acórdão 32-A/2022 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-32-a-2022.md) · TC/017227/2019. [Marco de 2022, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-10)
+- [Acórdão 52/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-52-2022.md) · TC/018126/2021. [Marco de 2022, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-11)
+- [Acórdão 124/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-124-2022.md) · TC/007973/2020. [Marco de 2022, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2022.md#página-12)
+- [Acórdão 613/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-613-2022.md) · TC/016674/2020. [Novembro de 2022, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2022.md#página-7)
+- [Acórdão 188/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-188-2022.md) · TC/01127/2022. [Outubro de 2022, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2022.md#página-9)
+- [Acórdão 560/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-560-2022.md) · TC/014502/2018. [Outubro de 2022, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2022.md#página-10)
+- [Acórdão 537/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-537-2022.md) · TC/016814/2020. [Outubro de 2022, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2022.md#página-11)
+- [Acórdão 505/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-505-2022.md) · TC/009875/2021. [Setembro de 2022, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2022.md#página-6)
+- [Acórdão 439/2022 · Pleno](tcepi-jurisprudencia-selecionada-pleno-439-2022.md) · TC/010432/2022. [Setembro de 2022, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2022.md#página-7)
+- [Acórdão 490/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-490-2022.md) · TC/012328/2021. [Setembro de 2022, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2022.md#página-8)
+- [Acórdão 330/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-330-2023.md) · TC/016665/2020. [Agosto de 2023, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-6)
+- [Acórdão 345/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-345-2023.md) · TC/020352/2021. [Agosto de 2023, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-7)
+- [Acórdão 315/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-315-2023.md) · TC/002493/2022. [Agosto de 2023, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-8)
+- [Acórdão 365/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-365-2023.md) · TC/004829/2023. [Agosto de 2023, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-11)
+- [Acórdão 285/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-285-2023.md) · TC/014981/2022. [Agosto de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-13)
+- [Acórdão 353/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-353-2023.md) · TC/005824/2023. [Agosto de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-13)
+- [Acórdão 339/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-339-2023.md) · TC/006191/2023. [Agosto de 2023, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-15)
+- [Acórdão 321/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-321-2023.md) · TC/017763/2017. [Agosto de 2023, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-17)
+- [Acórdão 322/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-322-2023.md) · TC/003378/2023. [Agosto de 2023, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-17)
+- [Acórdão 290/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-290-2023.md) · TC/020372/2021. [Agosto de 2023, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-7)
+- [Acórdão 411/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-411-2023.md) · TC/003524/2023. [Agosto de 2023, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-9)
+- [Acórdão 276-D/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-276-d-2023.md) · TC/009553/2020. [Agosto de 2023, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-10)
+- [Acórdão 329/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-329-2023.md) · TC/016665/2020. [Agosto de 2023, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2023.md#página-18)
+- [Acórdão 492/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-492-2023.md) · TC/007909/2022. [Dezembro de 2023, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-18)
+- [Acórdão 489/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-489-2023.md) · TC/006189/2023. [Dezembro de 2023, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-6)
+- [Acórdão 558/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-558-2023.md) · TC/005999/2020 e TC/006352/2020 e TC/006858/2020. [Dezembro de 2023, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-6)
+- [Acórdão 653/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-653-2023.md) · TC/006848/2022. [Dezembro de 2023, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-7)
+- [Acórdão 589/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-589-2023.md) · TC/016708/2020. [Dezembro de 2023, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-7)
+- [Acórdão 572/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-572-2023.md) · TC/020381/2021. [Dezembro de 2023, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-8)
+- [Acórdão 563/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-563-2023.md) · TC/009743/2023. [Dezembro de 2023, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-10)
+- [Acórdão 432/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-432-2023.md) · TC/002978/2017. [Dezembro de 2023, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-11)
+- Acórdão 439/2023 · 1ª Câmara. Referências a processos divergentes. [Dezembro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-12) · [Novembro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-12)
+- [Acórdão 569/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-569-2023.md) · TC/020381/2021. [Dezembro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-12)
+- [Acórdão 580/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-580-2023.md) · TC/010559/2023. [Dezembro de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-13)
+- [Acórdão 622/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-622-2023.md) · TC/006610/2023. [Dezembro de 2023, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-14)
+- [Acórdão 604/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-604-2023.md) · TC/016738/2020. [Dezembro de 2023, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-15)
+- [Acórdão 531/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-531-2023.md) · TC/009211/2023. [Dezembro de 2023, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-17)
+- [Acórdão 506/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-506-2023.md) · TC/011162/2023. [Dezembro de 2023, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-19)
+- [Acórdão 610/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-610-2023.md) · TC/009426/2023. [Dezembro de 2023, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-19)
+- [Acórdão 588/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-588-2023.md) · TC/016708/2020. [Dezembro de 2023, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-20)
+- [Acórdão 661/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-661-2023.md) · TC/001308/2023. [Dezembro de 2023, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2023.md#página-21)
+- [Acórdão 681/2022 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-681-2022.md) · TC/002055/2022. [Janeiro de 2023, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2023.md#página-9)
+- [Acórdão 215/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-215-2023.md) · TC/016681/2020. [Julho de 2023, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-5)
+- [Acórdão 305/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-305-2023.md) · TC/006529/2023. [Julho de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-12)
+- [Acórdão 268/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-268-2023.md) · TC/005107/2023. [Julho de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-13)
+- [Acórdão 300/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-300-2023.md) · TC/006794/2023. [Julho de 2023, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-14)
+- [Acórdão 251/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-251-2023.md) · TC/001324/2023. [Julho de 2023, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-16)
+- [Acórdão 114/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-114-2023.md) · TC/015714/2022. [Julho de 2023, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-6)
+- [Acórdão 112/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-112-2023.md) · TC/008024/2022. [Julho de 2023, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-9) · [Junho de 2023, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-23)
+- [Acórdão 283/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-283-2023.md) · TC/005177/2023. [Julho de 2023, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-10)
+- [Acórdão 273/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-273-2023.md) · TC/003541/2023. [Julho de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2023.md#página-13)
+- [Acórdão 238/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-238-2023.md) · TC/009442/2022. [Junho de 2023, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-6)
+- [Acórdão 297/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-297-2023.md) · TC/022033/2019. [Junho de 2023, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-7)
+- [Acórdão 298/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-298-2023.md) · TC/022033/2019. [Junho de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-12)
+- [Acórdão 287/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-287-2023.md) · TC/022033/2019. [Junho de 2023, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-14)
+- [Acórdão 280/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-280-2023.md) · TC/022033/2019. [Junho de 2023, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-17)
+- [Acórdão 281/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-281-2023.md) · TC/022033/2019. [Junho de 2023, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-18)
+- [Acórdão 108/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-108-2023.md) · TC/000968/2023. [Junho de 2023, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-18)
+- [Acórdão 282/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-282-2023.md) · TC/022033/2019. [Junho de 2023, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-20)
+- [Acórdão 284/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-284-2023.md) · TC/022033/2019. [Junho de 2023, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-22)
+- [Acórdão 202/2023 · Pleno, conforme DOE nº 103/2023](tcepi-jurisprudencia-selecionada-pleno-202-2023.md) · TC/009387/2022. [Junho de 2023, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-24)
+- [Acórdão 299/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-299-2023.md) · TC/020011/2021. [Junho de 2023, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-24)
+- [Acórdão 241/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-241-2023.md) · TC/012714/2022. [Junho de 2023, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-25)
+- [Acórdão 211/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-211-2021.md) · TC/000226/2016. [Junho de 2023, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-26)
+- [Acórdão 192/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-192-2023.md) · TC/009266/2016. [Junho de 2023, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-27)
+- [Acórdão 106/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-106-2023.md) · TC/004828/2022. [Junho de 2023, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-29)
+- [Acórdão 107/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-107-2023.md) · TC/004222/2022. [Junho de 2023, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-30)
+- [Parecer Prévio 202/2023-SPC · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-202-2023.md) · TC/020139/2021. [Junho de 2023, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2023.md#página-30)
+- [Acórdão 523/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-523-2023.md) · TC/011678/2022. [Novembro de 2023, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-7)
+- [Acórdão 518/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-518-2023.md) · TC/006025/2022. [Novembro de 2023, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-8)
+- [Acórdão 558/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-558-2023.md) · TC/007602/2023. [Novembro de 2023, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-10)
+- [Acórdão 444/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-444-2023.md) · TC/003080/2016. [Novembro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-12)
+- [Acórdão 485/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-485-2023.md) · TC/011452/2022. [Novembro de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-13)
+- [Acórdão 496/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-496-2023.md) · TC/008226/2023. [Novembro de 2023, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-15)
+- [Acórdão 443/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-443-2023.md) · TC/003080/2016. [Novembro de 2023, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-16)
+- [Acórdão 480/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-480-2023.md) · TC/015975/2021. [Novembro de 2023, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-17)
+- [Acórdão 453/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-453-2023.md) · TC/004004/2023. [Novembro de 2023, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-18)
+- [Acórdão 552/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-552-2023.md) · TC/020355/2021. [Novembro de 2023, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2023.md#página-19)
+- [Acórdão 397/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-397-2023.md) · TC/013458/2020. [Outubro de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-13)
+- [Acórdão 453/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-453-2023.md) · TC/005178/2023. [Outubro de 2023, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-14)
+- [Acórdão 481/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-481-2023.md) · TC/004956/2023. [Outubro de 2023, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-15)
+- [Acórdão 409/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-409-2023.md) · TC/011931/2022. [Outubro de 2023, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-16)
+- [Acórdão 448/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-448-2023.md) · TC/016719/2020. [Outubro de 2023, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-17)
+- [Acórdão 427/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-427-2023.md) · TC/016675/2020. [Outubro de 2023, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-18)
+- [Acórdão 428/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-428-2023.md) · TC/016675/2020. [Outubro de 2023, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-19)
+- [Acórdão 429/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-429-2023.md) · TC/016675/2020. [Outubro de 2023, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-19)
+- [Acórdão 405/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-405-2023.md) · TC/020349/2021. [Outubro de 2023, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-20)
+- [Acórdão 428/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-428-2023.md) · TC/007662/2023. [Outubro de 2023, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-21)
+- [Acórdão 404/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-404-2023.md) · TC/014472/2020. [Outubro de 2023, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-21)
+- [Acórdão 503/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-503-2023.md) · TC/005751/2022. [Outubro de 2023, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-22)
+- [Acórdão 403/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-403-2023.md) · TC/003337/2023. [Outubro de 2023, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-11)
+- [Acórdão 351/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-351-2023.md) · TC/006137/2022. [Outubro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-12)
+- [Acórdão 414/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-414-2023.md) · TC/003348/2023. [Outubro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2023.md#página-12)
+- [Acórdão 395/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-395-2023.md) · TC/020423/2021. [Setembro de 2023, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-10)
+- [Acórdão 393/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-393-2023.md) · TC/003568/2023. [Setembro de 2023, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-10)
+- [Acórdão 369/2023 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-369-2023.md) · TC/014796/2020. [Setembro de 2023, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-12)
+- [Acórdão 347/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-347-2023.md) · TC/006469/2023. [Setembro de 2023, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-13)
+- [Acórdão 354/2023 · Pleno](tcepi-jurisprudencia-selecionada-pleno-354-2023.md) · TC/014660/2022. [Setembro de 2023, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-14)
+- [Acórdão 421/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-421-2023.md) · TC/003286/2023. [Setembro de 2023, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-5)
+- [Acórdão 420/2023 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-420-2023.md) · TC/011808/2022. [Setembro de 2023, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2023.md#página-14)
+
+## Boletins de 2017 a 2021
+
+- [Acórdão 2400/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2400-2017.md) · TC/015485/2014. [Agosto-dezembro de 2017, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-5)
+- [Acórdão 2348/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2348-2017.md) · TC/02747/2013. [Agosto-dezembro de 2017, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-5)
+- [Acórdão 2711/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2711-2017.md) · TC/010230/2017. [Agosto-dezembro de 2017, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-6)
+- [Acórdão 2915/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2915-2017.md) · TC/005403/2015. [Agosto-dezembro de 2017, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-8)
+- [Acórdão 2290-D/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2290-d-2017.md) · TC/004220/2017. [Agosto-dezembro de 2017, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-8)
+- [Acórdão 2548/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2548-2017.md) · TC/015121/2014. [Agosto-dezembro de 2017, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-9)
+- [Acórdão 2291-L/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2291-l-2017.md) · TC/019761/2016. [Agosto-dezembro de 2017, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-9)
+- [Acórdão 3055/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-3055-2017.md) · TC/005225/2015. [Agosto-dezembro de 2017, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-9)
+- [Acórdão 3098/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3098-2017.md) · TC/022827/2017. [Agosto-dezembro de 2017, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-10)
+- [Acórdão 2396/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2396-2017.md) · TC/015485/2014. [Agosto-dezembro de 2017, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-10)
+- [Acórdão 2955/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2955-2017.md) · TC/010874/2017. [Agosto-dezembro de 2017, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-11)
+- [Acórdão 3056/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-3056-2017.md) · TC/005225/2015. [Agosto-dezembro de 2017, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-11)
+- [Acórdão 3026/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3026-2017.md) · TC/017263/2017. [Agosto-dezembro de 2017, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-12)
+- [Acórdão 3034/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3034-2017.md) · TC/022205/2017. [Agosto-dezembro de 2017, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-13)
+- [Acórdão 2427/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2427-2017.md) · TC/005155/2016. [Agosto-dezembro de 2017, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-13)
+- [Acórdão 2757/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2757-2017.md) · TC/009980/2017. [Agosto-dezembro de 2017, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-13)
+- [Acórdão 2524/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2524-2017.md) · TC/003113/2016. [Agosto-dezembro de 2017, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-13)
+- [Acórdão 2897/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2897-2017.md) · TC/007707/2015. [Agosto-dezembro de 2017, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-14)
+- [Acórdão 2694/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2694-2017.md) · TC/010020/2017. [Agosto-dezembro de 2017, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-14)
+- [Acórdão 2976/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2976-2017.md) · TC/008747/2017. [Agosto-dezembro de 2017, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-15)
+- [Acórdão 3067/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3067-2017.md) · TC/011280/2017. [Agosto-dezembro de 2017, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-15)
+- [Acórdão 2809/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2809-2017.md) · TC/015920/2017. [Agosto-dezembro de 2017, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-16)
+- [Acórdão 3025/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3025-2017.md) · TC/003153/2016. [Agosto-dezembro de 2017, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-17)
+- [Acórdão 3083/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3083-2017.md) · TC/006486/2017. [Agosto-dezembro de 2017, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-17)
+- [Acórdão 2298/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2298-2017.md) · TC/020919/2016. [Agosto-dezembro de 2017, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-18)
+- [Acórdão 2723/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2723-2017.md) · TC/013548/2016. [Agosto-dezembro de 2017, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-18)
+- [Acórdão 2403/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2403-2017.md) · TC/019118/2015. [Agosto-dezembro de 2017, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-18)
+- [Acórdão 2981/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2981-2017.md) · TC/003674/2017. [Agosto-dezembro de 2017, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-19)
+- [Acórdão 3086/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3086-2017.md) · TC/017559/2017. [Agosto-dezembro de 2017, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-20)
+- [Acórdão 2295/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2295-2017.md) · TC/004160/2017. [Agosto-dezembro de 2017, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-21)
+- [Acórdão 3058/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-3058-2017.md) · TC/003556/2017. [Agosto-dezembro de 2017, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-21)
+- [Acórdão 2505/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2505-2017.md) · TC/017392/2017. [Agosto-dezembro de 2017, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-22)
+- [Acórdão 2505/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2505-2017.md) · TC/017392/2017. [Agosto-dezembro de 2017, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-22)
+- [Acórdão 2867/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2867-2017.md) · TC/013431/2017. [Agosto-dezembro de 2017, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-22)
+- [Acórdão 2853/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2853-2017.md) · TC/018000/2017. [Agosto-dezembro de 2017, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-23)
+- [Acórdão 2950/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2950-2017.md) · TC/015530/2014. [Agosto-dezembro de 2017, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-23)
+- [Acórdão 2523/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2523-2017.md) · TC/020511/2016. [Agosto-dezembro de 2017, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-24)
+- [Acórdão 1336/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1336-2017.md) · TC/06213/2013. [Agosto-dezembro de 2017, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-24)
+- [Acórdão 3014/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3014-2017.md) · TC/017822/2015. [Agosto-dezembro de 2017, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-25)
+- [Acórdão 2919/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2919-2017.md) · TC/010701/2016. [Agosto-dezembro de 2017, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-25)
+- [Acórdão 2352/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2352-2017.md) · TC/005226/2015. [Agosto-dezembro de 2017, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-25)
+- [Acórdão 2732/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2732-2017.md) · TC/015213/2014. [Agosto-dezembro de 2017, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-26)
+- [Acórdão 2910/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2910-2017.md) · TC/014424/2017. [Agosto-dezembro de 2017, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-26)
+- [Acórdão 2922/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2922-2017.md) · TC/003049/2017. [Agosto-dezembro de 2017, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-27)
+- [Acórdão 3096/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3096-2017.md) · TC/021126/2017. [Agosto-dezembro de 2017, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-28)
+- [Acórdão 3032/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3032-2017.md) · TC/014450/2017. [Agosto-dezembro de 2017, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-28)
+- [Acórdão 2939/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2939-2017.md) · TC/018096/2017. [Agosto-dezembro de 2017, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-28)
+- [Acórdão 2337/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2337-2017.md) · TC/006761/2017. [Agosto-dezembro de 2017, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-29)
+- [Acórdão 2357/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2357-2017.md) · TC/015434/2014. [Agosto-dezembro de 2017, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-29)
+- [Acórdão 2467/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2467-2017.md) · TC/015151/2014. [Agosto-dezembro de 2017, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-29)
+- [Acórdão 2465/2017 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2465-2017.md) · TC/015151/2014. [Agosto-dezembro de 2017, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md#página-30)
+- [Acórdão 527/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-527-2018.md) · TC/002885/2016. [Abril de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-3)
+- [Acórdão 561/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-561-2018.md) · TC/004647/2016. [Abril de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-3)
+- [Acórdão 451/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-451-2018.md) · TC/009318/2017. [Abril de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-4)
+- [Acórdão 597/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-597-2018.md) · TC/003112/2016. [Abril de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-5)
+- [Acórdão 360/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-360-2018.md) · TC/018907/2017. [Abril de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-5)
+- [Acórdão 612/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-612-2018.md) · TC/020110/2017. [Abril de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-6)
+- [Acórdão 378/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-378-2018.md) · TC/015768/2017. [Abril de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2018.md#página-6)
+- [Acórdão 1169/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1169-2018.md) · TC/005298/2015. [Agosto de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2018.md#página-7)
+- [Acórdão 1752/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1752-2018.md) · TC/002960/2016. [Dezembro de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2018.md#página-5)
+- [Acórdão 1955/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1955-2018.md) · TC/012076/2017. [Dezembro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2018.md#página-7)
+- [Acórdão 1803/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1803-2018.md) · TC/016028/2016. [Dezembro de 2018, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2018.md#página-8)
+- [Acórdão 174/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-174-2018.md) · TC/012278/2017. [Fevereiro de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-3)
+- [Acórdão 124/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-124-2018.md) · TC/003158/2016. [Fevereiro de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-3)
+- [Acórdão 49/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-49-2018.md) · TC/011361/2017. [Fevereiro de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-4)
+- [Acórdão 101/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-101-2018.md) · TC/005149/2015. [Fevereiro de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-5)
+- [Acórdão 133/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-133-2018.md) · TC/012427/2016. [Fevereiro de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-6)
+- [Acórdão 22/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-22-2018.md) · TC/015572/2017. [Fevereiro de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-6)
+- [Acórdão 122/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-122-2018.md) · TC/012427/2016. [Fevereiro de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-6)
+- [Acórdão 205-A/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-205-a-2018.md) · TC/001520/2018. [Fevereiro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-7)
+- [Acórdão 51/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-51-2018.md) · TC/019337/2016. [Fevereiro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2018.md#página-7)
+- [Acórdão 2/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2-2018.md) · TC/003305/2016. [Janeiro de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-3)
+- [Acórdão 3003/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3003-2017.md) · TC/014138/2015. [Janeiro de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-4)
+- [Acórdão 3077/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3077-2017.md) · TC/002871/2016. [Janeiro de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-4)
+- [Acórdão 3150/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3150-2017.md) · TC/015208/2014. [Janeiro de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-4)
+- [Acórdão 3142/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3142-2017.md) · TC/005343/2015. [Janeiro de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-5)
+- [Acórdão 3151/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-3151-2017.md) · TC/015208/2014. [Janeiro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-7)
+- [Acórdão 2903/2017 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2903-2017.md) · TC/005323/2015. [Janeiro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-7)
+- [Acórdão 3085/2017 · Pleno](tcepi-jurisprudencia-selecionada-pleno-3085-2017.md) · TC/005269/2015. [Janeiro de 2018, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2018.md#página-8)
+- [Acórdão 867/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-867-2018.md) · TC/005474/2015. [Junho de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-4)
+- [Acórdão 812/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-812-2018.md) · TC/005353/2015. [Junho de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-4)
+- [Acórdão 961/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-961-2018.md) · TC/014686/2017. [Junho de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-5)
+- [Acórdão 993/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-993-2018.md) · TC/024799/2017. [Junho de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-5)
+- [Acórdão 1054/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1054-2018.md) · TC/016080/2013. [Junho de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-6)
+- [Acórdão 956/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-956-2018.md) · TC/002897/2016. [Junho de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-6)
+- [Acórdão 883/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-883-2018.md) · TC/020251/2017. [Junho de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-7)
+- [Acórdão 914/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-914-2018.md) · TC/005360/2015. [Junho de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-7)
+- [Acórdão 840/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-840-2018.md) · TC/002890/2016. [Junho de 2018, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-8)
+- [Acórdão 948/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-948-2018.md) · TC/015466/2015. [Junho de 2018, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-8)
+- [Acórdão 872/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-872-2018.md) · TC/003093/2018. [Junho de 2018, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-9)
+- [Acórdão 792/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-792-2018.md) · TC/008395/2017. [Junho de 2018, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-10)
+- [Acórdão 795/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-795-2018.md) · TC/003346/2018. [Junho de 2018, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-10)
+- [Acórdão 1025/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1025-2018.md) · TC/001816/2018. [Junho de 2018, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2018.md#página-11)
+- [Acórdão 669/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-669-2018.md) · TC/014560/2017. [Maio de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-3)
+- [Acórdão 621/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-621-2018.md) · TC/002878/2016. [Maio de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-4)
+- [Acórdão 715/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-715-2018.md) · TC/005969/2015. [Maio de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-4)
+- [Acórdão 725/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-725-2018.md) · TC/002954/2016. [Maio de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-5)
+- [Acórdão 794/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-794-2018.md) · TC/001620/2018. [Maio de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-5)
+- [Acórdão 237/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-237-2018.md) · TC/015419/2014. [Maio de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-6)
+- [Acórdão 739/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-739-2018.md) · TC/02966/2013. [Maio de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-6) · [Maio de 2018, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-8)
+- [Acórdão 652/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-652-2018.md) · TC/009309/2016. [Maio de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2018.md#página-7)
+- [Acórdão 365/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-365-2018.md) · TC/021956/2017. [Marco de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-3)
+- [Acórdão 193/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-193-2018.md) · TC/016594/2017. [Marco de 2018, p. 3](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-3)
+- [Acórdão 231/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-231-2018.md) · TC/002865/2016. [Marco de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-4)
+- [Acórdão 188/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-188-2018.md) · TC/008187/2016. [Marco de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-4)
+- [Acórdão 243/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-243-2018.md) · TC/002900/2016. [Marco de 2018, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-4)
+- [Acórdão 343/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-343-2018.md) · TC/015568/2014. [Marco de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-5)
+- [Acórdão 272/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-272-2018.md) · TC/020526/2016. [Marco de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-5)
+- [Acórdão 191/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-191-2018.md) · TC/016198/2017. [Marco de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-5)
+- [Acórdão 327/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-327-2018.md) · TC/015568/2014. [Marco de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-6)
+- [Acórdão 364/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-364-2018.md) · TC/000153/2018. [Marco de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-7)
+- [Acórdão 456/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-456-2018.md) · TC/003694/2018. [Marco de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-7)
+- [Acórdão 307/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-307-2018.md) · TC/003072/2016. [Marco de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2018.md#página-7)
+- [Acórdão 1736/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1736-2018.md) · TC/015807/2018. [Novembro de 2018, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2018.md#página-6)
+- [Acórdão 1793/2018 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1793-2018.md) · TC/009078/2018. [Novembro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2018.md#página-7)
+- [Acórdão 1725/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1725-2018.md) · TC/010446/2018. [Novembro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2018.md#página-7)
+- [Acórdão 1573/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1573-2018.md) · TC/003047/2016. [Outubro de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2018.md#página-5)
+- [Acórdão 1325/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1325-2018.md) · TC/008690/2017. [Outubro de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2018.md#página-5)
+- [Acórdão 1604/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1604-2018.md) · TC/002967/2016. [Outubro de 2018, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2018.md#página-7)
+- [Acórdão 1223/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1223-2018.md) · TC/014712/2015. [Setembro de 2018, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2018.md#página-5)
+- [Acórdão 1502/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1502-2018.md) · TC/002927/2018. [Setembro de 2018, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2018.md#página-9)
+- [Acórdão 1305/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1305-2018.md) · TC/003012/2016. [Setembro de 2018, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2018.md#página-9)
+- [Acórdão 514/2019 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-514-2019.md) · TC/001753/2015. [Abril de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2019.md#página-5)
+- [Acórdão 541/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-541-2019.md) · TC/005305/2015. [Abril de 2019, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2019.md#página-7)
+- [Acórdão 1343/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1343-2019.md) · TC/008483/2019. [Agosto de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2019.md#página-5)
+- [Acórdão 1315/2019 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1315-2019.md) · TC/011851/2017. [Agosto de 2019, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2019.md#página-6)
+- [Acórdão 1894/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1894-2019.md) · TC/020401/2017. [Dezembro de 2019, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2019.md#página-4)
+- [Acórdão 2111/2019 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2111-2019.md) · TC/017477/2017. [Dezembro de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2019.md#página-5)
+- [Acórdão 2152/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2152-2019.md) · TC/014169/2019. [Dezembro de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2019.md#página-5)
+- [Acórdão 38/2019 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-38-2019.md) · TC/013156/2018. [Fevereiro de 2019, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2019.md#página-4)
+- [Acórdão 2075/2018 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2075-2018.md) · TC/007352/2018. [Janeiro de 2019, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2019.md#página-4)
+- [Acórdão 1923/2018 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1923-2018.md) · TC/003101/2016. [Janeiro de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2019.md#página-5)
+- [Acórdão 942/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-942-2019.md) · TC/015586/2016. [Junho de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2019.md#página-5)
+- [Acórdão 692/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-692-2019.md) · TC/005347/2015. [Maio de 2019, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2019.md#página-7)
+- [Acórdão 780/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-780-2019.md) · TC/001388/2018. [Maio de 2019, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2019.md#página-9)
+- [Acórdão 1060/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1060-2019.md) · TC/010732/2017. [Marco de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2019.md#página-5)
+- [Acórdão 306/2019 · Pleno](tcepi-jurisprudencia-selecionada-pleno-306-2019.md) · TC/019723/2017. [Marco de 2019, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2019.md#página-6)
+- [Acórdão 1731/2019 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1731-2019.md) · TC/005371/2015. [Novembro de 2019, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2019.md#página-4)
+- [Acórdão 1255/2019 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1255-2019.md) · TC/001990/2017. [Outubro de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2019.md#página-5)
+- [Acórdão 1444/2019 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1444-2019.md) · TC/017121/2018. [Setembro de 2019, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2019.md#página-4)
+- [Acórdão 1536/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1536-2019.md) · TC/006355/2019. [Setembro de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2019.md#página-5)
+- [Acórdão 1437/2019 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1437-2019.md) · TC/003565/2019. [Setembro de 2019, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2019.md#página-5)
+- [Acórdão 361/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-361-2020.md) · TC/006056/2017. [Abril de 2020, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2020.md#página-4)
+- [Acórdão 357/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-357-2020.md) · TC/009269/2019. [Abril de 2020, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2020.md#página-4)
+- [Acórdão 343/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-343-2020.md) · TC/05429/2015. [Abril de 2020, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2020.md#página-4)
+- [Acórdão 979/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-979-2020.md) · TC/006185/2017. [Agosto de 2020, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2020.md#página-6)
+- [Acórdão 1067/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1067-2020.md) · TC/006178/2017. [Agosto de 2020, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2020.md#página-14)
+- [Acórdão 955/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-955-2020.md) · TC/008101/2019. [Agosto de 2020, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2020.md#página-20)
+- [Acórdão 759/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-759-2020.md) · TC/014764/2017. [Agosto de 2020, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2020.md#página-22)
+- [Acórdão 733/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-733-2020.md) · TC/005890/2017. [Agosto de 2020, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2020.md#página-23)
+- [Acórdão 2010/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2010-2020.md) · TC/005953/2017. [Dezembro de 2020, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-7)
+- [Acórdão 2029/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2029-2020.md) · TC/005990/2017. [Dezembro de 2020, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-8)
+- [Acórdão 2073/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2073-2020.md) · TC/005936/2017. [Dezembro de 2020, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-8)
+- [Acórdão 1937/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1937-2020.md) · TC/006190/2017. [Dezembro de 2020, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-14)
+- [Acórdão 2055/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2055-2020.md) · TC/009861/2020. [Dezembro de 2020, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-15)
+- [Acórdão 1855/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1855-2020.md) · TC/002902/2020. [Dezembro de 2020, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-20)
+- [Acórdão 1985/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1985-2020.md) · TC/010284/2018. [Dezembro de 2020, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-20)
+- [Acórdão 2040/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2040-2020.md) · TC/007858/2018. [Dezembro de 2020, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-22)
+- [Acórdão 1760/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1760-2020.md) · TC/014288/2018. [Dezembro de 2020, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-23)
+- [Acórdão 1950/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1950-2020.md) · TC/002576/2017. [Dezembro de 2020, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-23)
+- [Acórdão 2083/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2083-2020.md) · TC/004647/2020. [Dezembro de 2020, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-24)
+- [Acórdão 2009/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2009-2020.md) · TC/004003/2019. [Dezembro de 2020, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-25)
+- [Acórdão 1997/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1997-2020.md) · TC/003843/2020. [Dezembro de 2020, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-26)
+- [Acórdão 1921/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1921-2020.md) · TC/017501/2017. [Dezembro de 2020, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-27)
+- [Acórdão 1994/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1994-2020.md) · TC/017475/2017. [Dezembro de 2020, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-27)
+- [Acórdão 690/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-690-2020.md) · TC/000835/2016. [Dezembro de 2020, p. 28](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-28)
+- [Acórdão 2052/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2052-2020.md) · TC/004117/2020. [Dezembro de 2020, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-29)
+- [Acórdão 1925/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1925-2020.md) · TC/004265/2020. [Dezembro de 2020, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2020.md#página-29)
+- [Acórdão 2181/2019 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2181-2019.md) · TC/017904/2018. [Fevereiro de 2020, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2020.md#página-5)
+- [Acórdão 2174/2019 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2174-2019.md) · TC/006184/2017. [Janeiro de 2020, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2020.md#página-4)
+- [Acórdão 926/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-926-2020.md) · TC/013762/2019. [Julho de 2020, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2020.md#página-9)
+- [Acórdão 559/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-559-2020.md) · TC/006125/2017. [Julho de 2020, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2020.md#página-13)
+- [Acórdão 555/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-555-2020.md) · TC/006125/2017. [Julho de 2020, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2020.md#página-18)
+- [Acórdão 765/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-765-2020.md) · TC/017680/2019. [Julho de 2020, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2020.md#página-19)
+- [Acórdão 522/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-522-2020.md) · TC/002559/2018. [Junho de 2020, p. 4](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2020.md#página-4)
+- [Acórdão 583/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-583-2020.md) · TC/001678/2018. [Junho de 2020, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2020.md#página-8)
+- [Acórdão 591/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-591-2020.md) · TC/014569/2019. [Junho de 2020, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2020.md#página-10)
+- [Acórdão 421/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-421-2020.md) · TC/004734/2019. [Junho de 2020, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2020.md#página-10)
+- [Acórdão 5/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-5-2020.md) · TC/005159/2015. [Maio de 2020, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2020.md#página-5)
+- [Acórdão 284/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-284-2020.md) · TC/005679/2015. [Maio de 2020, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2020.md#página-5)
+- [Acórdão 324/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-324-2020.md) · TC/001013/2020. [Marco de 2020, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2020.md#página-6)
+- [Acórdão 1354/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1354-2020.md) · TC/013377/2016. [Outubro de 2020, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2020.md#página-13)
+- [Acórdão 1176/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1176-2020.md) · TC/007846/2018. [Setembro de 2020, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2020.md#página-6)
+- [Acórdão 672/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-672-2020.md) · TC/005943/2017. [Setembro de 2020, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2020.md#página-7)
+- [Acórdão 1173/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-1173-2020.md) · TC/006212/2017. [Setembro de 2020, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2020.md#página-14)
+- [Acórdão 806/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-806-2020.md) · TC/019666/2019. [Setembro de 2020, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2020.md#página-19)
+- [Acórdão 814/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-814-2020.md) · TC/007144/2019. [Setembro de 2020, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2020.md#página-22)
+- [Acórdão 141/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-141-2021.md) · TC/007878/2018. [Abril de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-8)
+- [Acórdão 119/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-119-2021.md) · TC/007835/2018. [Abril de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-9)
+- [Acórdão 122/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-122-2021.md) · TC/007835/2018. [Abril de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-10)
+- [Acórdão 127/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-127-2021.md) · TC/006202/2017. [Abril de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-12)
+- [Acórdão 44/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-44-2021.md) · TC/000474/2020. [Abril de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-13)
+- [Acórdão 113/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-113-2021.md) · TC/004728/2020. [Abril de 2021, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-14)
+- [Acórdão 16/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-16-2021.md) · TC/017047/2019. [Abril de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-15)
+- [Acórdão 67/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-67-2021.md) · TC/017050/2019. [Abril de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-15)
+- [Acórdão 121/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-121-2021.md) · TC/007835/2018. [Abril de 2021, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-16)
+- [Acórdão 142/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-142-2021.md) · TC/008452/2020. [Abril de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-17) · [Marco de 2021, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-14)
+- [Acórdão 226/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-226-2021.md) · TC/006738/2020. [Abril de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-17)
+- [Acórdão 134/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-134-2021.md) · TC/003850/2020. [Abril de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-18)
+- [Acórdão 175/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-175-2021.md) · TC/005438/2015. [Abril de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-18)
+- [Acórdão 180/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-180-2021.md) · TC/005438/2015. [Abril de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-19)
+- [Acórdão 247/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-247-2021.md) · TC/011201/2020. [Abril de 2021, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-20)
+- [Acórdão 1974/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1974-2020.md) · TC/026080/2017. [Abril de 2021, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-22)
+- [Acórdão 229/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-229-2021.md) · TC/017480/2019. [Abril de 2021, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-23)
+- [Acórdão 220/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-220-2021.md) · TC/006691/2020. [Abril de 2021, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-24)
+- [Acórdão 263/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-263-2021.md) · TC/019409/2018. [Abril de 2021, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-abril-2021.md#página-25)
+- [Acórdão 430/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-430-2021.md) · TC/007761/2018. [Agosto de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-agosto-2021.md#página-6)
+- [Acórdão 729/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-729-2021.md) · TC/007710/2018. [Dezembro de 2021, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2021.md#página-5)
+- [Acórdão 770/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-770-2021.md) · TC/008821/2018. [Dezembro de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2021.md#página-6)
+- [Acórdão 752/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-752-2021.md) · TC/005430/2015. [Dezembro de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2021.md#página-7)
+- [Acórdão 762/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-762-2021.md) · TC/008399/2019. [Dezembro de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2021.md#página-8)
+- [Acórdão 802/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-802-2021.md) · TC/006248/2018. [Dezembro de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2021.md#página-10)
+- [Acórdão 658/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-658-2021.md) · TC/002724/2021. [Dezembro de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-dezembro-2021.md#página-11)
+- [Acórdão 38/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-38-2021.md) · TC/007605/2018. [Fevereiro de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-9)
+- [Acórdão 47/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-47-2021.md) · TC/022364/2019. [Fevereiro de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-10)
+- [Acórdão 14/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-14-2020.md) · TC/006358/2019. [Fevereiro de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-11)
+- [Acórdão 16/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-16-2021.md) · TC/005864/2017. [Fevereiro de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-11)
+- [Acórdão 21/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-21-2021.md) · TC/005864/2017. [Fevereiro de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-12)
+- [Acórdão 31/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-31-2021.md) · TC/007605/2018. [Fevereiro de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-12)
+- [Acórdão 37/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-37-2021.md) · TC/007605/2018. [Fevereiro de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-13)
+- [Acórdão 61/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-61-2021.md) · TC/018281/2017. [Fevereiro de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-13)
+- [Acórdão 52/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-52-2021.md) · TC/015512/2020. [Fevereiro de 2021, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-14)
+- [Acórdão 53/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-53-2021.md) · TC/015514/2020. [Fevereiro de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-15)
+- [Acórdão 10/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-10-2021.md) · TC/019286/2019. [Fevereiro de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-17)
+- [Acórdão 39/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-39-2021.md) · TC/007667/2018. [Fevereiro de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-17)
+- [Acórdão 46/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-46-2021.md) · TC/007728/2018. [Fevereiro de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-18)
+- [Acórdão 1858/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1858-2020.md) · TC/006215/2020. [Fevereiro de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-19)
+- [Acórdão 12/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-12-2021.md) · TC/023426/2017. [Fevereiro de 2021, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-20)
+- [Acórdão 10/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-10-2021.md) · TC/005960/2017. [Fevereiro de 2021, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-21)
+- [Acórdão 43/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-43-2021.md) · TC/004600/2016. [Fevereiro de 2021, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-21)
+- [Acórdão 18/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-18-2021.md) · TC/020403/2019. [Fevereiro de 2021, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-23)
+- [Acórdão 20/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-20-2021.md) · TC/008492/2020. [Fevereiro de 2021, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-24)
+- [Acórdão 27/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-27-2021.md) · TC/013851/2020. [Fevereiro de 2021, p. 26](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-26)
+- [Acórdão 18/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-18-2021.md) · TC/001974/2016. [Fevereiro de 2021, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-27)
+- [Acórdão 19/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-19-2021.md) · TC/015826/2015. [Fevereiro de 2021, p. 27](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-27)
+- [Acórdão 19/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-19-2021.md) · TC/010637/2020. [Fevereiro de 2021, p. 29](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-29)
+- [Acórdão 17/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-17-2021.md) · TC/012993/2020. [Fevereiro de 2021, p. 30](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-30)
+- [Acórdão 13/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-13-2021.md) · TC/002471/2020. [Fevereiro de 2021, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-31)
+- [Acórdão 54/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-54-2021.md) · TC/007704/2018. [Fevereiro de 2021, p. 31](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-31)
+- [Acórdão 57/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-57-2021.md) · TC/007663/2018. [Fevereiro de 2021, p. 32](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-fevereiro-2021.md#página-32)
+- [Acórdão 2022/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2022-2020.md) · TC/010887/2020. [Janeiro de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-6)
+- [Acórdão 1897/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1897-2020.md) · TC/021479/2019. [Janeiro de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-8)
+- [Acórdão 2056/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2056-2020.md) · TC/006031/2017. [Janeiro de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-11)
+- [Acórdão 2099/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2099-2020.md) · TC/011813/2020. [Janeiro de 2021, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-14)
+- [Acórdão 1862-A/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-1862-a-2020.md) · TC/004317/2019. [Janeiro de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-15)
+- [Acórdão 2041/2020 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-2041-2020.md) · TC/007517/2020. [Janeiro de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-17)
+- [Acórdão 1988/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-1988-2020.md) · TC/008843/2019. [Janeiro de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-18)
+- [Acórdão 2096/2020 · Pleno](tcepi-jurisprudencia-selecionada-pleno-2096-2020.md) · TC/007289/2020. [Janeiro de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-janeiro-2021.md#página-18)
+- [Acórdão 379/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-379-2021.md) · TC/007952/2018. [Julho de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-7)
+- [Acórdão 414/2021 · Pleno](../cons/tcepi-consulta-33049.md) · TC/008058/2021. [Julho de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-7)
+- [Acórdão 625/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-625-2021.md) · TC/022599/2019. [Julho de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-8)
+- [Acórdão 412/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-412-2021.md) · TC/007720/2018. [Julho de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-9)
+- [Acórdão 348/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-348-2021.md) · TC/013220/2019. [Julho de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-10)
+- [Acórdão 334/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-334-2021.md) · TC/019479/2019. [Julho de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-10)
+- [Acórdão 371/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-371-2021.md) · TC/007126/2019. [Julho de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-11)
+- [Acórdão 382/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-382-2021.md) · TC/005131/2015. [Julho de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-11)
+- [Acórdão 427/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-427-2021.md) · TC/005683/2021. [Julho de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-12)
+- [Acórdão 413/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-413-2021.md) · TC/003030/2017. [Julho de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-13)
+- [Acórdão 343/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-343-2021.md) · TC/009866/2020. [Julho de 2021, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-14)
+- [Acórdão 359/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-359-2021.md) · TC/011764/2020. [Julho de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-15)
+- [Acórdão 374/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-374-2021.md) · TC/011829/2020. [Julho de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-17)
+- [Acórdão 432/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-432-2021.md) · TC/011816/2020. [Julho de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-17)
+- [Acórdão 406/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-406-2021.md) · TC/005667/2021. [Julho de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-18)
+- [Acórdão 270/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-270-2021.md) · TC/022409/2019. [Julho de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-19)
+- [Acórdão 383/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-383-2021.md) · TC/009143/2020. [Julho de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-julho-2021.md#página-19)
+- [Acórdão 268/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-268-2021.md) · TC/022404/2019. [Junho de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-7)
+- [Acórdão 255/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-255-2021.md) · TC/007794/2018. [Junho de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-8)
+- [Acórdão 261/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-261-2021.md) · TC/007671/2018. [Junho de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-9)
+- [Acórdão 263/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-263-2021.md) · TC/007943/2018. [Junho de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-9)
+- [Acórdão 298/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-298-2021.md) · TC/022449/2019. [Junho de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-10)
+- [Acórdão 289/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-289-2021.md) · TC/007773/2018. [Junho de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-11)
+- [Acórdão 385/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-385-2021.md) · TC/000526/2021. [Junho de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-12)
+- [Acórdão 312/2021 · Pleno](../cons/tcepi-consulta-33025.md) · TC/003849/2021. [Junho de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-13)
+- [Acórdão 332/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-332-2021.md) · TC/022598/2019. [Junho de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-13)
+- [Acórdão 347/2021 · Pleno](../cons/tcepi-consulta-33023.md) · TC/006154/2021. [Junho de 2021, p. 14](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-14)
+- [Acórdão 211/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-211-2021.md) · TC/000226/2016. [Junho de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-15)
+- [Acórdão 165/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-165-2021.md) · TC/002898/2016. [Junho de 2021, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-16)
+- [Acórdão 223/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-223-2021.md) · TC/014137/2020. [Junho de 2021, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-16)
+- [Acórdão 346/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-346-2021.md) · TC/024325/2018. [Junho de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-18)
+- [Acórdão 317/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-317-2021.md) · TC/004308/2021. [Junho de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-19)
+- [Acórdão 388/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-388-2021.md) · TC/008618/2021. [Junho de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-19)
+- [Acórdão 280/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-280-2021.md) · TC/008816/2018. [Junho de 2021, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-junho-2021.md#página-20)
+- [Acórdão 225/2021 · Pleno](../cons/tcepi-consulta-32040.md) · TC/001541/2021. [Maio de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-7)
+- [Acórdão 274/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-274-2021.md) · TC/001611/2021. [Maio de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-8)
+- [Acórdão 100/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-100-2021.md) · TC/003016/2016. [Maio de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-9)
+- [Acórdão 606/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-606-2020.md) · TC/003083/2016. [Maio de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-11)
+- [Acórdão 608/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-608-2020.md) · TC/007042/2016. [Maio de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-12)
+- [Acórdão 183/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-183-2021.md) · TC/007684/2020. [Maio de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-19)
+- [Acórdão 699/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-699-2020.md) · TC/005887/2017. [Maio de 2021, p. 23](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-23)
+- [Acórdão 292/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-292-2021.md) · TC/004502/2020. [Maio de 2021, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-24)
+- [Acórdão 244/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-244-2021.md) · TC/022378/2019. [Maio de 2021, p. 25](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-maio-2021.md#página-25)
+- [Acórdão 84/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-84-2021.md) · TC/003988/2019. [Marco de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-8)
+- [Acórdão 90/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-90-2021.md) · TC/018236/2019. [Marco de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-8)
+- [Acórdão 76/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-76-2021.md) · TC/004244/2020. [Marco de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-11)
+- [Acórdão 72/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-72-2021.md) · TC/004334/2020. [Marco de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-12)
+- [Acórdão 104/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-104-2021.md) · TC/007586/2017. [Marco de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-13)
+- [Acórdão 94/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-94-2021.md) · TC/002035/2021. [Marco de 2021, p. 13](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-13)
+- [Acórdão 8/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-8-2021.md) · TC/008182/2019. [Marco de 2021, p. 15](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-15)
+- [Acórdão 64/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-64-2021.md) · TC/013346/2020. [Marco de 2021, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-16)
+- [Acórdão 90/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-90-2021.md) · TC/015508/2020. [Marco de 2021, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-16)
+- [Acórdão 109/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-109-2021.md) · TC/003845/2020. [Marco de 2021, p. 17](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-17)
+- [Acórdão 108/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-108-2021.md) · TC/014781/2014. [Marco de 2021, p. 18](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-18)
+- [Acórdão 43/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-43-2021.md) · TC/018237/2019. [Marco de 2021, p. 19](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-19)
+- [Acórdão 106/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-106-2021.md) · TC/010711/2020. [Marco de 2021, p. 20](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-20)
+- [Acórdão 133/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-133-2021.md) · TC/000766/2014. [Marco de 2021, p. 21](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-21)
+- [Acórdão 59/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-59-2021.md) · TC/008286/2019. [Marco de 2021, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-22)
+- [Acórdão 73/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-73-2021.md) · TC/002256/2021. [Marco de 2021, p. 22](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-22)
+- [Acórdão 98/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-98-2021.md) · TC/016649/2020. [Marco de 2021, p. 24](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-marco-2021.md#página-24)
+- [Acórdão 665/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-665-2021.md) · TC/008818/2018. [Novembro de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2021.md#página-6)
+- [Acórdão 598/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-598-2021.md) · TC/007688/2018. [Novembro de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2021.md#página-7)
+- [Acórdão 2121/2020 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-2121-2020.md) · TC/015168/2017. [Novembro de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2021.md#página-7)
+- [Acórdão 673/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-673-2021.md) · TC/002956/2016. [Novembro de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2021.md#página-8)
+- [Acórdão 758/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-758-2021.md) · TC/012064/2021. [Novembro de 2021, p. 16](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-novembro-2021.md#página-16)
+- [Acórdão 572/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-572-2021.md) · TC/007909/2018. [Outubro de 2021, p. 5](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-5)
+- [Acórdão 580/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-580-2021.md) · TC/003254/2019. [Outubro de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-6)
+- [Acórdão 557/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-557-2021.md) · TC/022037/2019. [Outubro de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-6)
+- [Acórdão 595/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-595-2021.md) · TC/010323/2019. [Outubro de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-7)
+- [Acórdão 369/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-369-2021.md) · TC/015449/2020. [Outubro de 2021, p. 7](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-7)
+- [Acórdão 708/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-708-2021.md) · TC/020302/2019. [Outubro de 2021, p. 8](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-8)
+- [Acórdão 472/2021 · 2ª Câmara](tcepi-jurisprudencia-selecionada-2-camara-472-2021.md) · TC/018509/2019. [Outubro de 2021, p. 9](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-outubro-2021.md#página-9)
+- [Acórdão 713/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-713-2021.md) · TC/026595/2017. [Setembro de 2021, p. 6](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2021.md#página-6)
+- [Acórdão 252/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-252-2021.md) · TC/019582/2018. [Setembro de 2021, p. 10](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2021.md#página-10)
+- [Acórdão 480/2021 · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-480-2021.md) · TC/018521/2019. [Setembro de 2021, p. 11](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2021.md#página-11)
+- [Acórdão 715/2021 · Pleno](tcepi-jurisprudencia-selecionada-pleno-715-2021.md) · TC/011859/2021. [Setembro de 2021, p. 12](../boletim-jurisprudencia/tcepi-boletim-jurisprudencia-setembro-2021.md#página-12)
+
+## Pareceres prévios conferidos no Diário Oficial
+
+- [Parecer Prévio 203/2023-SPC · 1ª Câmara](tcepi-jurisprudencia-selecionada-1-camara-203-2023.md) · TC/020171/2021.
+
+## Outros atos conferidos no DOE nº 118/2023
+
+- [Acórdão 320/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-320-2023.md) · TC/018194/2013.
+- [Acórdão 109/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-109-2023.md) · TC/011329/2022.
+- [Parecer prévio 198/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-198-2023.md) · TC/020083/2021.
+- [Parecer prévio 199/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-199-2023.md) · TC/017027/2020.
+- [Acórdão 103/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-103-2023.md) · TC/020442/2021.
+- [Acórdão 104/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-104-2023.md) · TC/020363/2021.
+- [Acórdão 105/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-105-2023.md) · TC/005037/2022.
+- [Acórdão 106/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-106-2023.md) · TC/004828/2022.
+- [Acórdão 107/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-107-2023.md) · TC/004222/2022.
+- [Acórdão 317/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-317-2023.md) · TC/004426/2023.
+
+## Outros atos conferidos no DOE nº 103/2023
+
+- [Acórdão 191/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-191-2023.md) · TC/012093/2022. Contas de gestão da Unidade Mista de Saúde Pedro Lopes, de Francinópolis, exercício de 2021.
+- [Parecer prévio 088/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-88-2023.md) · TC/020181/2021. Contas de governo de Jaicós, exercício de 2021.
+- [Parecer prévio 089/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-89-2023.md) · TC/020258/2021. Contas de governo de Santa Luz, exercício de 2021.
+- [Parecer prévio 090/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-90-2023.md) · TC/020303/2021. Contas de governo de Vila Nova do Piauí, exercício de 2021.
+- [Acórdão 307/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-307-2023.md) · TC/016784/2020. Contas anuais de gestão da Agência Municipal de Regulação de Serviços Públicos de Teresina, exercício de 2020.
+- [Acórdão 231/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-231-2023.md) · TC/004078/2023. Recurso contra deliberação em denúncia relativa à Prefeitura de Pedro II.
+- [Parecer prévio 093/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-93-2023.md) · TC/022206/2019. Contas anuais de governo de Lagoa do Piauí, exercício de 2019.
+
+## Campo Maior · DOE nº 117/2023
+
+- [Acórdão 277/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-277-2023.md) · TC/022033/2019.
+- [Acórdão 278/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-278-2023.md) · TC/022033/2019.
+- [Acórdão 279/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-279-2023.md) · TC/022033/2019.
+- [Acórdão 280/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-280-2023.md) · TC/022033/2019.
+- [Acórdão 281/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-281-2023.md) · TC/022033/2019.
+- [Acórdão 282/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-282-2023.md) · TC/022033/2019.
+- [Acórdão 283/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-283-2023.md) · TC/022033/2019.
+- [Acórdão 284/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-284-2023.md) · TC/022033/2019.
+- [Acórdão 285/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-285-2023.md) · TC/022033/2019.
+- [Acórdão 286/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-286-2023.md) · TC/022033/2019.
+- [Acórdão 287/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-287-2023.md) · TC/022033/2019.
+- [Acórdão 288/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-288-2023.md) · TC/022033/2019.
+- [Acórdão 289/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-289-2023.md) · TC/022033/2019.
+- [Acórdão 290/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-290-2023.md) · TC/022033/2019.
+- [Acórdão 291/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-291-2023.md) · TC/022033/2019.
+- [Acórdão 292/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-292-2023.md) · TC/022033/2019.
+- [Acórdão 293/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-293-2023.md) · TC/022033/2019.
+- [Acórdão 294/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-294-2023.md) · TC/022033/2019.
+- [Acórdão 295/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-295-2023.md) · TC/022033/2019.
+- [Acórdão 296/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-296-2023.md) · TC/022033/2019.
+- [Acórdão 297/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-297-2023.md) · TC/022033/2019.
+- [Acórdão 298/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-298-2023.md) · TC/022033/2019.
+
+## Tomada de Contas Especial TC/011703/2016 · DOE nº 117/2023
+
+- [Acórdão 226/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-2023.md).
+- [Acórdão 226-A/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-a-2023.md).
+- [Acórdão 226-B/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-b-2023.md).
+- [Acórdão 226-C/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-c-2023.md).
+- [Acórdão 226-D/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-d-2023.md).
+- [Acórdão 226-E/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-e-2023.md).
+- [Acórdão 226-F/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-f-2023.md).
+- [Acórdão 226-G/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-226-g-2023.md).
+- [Acórdão 227-H/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-227-h-2023.md).
+
+## Outros acórdãos do DOE nº 117/2023
+
+- [Acórdão 234/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-234-2023.md) · TC/006240/2022.
+- [Acórdão 311/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-311-2023.md) · TC/010012/2021.
+- [Acórdão 237/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-237-2023.md) · TC/005670/2022.
+- [Acórdão 190/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-190-2023.md) · TC/000870/2023.
+- [Acórdão 188/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-188-2023.md) · TC/002948/2023.
+- [Acórdão 190/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-190-2023.md) · TC/011723/2021.
+
+## Acórdãos do DOE nº 116/2023
+
+- [Acórdão 236/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-236-2023.md) · TC/003444/2022.
+- [Acórdão 238/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-238-2023.md) · TC/009442/2022.
+- [Acórdão 239/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-239-2023.md) · TC/002816/2023.
+- [Acórdão 240/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-240-2023.md) · TC/003528/2023.
+- [Acórdão 242/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-242-2023.md) · TC/003445/2023.
+- [Acórdão 243/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-243-2023.md) · TC/015425/2022.
+
+## Julgados do DOE nº 115/2023
+
+- [Parecer prévio 100/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-100-2023.md) · TC/020142/2021.
+- [Acórdão 318/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-318-2023.md) · TC/017678/2021.
+- [Parecer prévio 99/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-99-2023.md) · TC/016957/2020.
+- [Parecer prévio 101/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-101-2023.md) · TC/020107/2021.
+- [Parecer prévio 102/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-102-2023.md) · TC/020278/2021.
+
+## Julgados dos DOEs nº 109 e 111–114/2023
+
+- [Acórdão 232/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-232-2023.md) · TC/004935/2023.
+- [Parecer prévio 98/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-98-2023.md) · TC/017053/2020.
+- [Acórdão 214/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-214-2023.md) · TC/018506/2019.
+- [Acórdão 221/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-221-2023.md) · TC/002399/2019.
+- [Parecer prévio 96/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-96-2023.md) · TC/016985/2020.
+- [Acórdão 312/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-312-2023.md) · TC/002812/2023.
+- [Parecer prévio 94/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-94-2023.md) · TC/020289/2021.
+- [Acórdão 160/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-160-2023.md) · TC/012335/2021.
+- [Acórdão 310/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-310-2023.md) · TC/020441/2021.
+- [Acórdão 193/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-193-2023.md) · TC/002815/2023.
+- [Acórdão 194/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-194-2023.md) · TC/002821/2023.
+- [Acórdão 195/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-195-2023.md) · TC/002797/2023.
+- [Acórdão 196/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-196-2023.md) · TC/002798/2023.
+- [Parecer prévio 101/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-101-2023.md) · TC/022118/2019.
+- [Parecer prévio 102/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-102-2023.md) · TC/022118/2019.
+- [Acórdão 313/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-313-2023.md) · TC/011089/2021.
+- [Acórdão 314/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-314-2023.md) · TC/010583/2021.
+- [Acórdão 315/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-315-2023.md) · TC/002813/2023.
+- [Acórdão 197/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-197-2023.md) · TC/020878/2018.
+- [Acórdão 197-A/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-197-a-2023.md) · TC/020878/2018.
+- [Acórdão 215/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-215-2023.md) · TC/018535/2019.
+- [Acórdão 308/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-308-2023.md) · TC/020425/2021.
+- [Parecer prévio 97/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-97-2023.md) · TC/017029/2020.
+
+## Acórdãos do DOE nº 110/2023
+
+- [Acórdão 222/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-222-2023.md) · TC/000981/2023.
+- [Acórdão 300/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-300-2023.md) · TC/005056/2022.
+- [Acórdão 301/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-301-2023.md) · TC/002037/2023.
+- [Acórdão 189/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-189-2023.md) · TC/001776/2023.
+
+## Julgados do DOE nº 108/2023
+
+- [Parecer prévio 94/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-94-2023.md) · publicação anterior à republicação.
+- [Parecer prévio 97/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-97-2023.md) · TC/020259/2021.
+- [Acórdão 233/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-233-2023.md) · TC/004345/2023.
+- [Parecer prévio 98/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-98-2023.md) · TC/017013/2020.
+- [Parecer prévio 99/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-99-2023.md) · TC/008787/2021.
+- [Acórdão 192/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-192-2023.md) · TC/009266/2016.
+- [Parecer prévio 95/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-95-2023.md) · TC/020110/2021.
+- [Acórdão 304/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-304-2023.md) · TC/001845/2022.
+
+## Julgados dos DOEs nº 105–107/2023
+
+- [Acórdão 299/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-299-2023.md) · TC/020011/2021.
+- [Acórdão 272/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-272-2023.md) · TC/012341/2021.
+- [Acórdão 225/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-225-2023.md) · TC/000610/2020.
+- [Parecer prévio 071/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-71-2023.md) · TC/020163/2021.
+- [Parecer prévio 072/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-72-2023.md) · TC/016979/2020.
+- [Parecer prévio 080/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-80-2023.md) · TC/020093/2021.
+- [Parecer prévio 087/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-87-2023.md) · TC/016918/2020.
+- [Acórdão 227/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-227-2023.md) · TC/004560/2023.
+- [Acórdão 196/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-196-2023.md) · TC/003189/2016.
+- [Acórdão 229/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-229-2023.md) · TC/003189/2016.
+- [Acórdão 305/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-305-2023.md) · TC/015753/2017.
+- [Parecer prévio 100/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-100-2023.md) · TC/020105/2021.
+
+## Acórdãos do DOE nº 104/2023
+
+- [Acórdão 130/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-130-2023.md) · TC/013788/2022.
+- [Acórdão 223/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-223-2023.md) · TC/000785/2023.
+- [Acórdão 224/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-224-2023.md) · TC/002429/2023.
+- [Acórdão 227/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-227-2023.md) · publicação adicional do processo TC/004560/2023.
+
+## Julgados do DOE nº 099/2023
+
+- [Acórdão 132/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-132-2023.md) · TC/003268/2022.
+- [Acórdão 216/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-216-2023.md) · TC/007197/2022.
+- [Acórdão 202/2023 · TC/009387/2022](tcepi-jurisprudencia-selecionada-pleno-202-2023.md) · [Publicação anterior](https://www.tcepi.tc.br/download.php?id=253576&type=publicacao#page=3).
+- [Acórdão 172/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-172-2023.md) · TC/001135/2020.
+- [Parecer prévio 083/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-83-2023.md) · TC/016874/2020.
+- [Parecer prévio 084/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-84-2023.md) · TC/016878/2020.
+- [Parecer prévio 087/2023 · TC/016918/2020](tcepi-jurisprudencia-selecionada-1-camara-87-2023.md) · [Publicação anterior](https://www.tcepi.tc.br/download.php?id=253576&type=publicacao#page=7).
+- [Parecer prévio 085/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-85-2023.md) · TC/016991/2020.
+- [Parecer prévio 086/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-86-2023.md) · TC/017061/2020.
+- [Acórdão 221/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-221-2023.md) · TC/003850/2023.
+- [Parecer prévio 90/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-90-2023.md) · TC/020195/2021.
+- [Acórdão 175/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-175-2023.md) · TC/019253/2017.
+- [Acórdão 271/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-271-2023.md) · TC/012329/2021.
+
+## Julgados dos DOEs nº 100–102/2023
+
+- [Acórdão 275/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-275-2023.md) · TC/003906/2023 · [DOE nº 100/2023, p. 7](https://www.tcepi.tc.br/publicacao/253577.pdf#page=7).
+- [Acórdão 199/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-199-2023.md) · TC/006804/2021 · [DOE nº 100/2023, p. 7](https://www.tcepi.tc.br/publicacao/253577.pdf#page=7).
+- [Acórdão 217/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-217-2023.md) · TC/012051/2022 · [DOE nº 100/2023, p. 8](https://www.tcepi.tc.br/publicacao/253577.pdf#page=8).
+- [Acórdão 189/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-189-2023.md) · TC/005044/2022 · [DOE nº 100/2023, p. 9](https://www.tcepi.tc.br/publicacao/253577.pdf#page=9).
+- [Acórdão 218/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-218-2023.md) · TC/001782/2023 · [DOE nº 100/2023, p. 9](https://www.tcepi.tc.br/publicacao/253577.pdf#page=9).
+- [Acórdão 219/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-219-2023.md) · TC/001689/2023 · [DOE nº 100/2023, p. 10](https://www.tcepi.tc.br/publicacao/253577.pdf#page=10).
+- [Acórdão 220/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-220-2023.md) · TC/004069/2023 · [DOE nº 100/2023, p. 11](https://www.tcepi.tc.br/publicacao/253577.pdf#page=11).
+- [Parecer prévio 080/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-80-2023.md) · TC/020093/2021 · [DOE nº 100/2023, p. 11](https://www.tcepi.tc.br/publicacao/253577.pdf#page=11).
+- [Acórdão 228/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-228-2023.md) · TC/009266/2021 · [DOE nº 100/2023, p. 12](https://www.tcepi.tc.br/publicacao/253577.pdf#page=12).
+- [Acórdão 276/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-276-2023.md) · TC/000129/2023 · [DOE nº 101/2023, p. 4](https://www.tcepi.tc.br/publicacao/253578.pdf#page=4).
+- [Acórdão 216/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-216-2023.md) · TC/007197/2022 · [DOE nº 101/2023, p. 4](https://www.tcepi.tc.br/publicacao/253578.pdf#page=4).
+- [Parecer prévio 093/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-93-2023.md) · TC/016932/2020 · [DOE nº 101/2023, p. 5](https://www.tcepi.tc.br/publicacao/253578.pdf#page=5).
+- [Parecer prévio 094/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-94-2023.md) · TC/022229/2019 · [DOE nº 101/2023, p. 6](https://www.tcepi.tc.br/publicacao/253578.pdf#page=6).
+- [Parecer prévio 095/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-95-2023.md) · TC/020082/2021 · [DOE nº 101/2023, p. 7](https://www.tcepi.tc.br/publicacao/253578.pdf#page=7).
+- [Acórdão 302/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-302-2023.md) · TC/016694/2020 · [DOE nº 101/2023, p. 7](https://www.tcepi.tc.br/publicacao/253578.pdf#page=7).
+- [Acórdão 303/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-303-2023.md) · TC/016694/2020 · [DOE nº 101/2023, p. 8](https://www.tcepi.tc.br/publicacao/253578.pdf#page=8).
+- [Parecer prévio 91/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-91-2023.md) · TC/017050/2020 · [DOE nº 101/2023, p. 9](https://www.tcepi.tc.br/publicacao/253578.pdf#page=9).
+- [Acórdão 169/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-169-2023.md) · TC/002681/2023 · [DOE nº 102/2023, p. 7](https://www.tcepi.tc.br/publicacao/253579.pdf#page=7).
+- [Acórdão 199/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-199-2023.md) · TC/006804/2021 · [DOE nº 102/2023, p. 7](https://www.tcepi.tc.br/publicacao/253579.pdf#page=7).
+- [Acórdão 274/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-274-2023.md) · TC/006065/2020 · [DOE nº 102/2023, p. 8](https://www.tcepi.tc.br/publicacao/253579.pdf#page=8).
+- [Acórdão 115/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-115-2023.md) · TC/006838/2022 · [DOE nº 102/2023, p. 8](https://www.tcepi.tc.br/publicacao/253579.pdf#page=8).
+- [Acórdão 115-A/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-115-a-2023.md) · TC/006838/2022 · [DOE nº 102/2023, p. 9](https://www.tcepi.tc.br/publicacao/253579.pdf#page=9).
+- [Acórdão 115-B/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-115-b-2023.md) · TC/006838/2022 · [DOE nº 102/2023, p. 10](https://www.tcepi.tc.br/publicacao/253579.pdf#page=10).
+- [Acórdão 115-C/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-115-c-2023.md) · TC/006838/2022 · [DOE nº 102/2023, p. 11](https://www.tcepi.tc.br/publicacao/253579.pdf#page=11).
+- [Parecer prévio 92/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-92-2023.md) · TC/022211/2019 · [DOE nº 102/2023, p. 12](https://www.tcepi.tc.br/publicacao/253579.pdf#page=12).
+- [Parecer prévio 091/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-91-2023.md) · TC/016962/2020 · [DOE nº 102/2023, p. 12](https://www.tcepi.tc.br/publicacao/253579.pdf#page=12).
+- [Parecer prévio 092/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-92-2023.md) · TC/016983/2020 · [DOE nº 102/2023, p. 13](https://www.tcepi.tc.br/publicacao/253579.pdf#page=13).
+- [Parecer prévio 096/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-96-2023.md) · TC/016962/2020 · [DOE nº 102/2023, p. 14](https://www.tcepi.tc.br/publicacao/253579.pdf#page=14).
+- [Acórdão 230/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-230-2023.md) · TC/005095/2023 · [DOE nº 102/2023, p. 14](https://www.tcepi.tc.br/publicacao/253579.pdf#page=14).
+
+## Julgados dos DOEs nº 096–098/2023
+
+- [Acórdão 209-A/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-209-a-2023.md) · TC/005138/2020 · [DOE nº 096/2023, p. 4](https://www.tcepi.tc.br/publicacao/253573.pdf#page=4).
+- [Acórdão 211/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-211-2023.md) · TC/003302/2023 · [DOE nº 096/2023, p. 5](https://www.tcepi.tc.br/publicacao/253573.pdf#page=5).
+- [Acórdão 158/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-158-2023.md) · TC/020407/2021 · [DOE nº 096/2023, p. 5](https://www.tcepi.tc.br/publicacao/253573.pdf#page=5).
+- [Acórdão 180/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-180-2023.md) · TC/016723/2020 · [DOE nº 096/2023, p. 6](https://www.tcepi.tc.br/publicacao/253573.pdf#page=6).
+- [Acórdão 181/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-181-2023.md) · TC/016723/2020 · [DOE nº 096/2023, p. 7](https://www.tcepi.tc.br/publicacao/253573.pdf#page=7).
+- [Acórdão 182/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-182-2023.md) · TC/016723/2020 · [DOE nº 096/2023, p. 8](https://www.tcepi.tc.br/publicacao/253573.pdf#page=8).
+- [Acórdão 183/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-183-2023.md) · TC/016723/2020 · [DOE nº 096/2023, p. 8](https://www.tcepi.tc.br/publicacao/253573.pdf#page=8).
+- [Parecer prévio 078/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-78-2023.md) · TC/016972/2020 · [DOE nº 096/2023, p. 9](https://www.tcepi.tc.br/publicacao/253573.pdf#page=9).
+- [Parecer prévio 079/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-79-2023.md) · TC/017030/2020 · [DOE nº 096/2023, p. 10](https://www.tcepi.tc.br/publicacao/253573.pdf#page=10).
+- [Parecer prévio 077/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-77-2023.md) · TC/020251/2021 · [DOE nº 096/2023, p. 10](https://www.tcepi.tc.br/publicacao/253573.pdf#page=10).
+- [Parecer prévio 076/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-76-2023.md) · TC/020114/2021 · [DOE nº 096/2023, p. 11](https://www.tcepi.tc.br/publicacao/253573.pdf#page=11).
+- [Acórdão 190/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-190-2023.md) · TC/000870/2023 · [DOE nº 096/2023, p. 12](https://www.tcepi.tc.br/publicacao/253573.pdf#page=12).
+- [Parecer prévio 082/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-82-2023.md) · TC/017049/2020 · [DOE nº 096/2023, p. 13](https://www.tcepi.tc.br/publicacao/253573.pdf#page=13).
+- [Parecer prévio 081/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-81-2023.md) · TC/020247/2021 · [DOE nº 096/2023, p. 13](https://www.tcepi.tc.br/publicacao/253573.pdf#page=13).
+- [Acórdão 165/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-165-2023.md) · TC/019217/2017 · [DOE nº 096/2023, p. 14](https://www.tcepi.tc.br/publicacao/253573.pdf#page=14).
+- [Acórdão 175/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-175-2023.md) · [Publicação anterior, DOE nº 096/2023, p. 15](https://www.tcepi.tc.br/publicacao/253573.pdf#page=15) · processo indicado na republicação: TC/019253/2017.
+- [Acórdão 260/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-260-2023.md) · TC/002210/2023 · [DOE nº 096/2023, p. 16](https://www.tcepi.tc.br/publicacao/253573.pdf#page=16).
+- [Acórdão 188/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-188-2023.md) · TC/020445/2021 · [DOE nº 097/2023, p. 2](https://www.tcepi.tc.br/publicacao/253574.pdf#page=2).
+- [Parecer prévio 072/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-72-2023.md) · TC/016979/2020 · [DOE nº 097/2023, p. 2](https://www.tcepi.tc.br/publicacao/253574.pdf#page=2).
+- [Parecer prévio 071/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-71-2023.md) · TC/020163/2021 · [DOE nº 097/2023, p. 3](https://www.tcepi.tc.br/publicacao/253574.pdf#page=3).
+- [Parecer prévio 073/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-73-2023.md) · TC/020279/2021 · [DOE nº 097/2023, p. 4](https://www.tcepi.tc.br/publicacao/253574.pdf#page=4).
+- [Parecer prévio 074/2023-SPC](tcepi-jurisprudencia-selecionada-1-camara-74-2023.md) · TC/022314/2019 · [DOE nº 097/2023, p. 5](https://www.tcepi.tc.br/publicacao/253574.pdf#page=5).
+- [Acórdão 273/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-273-2023.md) · TC/020427/2021 · [DOE nº 097/2023, p. 5](https://www.tcepi.tc.br/publicacao/253574.pdf#page=5).
+- [Acórdão 212/2023-SPL](tcepi-jurisprudencia-selecionada-pleno-212-2023.md) · TC/000656/2023 · [DOE nº 098/2023, p. 5](https://www.tcepi.tc.br/publicacao/253575.pdf#page=5).
+- [Parecer prévio 89/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-89-2023.md) · TC/016879/2020 · [DOE nº 098/2023, p. 6](https://www.tcepi.tc.br/publicacao/253575.pdf#page=6).
+- [Acórdão 261/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-261-2023.md) · TC/022021/2019 · [DOE nº 098/2023, p. 7](https://www.tcepi.tc.br/publicacao/253575.pdf#page=7).
+- [Acórdão 262/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-262-2023.md) · TC/022021/2019 · [DOE nº 098/2023, p. 9](https://www.tcepi.tc.br/publicacao/253575.pdf#page=9).
+- [Acórdão 263/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-263-2023.md) · TC/022021/2019 · [DOE nº 098/2023, p. 10](https://www.tcepi.tc.br/publicacao/253575.pdf#page=10).
+- [Acórdão 264/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-264-2023.md) · TC/022021/2019 · [DOE nº 098/2023, p. 11](https://www.tcepi.tc.br/publicacao/253575.pdf#page=11).
+- [Acórdão 265/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-265-2023.md) · TC/022021/2019 · [DOE nº 098/2023, p. 12](https://www.tcepi.tc.br/publicacao/253575.pdf#page=12).
+- [Parecer prévio 61/2023-SSC](tcepi-jurisprudencia-selecionada-2-camara-61-2023.md) · TC/007219/2018 · [DOE nº 098/2023, p. 13](https://www.tcepi.tc.br/publicacao/253575.pdf#page=13).

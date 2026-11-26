@@ -1,6 +1,6 @@
 # AGU
 
-Advocacia-Geral da União. **2.132 registros.**
+Advocacia-Geral da União. **2.143 registros.**
 
 | Espécie | Registros |
 | --- | ---: |
@@ -24,6 +24,7 @@ Advocacia-Geral da União. **2.132 registros.**
 | [Orientação Normativa Interna da CJU-RS](onicjurs/) | 12 |
 | [Orientação Normativa Interna da CJU-SP](onicjusp/) | 15 |
 | [Orientação Normativa do NAJ-MG](onnajmg/) | 3 |
+| [Parecer Referencial de AQUISIÇÕES da CGU](pconaq/) | 11 |
 | [Parecer aprovado da CPLC/PGF](pcplc/) | 1 |
 | [Parecer Referencial da ELIC/PGF](pgf-parecer-ref/) | 16 |
 | [Súmula da AGU](sum/) | 87 |

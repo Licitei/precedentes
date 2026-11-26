@@ -1,0 +1,539 @@
+# TCU · Respostas a consultas
+
+**531 enunciados associados a 312 acórdãos do Plenário (2003–2026).** [Voltar ao TCU](../)
+
+A unidade de registro é a chave `KEY` do [CSV oficial de Respostas a Consultas](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/resposta-consulta/resposta-consulta.csv). Um acórdão pode ter mais de um enunciado. As fichas reproduzem o campo `ENUNCIADO`; consulte a fonte para o excerto e o acórdão. O CSV não informa a situação em campo próprio. Ressalvas contidas no enunciado foram preservadas.
+
+O CSV consultado em 25/11/2026 teve SHA-256 `ba8a7550d3edecc81ce89e2b1ef3b19d938e3664ee620dadc0d455caaf2654a2`.
+
+- [Acórdão 56/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34329](tcu-resposta-consulta-34329.md) — Pessoal
+- [Acórdão 338/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39640](tcu-resposta-consulta-39640.md) — Finanças Públicas
+- [Acórdão 338/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39660](tcu-resposta-consulta-39660.md) — Licitação
+- [Acórdão 338/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39661](tcu-resposta-consulta-39661.md) — Licitação
+- [Acórdão 338/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39662](tcu-resposta-consulta-39662.md) — Finanças Públicas
+- [Acórdão 339/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34282](tcu-resposta-consulta-34282.md) — Convênio
+- [Acórdão 582/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34354](tcu-resposta-consulta-34354.md) — Pessoal
+- [Acórdão 711/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34330](tcu-resposta-consulta-34330.md) — Pessoal
+- [Acórdão 711/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34346](tcu-resposta-consulta-34346.md) — Pessoal
+- [Acórdão 746/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34287](tcu-resposta-consulta-34287.md) — Finanças Públicas
+- [Acórdão 746/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-66727](tcu-resposta-consulta-66727.md) — Finanças Públicas
+- [Acórdão 821/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34373](tcu-resposta-consulta-34373.md) — Pessoal
+- [Acórdão 831/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34303](tcu-resposta-consulta-34303.md) — Direito Processual
+- [Acórdão 889/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39663](tcu-resposta-consulta-39663.md) — Finanças Públicas
+- [Acórdão 936/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39664](tcu-resposta-consulta-39664.md) — Convênio
+- [Acórdão 936/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39665](tcu-resposta-consulta-39665.md) — Convênio
+- [Acórdão 990/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39641](tcu-resposta-consulta-39641.md) — Pessoal
+- [Acórdão 1042/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34300](tcu-resposta-consulta-34300.md) — Convênio
+- [Acórdão 1107/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39666](tcu-resposta-consulta-39666.md) — Finanças Públicas
+- [Acórdão 1107/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39667](tcu-resposta-consulta-39667.md) — Desestatização
+- [Acórdão 1108/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34297](tcu-resposta-consulta-34297.md) — Contrato Administrativo
+- [Acórdão 1231/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34345](tcu-resposta-consulta-34345.md) — Pessoal
+- [Acórdão 1280/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34327](tcu-resposta-consulta-34327.md) — Pessoal
+- [Acórdão 1606/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34279](tcu-resposta-consulta-34279.md) — Competência do TCU
+- [Acórdão 1606/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34284](tcu-resposta-consulta-34284.md) — Direito Processual
+- [Acórdão 1640/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-34305](tcu-resposta-consulta-34305.md) — Finanças Públicas
+- [Acórdão 1653/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39200](tcu-resposta-consulta-39200.md) — Finanças Públicas
+- [Acórdão 1840/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-98915](tcu-resposta-consulta-98915.md) — Pessoal
+- [Acórdão 1909/2003 — Plenário · JURISPRUDENCIA-SELECIONADA-39642](tcu-resposta-consulta-39642.md) — Pessoal
+- [Acórdão 4/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-41418](tcu-resposta-consulta-41418.md) — Finanças Públicas
+- [Acórdão 59/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39645](tcu-resposta-consulta-39645.md) — Pessoal
+- [Acórdão 294/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39670](tcu-resposta-consulta-39670.md) — Pessoal
+- [Acórdão 341/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34225](tcu-resposta-consulta-34225.md) — Finanças Públicas
+- [Acórdão 341/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34243](tcu-resposta-consulta-34243.md) — Pessoal
+- [Acórdão 341/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34264](tcu-resposta-consulta-34264.md) — Pessoal
+- [Acórdão 341/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34271](tcu-resposta-consulta-34271.md) — Pessoal
+- [Acórdão 421/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34226](tcu-resposta-consulta-34226.md) — Licitação
+- [Acórdão 421/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39216](tcu-resposta-consulta-39216.md) — Licitação
+- [Acórdão 781/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39644](tcu-resposta-consulta-39644.md) — Pessoal
+- [Acórdão 823/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34244](tcu-resposta-consulta-34244.md) — Pessoal
+- [Acórdão 823/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39202](tcu-resposta-consulta-39202.md) — Gestão Administrativa
+- [Acórdão 824/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34190](tcu-resposta-consulta-34190.md) — Competência do TCU
+- [Acórdão 935/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34201](tcu-resposta-consulta-34201.md) — Direito Processual
+- [Acórdão 1295/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-98916](tcu-resposta-consulta-98916.md) — Gestão Administrativa
+- [Acórdão 1295/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-98917](tcu-resposta-consulta-98917.md) — Gestão Administrativa
+- [Acórdão 1390/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34212](tcu-resposta-consulta-34212.md) — Licitação
+- [Acórdão 1702/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39669](tcu-resposta-consulta-39669.md) — Gestão Administrativa
+- [Acórdão 1765/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-34270](tcu-resposta-consulta-34270.md) — Pessoal
+- [Acórdão 1765/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39201](tcu-resposta-consulta-39201.md) — Pessoal
+- [Acórdão 1918/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39643](tcu-resposta-consulta-39643.md) — Convênio
+- [Acórdão 1918/2004 — Plenário · JURISPRUDENCIA-SELECIONADA-39668](tcu-resposta-consulta-39668.md) — Convênio
+- [Acórdão 169/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39203](tcu-resposta-consulta-39203.md) — Pessoal
+- [Acórdão 170/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39672](tcu-resposta-consulta-39672.md) — Gestão Administrativa
+- [Acórdão 170/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39673](tcu-resposta-consulta-39673.md) — Gestão Administrativa
+- [Acórdão 249/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34148](tcu-resposta-consulta-34148.md) — Pessoal
+- [Acórdão 474/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34099](tcu-resposta-consulta-34099.md) — Contrato Administrativo
+- [Acórdão 474/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34116](tcu-resposta-consulta-34116.md) — Contrato Administrativo
+- [Acórdão 474/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34135](tcu-resposta-consulta-34135.md) — Licitação
+- [Acórdão 511/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39646](tcu-resposta-consulta-39646.md) — Convênio
+- [Acórdão 1310/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39647](tcu-resposta-consulta-39647.md) — Pessoal
+- [Acórdão 1310/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39674](tcu-resposta-consulta-39674.md) — Pessoal
+- [Acórdão 1468/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34156](tcu-resposta-consulta-34156.md) — Pessoal
+- [Acórdão 1565/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34121](tcu-resposta-consulta-34121.md) — Finanças Públicas
+- [Acórdão 1707/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-98914](tcu-resposta-consulta-98914.md) — Licitação
+- [Acórdão 1707/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-98935](tcu-resposta-consulta-98935.md) — Licitação
+- [Acórdão 2079/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34180](tcu-resposta-consulta-34180.md) — Pessoal
+- [Acórdão 2138/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34145](tcu-resposta-consulta-34145.md) — Licitação
+- [Acórdão 2138/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-39204](tcu-resposta-consulta-39204.md) — Licitação
+- [Acórdão 2255/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34097](tcu-resposta-consulta-34097.md) — Contrato Administrativo
+- [Acórdão 2255/2005 — Plenário · JURISPRUDENCIA-SELECIONADA-34098](tcu-resposta-consulta-34098.md) — Contrato Administrativo
+- [Acórdão 44/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-109654](tcu-resposta-consulta-109654.md) — Pessoal
+- [Acórdão 44/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-33950](tcu-resposta-consulta-33950.md) — Pessoal
+- [Acórdão 44/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-34058](tcu-resposta-consulta-34058.md) — Pessoal
+- [Acórdão 208/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-33939](tcu-resposta-consulta-33939.md) — Licitação
+- [Acórdão 476/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-34078](tcu-resposta-consulta-34078.md) — Pessoal
+- [Acórdão 728/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-39679](tcu-resposta-consulta-39679.md) — Pessoal
+- [Acórdão 770/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-39678](tcu-resposta-consulta-39678.md) — Finanças Públicas
+- [Acórdão 1037/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-39648](tcu-resposta-consulta-39648.md) — Finanças Públicas
+- [Acórdão 1309/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-33990](tcu-resposta-consulta-33990.md) — Pessoal
+- [Acórdão 1309/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-98415](tcu-resposta-consulta-98415.md) — Pessoal
+- [Acórdão 1567/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-33991](tcu-resposta-consulta-33991.md) — Pessoal
+- [Acórdão 2008/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-34043](tcu-resposta-consulta-34043.md) — Pessoal
+- [Acórdão 2054/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-39676](tcu-resposta-consulta-39676.md) — Licitação
+- [Acórdão 2198/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-39675](tcu-resposta-consulta-39675.md) — Desestatização
+- [Acórdão 2198/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-40521](tcu-resposta-consulta-40521.md) — Desestatização
+- [Acórdão 2198/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-40522](tcu-resposta-consulta-40522.md) — Desestatização
+- [Acórdão 2198/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-40536](tcu-resposta-consulta-40536.md) — Desestatização
+- [Acórdão 2198/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-40537](tcu-resposta-consulta-40537.md) — Desestatização
+- [Acórdão 2198/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-40538](tcu-resposta-consulta-40538.md) — Desestatização
+- [Acórdão 2254/2006 — Plenário · JURISPRUDENCIA-SELECIONADA-33817](tcu-resposta-consulta-33817.md) — Convênio
+- [Acórdão 43/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33662](tcu-resposta-consulta-33662.md) — Pessoal
+- [Acórdão 91/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-39680](tcu-resposta-consulta-39680.md) — Finanças Públicas
+- [Acórdão 278/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-39681](tcu-resposta-consulta-39681.md) — Pessoal
+- [Acórdão 278/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-39682](tcu-resposta-consulta-39682.md) — Pessoal
+- [Acórdão 278/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-39683](tcu-resposta-consulta-39683.md) — Pessoal
+- [Acórdão 278/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-39684](tcu-resposta-consulta-39684.md) — Pessoal
+- [Acórdão 514/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-39649](tcu-resposta-consulta-39649.md) — Pessoal
+- [Acórdão 514/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-97074](tcu-resposta-consulta-97074.md) — Pessoal
+- [Acórdão 634/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-32572](tcu-resposta-consulta-32572.md) — Contrato Administrativo
+- [Acórdão 691/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33416](tcu-resposta-consulta-33416.md) — Pessoal
+- [Acórdão 691/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-38576](tcu-resposta-consulta-38576.md) — Pessoal
+- [Acórdão 691/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-38577](tcu-resposta-consulta-38577.md) — Pessoal
+- [Acórdão 1072/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33639](tcu-resposta-consulta-33639.md) — Pessoal
+- [Acórdão 1258/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-41420](tcu-resposta-consulta-41420.md) — Pessoal
+- [Acórdão 1735/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-32714](tcu-resposta-consulta-32714.md) — Convênio
+- [Acórdão 1932/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33427](tcu-resposta-consulta-33427.md) — Pessoal
+- [Acórdão 2059/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33415](tcu-resposta-consulta-33415.md) — Pessoal
+- [Acórdão 2059/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33494](tcu-resposta-consulta-33494.md) — Pessoal
+- [Acórdão 2285/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33576](tcu-resposta-consulta-33576.md) — Pessoal
+- [Acórdão 2452/2007 — Plenário · JURISPRUDENCIA-SELECIONADA-33429](tcu-resposta-consulta-33429.md) — Pessoal
+- [Acórdão 1402/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-31097](tcu-resposta-consulta-31097.md) — Contrato Administrativo
+- [Acórdão 1528/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-31451](tcu-resposta-consulta-31451.md) — Finanças Públicas
+- [Acórdão 1904/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-31542](tcu-resposta-consulta-31542.md) — Licitação
+- [Acórdão 1904/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-37093](tcu-resposta-consulta-37093.md) — Contrato Administrativo
+- [Acórdão 1904/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-37113](tcu-resposta-consulta-37113.md) — Licitação
+- [Acórdão 1937/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39685](tcu-resposta-consulta-39685.md) — Convênio
+- [Acórdão 2538/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39040](tcu-resposta-consulta-39040.md) — Gestão Administrativa
+- [Acórdão 2538/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39041](tcu-resposta-consulta-39041.md) — Gestão Administrativa
+- [Acórdão 2538/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39042](tcu-resposta-consulta-39042.md) — Pessoal
+- [Acórdão 2538/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39043](tcu-resposta-consulta-39043.md) — Convênio
+- [Acórdão 2538/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39056](tcu-resposta-consulta-39056.md) — Convênio
+- [Acórdão 2636/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-32317](tcu-resposta-consulta-32317.md) — Pessoal
+- [Acórdão 2636/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-32341](tcu-resposta-consulta-32341.md) — Pessoal
+- [Acórdão 2636/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-61019](tcu-resposta-consulta-61019.md) — Pessoal
+- [Acórdão 2854/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-35379](tcu-resposta-consulta-35379.md) — Direito Processual
+- [Acórdão 3042/2008 — Plenário · JURISPRUDENCIA-SELECIONADA-39205](tcu-resposta-consulta-39205.md) — Licitação
+- [Acórdão 445/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-23549](tcu-resposta-consulta-23549.md) — Convênio
+- [Acórdão 463/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-29888](tcu-resposta-consulta-29888.md) — Pessoal
+- [Acórdão 582/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-20328](tcu-resposta-consulta-20328.md) — Pessoal
+- [Acórdão 975/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39206](tcu-resposta-consulta-39206.md) — Licitação
+- [Acórdão 975/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39207](tcu-resposta-consulta-39207.md) — Licitação
+- [Acórdão 975/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39217](tcu-resposta-consulta-39217.md) — Licitação
+- [Acórdão 991/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-21059](tcu-resposta-consulta-21059.md) — Licitação
+- [Acórdão 1127/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-14253](tcu-resposta-consulta-14253.md) — Contrato Administrativo
+- [Acórdão 1127/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-18949](tcu-resposta-consulta-18949.md) — Contrato Administrativo
+- [Acórdão 1199/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39208](tcu-resposta-consulta-39208.md) — Pessoal
+- [Acórdão 1205/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-35346](tcu-resposta-consulta-35346.md) — Responsabilidade
+- [Acórdão 1317/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39218](tcu-resposta-consulta-39218.md) — Desestatização
+- [Acórdão 1457/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39209](tcu-resposta-consulta-39209.md) — Contrato Administrativo
+- [Acórdão 1457/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-39210](tcu-resposta-consulta-39210.md) — Licitação
+- [Acórdão 2229/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-30875](tcu-resposta-consulta-30875.md) — Pessoal
+- [Acórdão 2229/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-30926](tcu-resposta-consulta-30926.md) — Pessoal
+- [Acórdão 2274/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-96683](tcu-resposta-consulta-96683.md) — Pessoal
+- [Acórdão 2676/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-29875](tcu-resposta-consulta-29875.md) — Pessoal
+- [Acórdão 2755/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-24269](tcu-resposta-consulta-24269.md) — Pessoal
+- [Acórdão 3055/2009 — Plenário · JURISPRUDENCIA-SELECIONADA-30942](tcu-resposta-consulta-30942.md) — Pessoal
+- [Acórdão 419/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39237](tcu-resposta-consulta-39237.md) — Gestão Administrativa
+- [Acórdão 420/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-14960](tcu-resposta-consulta-14960.md) — Desestatização
+- [Acórdão 698/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-29852](tcu-resposta-consulta-29852.md) — Pessoal
+- [Acórdão 1029/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39039](tcu-resposta-consulta-39039.md) — Pessoal
+- [Acórdão 1111/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-18835](tcu-resposta-consulta-18835.md) — Licitação
+- [Acórdão 1192/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-20949](tcu-resposta-consulta-20949.md) — Licitação
+- [Acórdão 1247/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-24260](tcu-resposta-consulta-24260.md) — Pessoal
+- [Acórdão 1319/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-20304](tcu-resposta-consulta-20304.md) — Pessoal
+- [Acórdão 1348/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-23704](tcu-resposta-consulta-23704.md) — Pessoal
+- [Acórdão 1349/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39221](tcu-resposta-consulta-39221.md) — Desestatização
+- [Acórdão 1399/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39212](tcu-resposta-consulta-39212.md) — Convênio
+- [Acórdão 1399/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39213](tcu-resposta-consulta-39213.md) — Convênio
+- [Acórdão 1399/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39214](tcu-resposta-consulta-39214.md) — Convênio
+- [Acórdão 1399/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39215](tcu-resposta-consulta-39215.md) — Convênio
+- [Acórdão 1399/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39220](tcu-resposta-consulta-39220.md) — Finanças Públicas
+- [Acórdão 2737/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-20267](tcu-resposta-consulta-20267.md) — Pessoal
+- [Acórdão 2921/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-7405](tcu-resposta-consulta-7405.md) — Pessoal
+- [Acórdão 2936/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-14962](tcu-resposta-consulta-14962.md) — Desestatização
+- [Acórdão 2943/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-23690](tcu-resposta-consulta-23690.md) — Pessoal
+- [Acórdão 3129/2010 — Plenário · JURISPRUDENCIA-SELECIONADA-39211](tcu-resposta-consulta-39211.md) — Pessoal
+- [Acórdão 1069/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-28998](tcu-resposta-consulta-28998.md) — Pessoal
+- [Acórdão 1069/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-38596](tcu-resposta-consulta-38596.md) — Contrato Administrativo
+- [Acórdão 1209/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-29662](tcu-resposta-consulta-29662.md) — Pessoal
+- [Acórdão 1296/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-14233](tcu-resposta-consulta-14233.md) — Gestão Administrativa
+- [Acórdão 1296/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-38579](tcu-resposta-consulta-38579.md) — Gestão Administrativa
+- [Acórdão 1342/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-23654](tcu-resposta-consulta-23654.md) — Pessoal
+- [Acórdão 1603/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-19705](tcu-resposta-consulta-19705.md) — Responsabilidade
+- [Acórdão 1661/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-25669](tcu-resposta-consulta-25669.md) — Licitação
+- [Acórdão 1745/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-29686](tcu-resposta-consulta-29686.md) — Pessoal
+- [Acórdão 2099/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-15409](tcu-resposta-consulta-15409.md) — Convênio
+- [Acórdão 2099/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-20854](tcu-resposta-consulta-20854.md) — Convênio
+- [Acórdão 2099/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-22173](tcu-resposta-consulta-22173.md) — Convênio
+- [Acórdão 2099/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-22191](tcu-resposta-consulta-22191.md) — Convênio
+- [Acórdão 2545/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-20896](tcu-resposta-consulta-20896.md) — Licitação
+- [Acórdão 2545/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-20915](tcu-resposta-consulta-20915.md) — Licitação
+- [Acórdão 2957/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-18313](tcu-resposta-consulta-18313.md) — Licitação
+- [Acórdão 2957/2011 — Plenário · JURISPRUDENCIA-SELECIONADA-20839](tcu-resposta-consulta-20839.md) — Licitação
+- [Acórdão 480/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-19613](tcu-resposta-consulta-19613.md) — Pessoal
+- [Acórdão 892/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-19648](tcu-resposta-consulta-19648.md) — Direito Processual
+- [Acórdão 892/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-24188](tcu-resposta-consulta-24188.md) — Pessoal
+- [Acórdão 892/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-24201](tcu-resposta-consulta-24201.md) — Pessoal
+- [Acórdão 892/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-24205](tcu-resposta-consulta-24205.md) — Pessoal
+- [Acórdão 892/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-24209](tcu-resposta-consulta-24209.md) — Pessoal
+- [Acórdão 904/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-17202](tcu-resposta-consulta-17202.md) — Competência do TCU
+- [Acórdão 904/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-17860](tcu-resposta-consulta-17860.md) — Finanças Públicas
+- [Acórdão 964/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-17213](tcu-resposta-consulta-17213.md) — Contrato Administrativo
+- [Acórdão 964/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-17220](tcu-resposta-consulta-17220.md) — Contrato Administrativo
+- [Acórdão 1247/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-19672](tcu-resposta-consulta-19672.md) — Responsabilidade
+- [Acórdão 1459/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-15100](tcu-resposta-consulta-15100.md) — Convênio
+- [Acórdão 1482/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-29647](tcu-resposta-consulta-29647.md) — Pessoal
+- [Acórdão 1717/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-15076](tcu-resposta-consulta-15076.md) — Convênio
+- [Acórdão 1717/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-15078](tcu-resposta-consulta-15078.md) — Convênio
+- [Acórdão 1717/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-15092](tcu-resposta-consulta-15092.md) — Convênio
+- [Acórdão 1717/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-15372](tcu-resposta-consulta-15372.md) — Convênio
+- [Acórdão 2318/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-17919](tcu-resposta-consulta-17919.md) — Licitação
+- [Acórdão 2579/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-25348](tcu-resposta-consulta-25348.md) — Pessoal
+- [Acórdão 2759/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-39238](tcu-resposta-consulta-39238.md) — Desestatização
+- [Acórdão 3133/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-26074](tcu-resposta-consulta-26074.md) — Competência do TCU
+- [Acórdão 3133/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-39222](tcu-resposta-consulta-39222.md) — Competência do TCU
+- [Acórdão 3336/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-17214](tcu-resposta-consulta-17214.md) — Contrato Administrativo
+- [Acórdão 3336/2012 — Plenário · JURISPRUDENCIA-SELECIONADA-28934](tcu-resposta-consulta-28934.md) — Licitação
+- [Acórdão 831/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-17132](tcu-resposta-consulta-17132.md) — Finanças Públicas
+- [Acórdão 1150/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-38578](tcu-resposta-consulta-38578.md) — Licitação
+- [Acórdão 1151/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-19556](tcu-resposta-consulta-19556.md) — Pessoal
+- [Acórdão 1301/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-17135](tcu-resposta-consulta-17135.md) — Licitação
+- [Acórdão 1550/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-9718](tcu-resposta-consulta-9718.md) — Licitação
+- [Acórdão 2291/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-11625](tcu-resposta-consulta-11625.md) — Pessoal
+- [Acórdão 2869/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-13132](tcu-resposta-consulta-13132.md) — Finanças Públicas
+- [Acórdão 3105/2013 — Plenário · JURISPRUDENCIA-SELECIONADA-17089](tcu-resposta-consulta-17089.md) — Contrato Administrativo
+- [Acórdão 258/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-17322](tcu-resposta-consulta-17322.md) — Finanças Públicas
+- [Acórdão 1177/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-14486](tcu-resposta-consulta-14486.md) — Licitação
+- [Acórdão 1177/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-14525](tcu-resposta-consulta-14525.md) — Licitação
+- [Acórdão 1540/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-14809](tcu-resposta-consulta-14809.md) — Convênio
+- [Acórdão 1540/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-14829](tcu-resposta-consulta-14829.md) — Convênio
+- [Acórdão 1540/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-14830](tcu-resposta-consulta-14830.md) — Licitação
+- [Acórdão 1540/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-14831](tcu-resposta-consulta-14831.md) — Convênio
+- [Acórdão 1540/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-17337](tcu-resposta-consulta-17337.md) — Convênio
+- [Acórdão 1793/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-19487](tcu-resposta-consulta-19487.md) — Pessoal
+- [Acórdão 1793/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-39239](tcu-resposta-consulta-39239.md) — Pessoal
+- [Acórdão 1793/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-39240](tcu-resposta-consulta-39240.md) — Pessoal
+- [Acórdão 2329/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-15190](tcu-resposta-consulta-15190.md) — Finanças Públicas
+- [Acórdão 2329/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-15191](tcu-resposta-consulta-15191.md) — Finanças Públicas
+- [Acórdão 2454/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-15200](tcu-resposta-consulta-15200.md) — Gestão Administrativa
+- [Acórdão 2633/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-15235](tcu-resposta-consulta-15235.md) — Licitação
+- [Acórdão 2928/2014 — Plenário · JURISPRUDENCIA-SELECIONADA-15222](tcu-resposta-consulta-15222.md) — Finanças Públicas
+- [Acórdão 1658/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-17046](tcu-resposta-consulta-17046.md) — Finanças Públicas
+- [Acórdão 1866/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-20478](tcu-resposta-consulta-20478.md) — Licitação
+- [Acórdão 1940/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-16245](tcu-resposta-consulta-16245.md) — Licitação
+- [Acórdão 1940/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-16246](tcu-resposta-consulta-16246.md) — Contrato Administrativo
+- [Acórdão 1940/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-16247](tcu-resposta-consulta-16247.md) — Finanças Públicas
+- [Acórdão 1940/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-17285](tcu-resposta-consulta-17285.md) — Licitação
+- [Acórdão 2215/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-25952](tcu-resposta-consulta-25952.md) — Pessoal
+- [Acórdão 2215/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-25953](tcu-resposta-consulta-25953.md) — Pessoal
+- [Acórdão 3300/2015 — Plenário · JURISPRUDENCIA-SELECIONADA-14615](tcu-resposta-consulta-14615.md) — Gestão Administrativa
+- [Acórdão 263/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-1304](tcu-resposta-consulta-1304.md) — Finanças Públicas
+- [Acórdão 263/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-1505](tcu-resposta-consulta-1505.md) — Finanças Públicas
+- [Acórdão 276/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-1358](tcu-resposta-consulta-1358.md) — Desestatização
+- [Acórdão 448/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-2072](tcu-resposta-consulta-2072.md) — Pessoal
+- [Acórdão 448/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-2705](tcu-resposta-consulta-2705.md) — Pessoal
+- [Acórdão 774/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-4766](tcu-resposta-consulta-4766.md) — Desestatização
+- [Acórdão 774/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-5026](tcu-resposta-consulta-5026.md) — Desestatização
+- [Acórdão 774/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-5027](tcu-resposta-consulta-5027.md) — Desestatização
+- [Acórdão 774/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-5028](tcu-resposta-consulta-5028.md) — Desestatização
+- [Acórdão 774/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-5029](tcu-resposta-consulta-5029.md) — Desestatização
+- [Acórdão 784/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-5875](tcu-resposta-consulta-5875.md) — Pessoal
+- [Acórdão 784/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-6004](tcu-resposta-consulta-6004.md) — Pessoal
+- [Acórdão 784/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-6005](tcu-resposta-consulta-6005.md) — Pessoal
+- [Acórdão 1536/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-10089](tcu-resposta-consulta-10089.md) — Contrato Administrativo
+- [Acórdão 1536/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-11611](tcu-resposta-consulta-11611.md) — Contrato Administrativo
+- [Acórdão 1536/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-11612](tcu-resposta-consulta-11612.md) — Contrato Administrativo
+- [Acórdão 1634/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-12029](tcu-resposta-consulta-12029.md) — Direito Processual
+- [Acórdão 1634/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-12272](tcu-resposta-consulta-12272.md) — Finanças Públicas
+- [Acórdão 1634/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-12274](tcu-resposta-consulta-12274.md) — Finanças Públicas
+- [Acórdão 1716/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-12363](tcu-resposta-consulta-12363.md) — Finanças Públicas
+- [Acórdão 1800/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-15689](tcu-resposta-consulta-15689.md) — Licitação
+- [Acórdão 1950/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-14808](tcu-resposta-consulta-14808.md) — Convênio
+- [Acórdão 1950/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-15129](tcu-resposta-consulta-15129.md) — Convênio
+- [Acórdão 2378/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-21497](tcu-resposta-consulta-21497.md) — Convênio
+- [Acórdão 2378/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-21749](tcu-resposta-consulta-21749.md) — Convênio
+- [Acórdão 3201/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-30752](tcu-resposta-consulta-30752.md) — Finanças Públicas
+- [Acórdão 3201/2016 — Plenário · JURISPRUDENCIA-SELECIONADA-30955](tcu-resposta-consulta-30955.md) — Finanças Públicas
+- [Acórdão 31/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-31164](tcu-resposta-consulta-31164.md) — Finanças Públicas
+- [Acórdão 31/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-31181](tcu-resposta-consulta-31181.md) — Finanças Públicas
+- [Acórdão 31/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-31187](tcu-resposta-consulta-31187.md) — Competência do TCU
+- [Acórdão 489/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-37396](tcu-resposta-consulta-37396.md) — Finanças Públicas
+- [Acórdão 489/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-37409](tcu-resposta-consulta-37409.md) — Direito Processual
+- [Acórdão 1406/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42635](tcu-resposta-consulta-42635.md) — Licitação
+- [Acórdão 1406/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42817](tcu-resposta-consulta-42817.md) — Licitação
+- [Acórdão 1429/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42693](tcu-resposta-consulta-42693.md) — Pessoal
+- [Acórdão 1431/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42659](tcu-resposta-consulta-42659.md) — Contrato Administrativo
+- [Acórdão 1431/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42819](tcu-resposta-consulta-42819.md) — Contrato Administrativo
+- [Acórdão 1431/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42820](tcu-resposta-consulta-42820.md) — Contrato Administrativo
+- [Acórdão 1431/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42821](tcu-resposta-consulta-42821.md) — Contrato Administrativo
+- [Acórdão 1431/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42822](tcu-resposta-consulta-42822.md) — Contrato Administrativo
+- [Acórdão 1435/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42798](tcu-resposta-consulta-42798.md) — Licitação
+- [Acórdão 1435/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-42800](tcu-resposta-consulta-42800.md) — Convênio
+- [Acórdão 1961/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-45746](tcu-resposta-consulta-45746.md) — Pessoal
+- [Acórdão 2122/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-46792](tcu-resposta-consulta-46792.md) — Finanças Públicas
+- [Acórdão 2122/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-47052](tcu-resposta-consulta-47052.md) — Finanças Públicas
+- [Acórdão 2122/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-47053](tcu-resposta-consulta-47053.md) — Finanças Públicas
+- [Acórdão 2184/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-47352](tcu-resposta-consulta-47352.md) — Finanças Públicas
+- [Acórdão 2549/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-49107](tcu-resposta-consulta-49107.md) — Finanças Públicas
+- [Acórdão 2588/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-49578](tcu-resposta-consulta-49578.md) — Convênio
+- [Acórdão 2588/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-49668](tcu-resposta-consulta-49668.md) — Convênio
+- [Acórdão 2588/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-49669](tcu-resposta-consulta-49669.md) — Convênio
+- [Acórdão 2904/2017 — Plenário · JURISPRUDENCIA-SELECIONADA-50260](tcu-resposta-consulta-50260.md) — Finanças Públicas
+- [Acórdão 198/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51517](tcu-resposta-consulta-51517.md) — Pessoal
+- [Acórdão 198/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51816](tcu-resposta-consulta-51816.md) — Pessoal
+- [Acórdão 198/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51817](tcu-resposta-consulta-51817.md) — Pessoal
+- [Acórdão 198/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51818](tcu-resposta-consulta-51818.md) — Pessoal
+- [Acórdão 205/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51857](tcu-resposta-consulta-51857.md) — Contrato Administrativo
+- [Acórdão 205/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51880](tcu-resposta-consulta-51880.md) — Contrato Administrativo
+- [Acórdão 299/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-51947](tcu-resposta-consulta-51947.md) — Convênio
+- [Acórdão 299/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-52295](tcu-resposta-consulta-52295.md) — Convênio
+- [Acórdão 417/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-52947](tcu-resposta-consulta-52947.md) — Pessoal
+- [Acórdão 501/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53629](tcu-resposta-consulta-53629.md) — Pessoal
+- [Acórdão 501/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53676](tcu-resposta-consulta-53676.md) — Pessoal
+- [Acórdão 501/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53677](tcu-resposta-consulta-53677.md) — Pessoal
+- [Acórdão 501/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53678](tcu-resposta-consulta-53678.md) — Finanças Públicas
+- [Acórdão 504/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53393](tcu-resposta-consulta-53393.md) — Pessoal
+- [Acórdão 504/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53622](tcu-resposta-consulta-53622.md) — Pessoal
+- [Acórdão 504/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53623](tcu-resposta-consulta-53623.md) — Pessoal
+- [Acórdão 504/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53624](tcu-resposta-consulta-53624.md) — Pessoal
+- [Acórdão 504/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-53625](tcu-resposta-consulta-53625.md) — Pessoal
+- [Acórdão 719/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-54796](tcu-resposta-consulta-54796.md) — Licitação
+- [Acórdão 719/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-54797](tcu-resposta-consulta-54797.md) — Licitação
+- [Acórdão 719/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-54815](tcu-resposta-consulta-54815.md) — Licitação
+- [Acórdão 719/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-54843](tcu-resposta-consulta-54843.md) — Licitação
+- [Acórdão 720/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-54849](tcu-resposta-consulta-54849.md) — Contrato Administrativo
+- [Acórdão 953/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-56200](tcu-resposta-consulta-56200.md) — Finanças Públicas
+- [Acórdão 953/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-56204](tcu-resposta-consulta-56204.md) — Finanças Públicas
+- [Acórdão 1273/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58016](tcu-resposta-consulta-58016.md) — Licitação
+- [Acórdão 1273/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58195](tcu-resposta-consulta-58195.md) — Licitação
+- [Acórdão 1347/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58300](tcu-resposta-consulta-58300.md) — Licitação
+- [Acórdão 1347/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58515](tcu-resposta-consulta-58515.md) — Competência do TCU
+- [Acórdão 1347/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58558](tcu-resposta-consulta-58558.md) — Licitação
+- [Acórdão 1348/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58316](tcu-resposta-consulta-58316.md) — Responsabilidade
+- [Acórdão 1358/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58335](tcu-resposta-consulta-58335.md) — Licitação
+- [Acórdão 1358/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-58555](tcu-resposta-consulta-58555.md) — Licitação
+- [Acórdão 1618/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-59839](tcu-resposta-consulta-59839.md) — Finanças Públicas
+- [Acórdão 1618/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-59861](tcu-resposta-consulta-59861.md) — Pessoal
+- [Acórdão 1618/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-59882](tcu-resposta-consulta-59882.md) — Finanças Públicas
+- [Acórdão 1618/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-59883](tcu-resposta-consulta-59883.md) — Finanças Públicas
+- [Acórdão 2126/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-62167](tcu-resposta-consulta-62167.md) — Pessoal
+- [Acórdão 2126/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-62211](tcu-resposta-consulta-62211.md) — Pessoal
+- [Acórdão 2126/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-62427](tcu-resposta-consulta-62427.md) — Pessoal
+- [Acórdão 2219/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-62511](tcu-resposta-consulta-62511.md) — Finanças Públicas
+- [Acórdão 2219/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-62707](tcu-resposta-consulta-62707.md) — Licitação
+- [Acórdão 2737/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-66052](tcu-resposta-consulta-66052.md) — Finanças Públicas
+- [Acórdão 2737/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-66067](tcu-resposta-consulta-66067.md) — Finanças Públicas
+- [Acórdão 2737/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-66068](tcu-resposta-consulta-66068.md) — Finanças Públicas
+- [Acórdão 2984/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-67006](tcu-resposta-consulta-67006.md) — Finanças Públicas
+- [Acórdão 2986/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-67008](tcu-resposta-consulta-67008.md) — Finanças Públicas
+- [Acórdão 2986/2018 — Plenário · JURISPRUDENCIA-SELECIONADA-67051](tcu-resposta-consulta-67051.md) — Finanças Públicas
+- [Acórdão 276/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-68513](tcu-resposta-consulta-68513.md) — Licitação
+- [Acórdão 911/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-71489](tcu-resposta-consulta-71489.md) — Gestão Administrativa
+- [Acórdão 911/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-71728](tcu-resposta-consulta-71728.md) — Gestão Administrativa
+- [Acórdão 911/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-71747](tcu-resposta-consulta-71747.md) — Gestão Administrativa
+- [Acórdão 1092/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-73103](tcu-resposta-consulta-73103.md) — Pessoal
+- [Acórdão 1092/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-73235](tcu-resposta-consulta-73235.md) — Pessoal
+- [Acórdão 1216/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-73790](tcu-resposta-consulta-73790.md) — Contrato Administrativo
+- [Acórdão 1907/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-77300](tcu-resposta-consulta-77300.md) — Finanças Públicas
+- [Acórdão 2027/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-78094](tcu-resposta-consulta-78094.md) — Finanças Públicas
+- [Acórdão 2027/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-78095](tcu-resposta-consulta-78095.md) — Finanças Públicas
+- [Acórdão 2027/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-78096](tcu-resposta-consulta-78096.md) — Finanças Públicas
+- [Acórdão 2027/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-78097](tcu-resposta-consulta-78097.md) — Finanças Públicas
+- [Acórdão 2226/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-79205](tcu-resposta-consulta-79205.md) — Pessoal
+- [Acórdão 2243/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-78982](tcu-resposta-consulta-78982.md) — Pessoal
+- [Acórdão 2699/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-81314](tcu-resposta-consulta-81314.md) — Contrato Administrativo
+- [Acórdão 2699/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-81554](tcu-resposta-consulta-81554.md) — Contrato Administrativo
+- [Acórdão 2775/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-82157](tcu-resposta-consulta-82157.md) — Pessoal
+- [Acórdão 2930/2019 — Plenário · JURISPRUDENCIA-SELECIONADA-82570](tcu-resposta-consulta-82570.md) — Contrato Administrativo
+- [Acórdão 89/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-83728](tcu-resposta-consulta-83728.md) — Finanças Públicas
+- [Acórdão 163/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-83958](tcu-resposta-consulta-83958.md) — Convênio
+- [Acórdão 163/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-84374](tcu-resposta-consulta-84374.md) — Finanças Públicas
+- [Acórdão 205/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-84755](tcu-resposta-consulta-84755.md) — Pessoal
+- [Acórdão 205/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-84772](tcu-resposta-consulta-84772.md) — Pessoal
+- [Acórdão 284/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-85025](tcu-resposta-consulta-85025.md) — Desestatização
+- [Acórdão 284/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-85454](tcu-resposta-consulta-85454.md) — Desestatização
+- [Acórdão 443/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-86184](tcu-resposta-consulta-86184.md) — Desestatização
+- [Acórdão 1184/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-91180](tcu-resposta-consulta-91180.md) — Contrato Administrativo
+- [Acórdão 1184/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-91254](tcu-resposta-consulta-91254.md) — Convênio
+- [Acórdão 1253/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-91496](tcu-resposta-consulta-91496.md) — Pessoal
+- [Acórdão 1274/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-91507](tcu-resposta-consulta-91507.md) — Finanças Públicas
+- [Acórdão 1408/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-92794](tcu-resposta-consulta-92794.md) — Pessoal
+- [Acórdão 1408/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-92804](tcu-resposta-consulta-92804.md) — Pessoal
+- [Acórdão 1424/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-92815](tcu-resposta-consulta-92815.md) — Pessoal
+- [Acórdão 1566/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-93342](tcu-resposta-consulta-93342.md) — Gestão Administrativa
+- [Acórdão 1566/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-93634](tcu-resposta-consulta-93634.md) — Convênio
+- [Acórdão 1763/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-94594](tcu-resposta-consulta-94594.md) — Pessoal
+- [Acórdão 2010/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-96214](tcu-resposta-consulta-96214.md) — Direito Processual
+- [Acórdão 2010/2020 — Plenário · JURISPRUDENCIA-SELECIONADA-96594](tcu-resposta-consulta-96594.md) — Responsabilidade
+- [Acórdão 66/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-104455](tcu-resposta-consulta-104455.md) — Contrato Administrativo
+- [Acórdão 169/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-105167](tcu-resposta-consulta-105167.md) — Contrato Administrativo
+- [Acórdão 404/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-106571](tcu-resposta-consulta-106571.md) — Contrato Administrativo
+- [Acórdão 404/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-107114](tcu-resposta-consulta-107114.md) — Finanças Públicas
+- [Acórdão 404/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-107115](tcu-resposta-consulta-107115.md) — Finanças Públicas
+- [Acórdão 424/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-106764](tcu-resposta-consulta-106764.md) — Pessoal
+- [Acórdão 426/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-106627](tcu-resposta-consulta-106627.md) — Pessoal
+- [Acórdão 494/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-107401](tcu-resposta-consulta-107401.md) — Convênio
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-107893](tcu-resposta-consulta-107893.md) — Contrato Administrativo
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108430](tcu-resposta-consulta-108430.md) — Contrato Administrativo
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108431](tcu-resposta-consulta-108431.md) — Contrato Administrativo
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108432](tcu-resposta-consulta-108432.md) — Contrato Administrativo
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108433](tcu-resposta-consulta-108433.md) — Contrato Administrativo
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108454](tcu-resposta-consulta-108454.md) — Contrato Administrativo
+- [Acórdão 534/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108456](tcu-resposta-consulta-108456.md) — Contrato Administrativo
+- [Acórdão 566/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-107990](tcu-resposta-consulta-107990.md) — Contrato Administrativo
+- [Acórdão 566/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108414](tcu-resposta-consulta-108414.md) — Contrato Administrativo
+- [Acórdão 566/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-108415](tcu-resposta-consulta-108415.md) — Contrato Administrativo
+- [Acórdão 846/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-110594](tcu-resposta-consulta-110594.md) — Finanças Públicas
+- [Acórdão 851/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-110160](tcu-resposta-consulta-110160.md) — Pessoal
+- [Acórdão 852/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-110346](tcu-resposta-consulta-110346.md) — Pessoal
+- [Acórdão 902/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-110657](tcu-resposta-consulta-110657.md) — Pessoal
+- [Acórdão 1158/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-112895](tcu-resposta-consulta-112895.md) — Pessoal
+- [Acórdão 1518/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-115455](tcu-resposta-consulta-115455.md) — Pessoal
+- [Acórdão 1768/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-117201](tcu-resposta-consulta-117201.md) — Pessoal
+- [Acórdão 1950/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-118273](tcu-resposta-consulta-118273.md) — Convênio
+- [Acórdão 2179/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-120601](tcu-resposta-consulta-120601.md) — Finanças Públicas
+- [Acórdão 2313/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-121428](tcu-resposta-consulta-121428.md) — Finanças Públicas
+- [Acórdão 2437/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-121846](tcu-resposta-consulta-121846.md) — Finanças Públicas
+- [Acórdão 2437/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-121993](tcu-resposta-consulta-121993.md) — Finanças Públicas
+- [Acórdão 2628/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-123339](tcu-resposta-consulta-123339.md) — Convênio
+- [Acórdão 2628/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-123374](tcu-resposta-consulta-123374.md) — Convênio
+- [Acórdão 2628/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-123375](tcu-resposta-consulta-123375.md) — Convênio
+- [Acórdão 2628/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-123414](tcu-resposta-consulta-123414.md) — Convênio
+- [Acórdão 2692/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-123887](tcu-resposta-consulta-123887.md) — Finanças Públicas
+- [Acórdão 2692/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-124080](tcu-resposta-consulta-124080.md) — Finanças Públicas
+- [Acórdão 2910/2021 — Plenário · JURISPRUDENCIA-SELECIONADA-124590](tcu-resposta-consulta-124590.md) — Pessoal
+- [Acórdão 193/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-126178](tcu-resposta-consulta-126178.md) — Pessoal
+- [Acórdão 252/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-126562](tcu-resposta-consulta-126562.md) — Finanças Públicas
+- [Acórdão 252/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-126940](tcu-resposta-consulta-126940.md) — Competência do TCU
+- [Acórdão 252/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-126941](tcu-resposta-consulta-126941.md) — Licitação
+- [Acórdão 252/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-126942](tcu-resposta-consulta-126942.md) — Licitação
+- [Acórdão 253/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-126604](tcu-resposta-consulta-126604.md) — Finanças Públicas
+- [Acórdão 699/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-129445](tcu-resposta-consulta-129445.md) — Contrato Administrativo
+- [Acórdão 912/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-131058](tcu-resposta-consulta-131058.md) — Pessoal
+- [Acórdão 1342/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-134161](tcu-resposta-consulta-134161.md) — Pessoal
+- [Acórdão 1342/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-134441](tcu-resposta-consulta-134441.md) — Pessoal
+- [Acórdão 1342/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-134443](tcu-resposta-consulta-134443.md) — Pessoal
+- [Acórdão 1771/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-137074](tcu-resposta-consulta-137074.md) — Finanças Públicas
+- [Acórdão 1839/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-137662](tcu-resposta-consulta-137662.md) — Pessoal
+- [Acórdão 1851/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-137717](tcu-resposta-consulta-137717.md) — Licitação
+- [Acórdão 1851/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-138100](tcu-resposta-consulta-138100.md) — Licitação
+- [Acórdão 1891/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-138256](tcu-resposta-consulta-138256.md) — Convênio
+- [Acórdão 2302/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-141911](tcu-resposta-consulta-141911.md) — Gestão Administrativa
+- [Acórdão 2302/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-142240](tcu-resposta-consulta-142240.md) — Finanças Públicas
+- [Acórdão 2704/2022 — Plenário · JURISPRUDENCIA-SELECIONADA-144401](tcu-resposta-consulta-144401.md) — Finanças Públicas
+- [Acórdão 164/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-145917](tcu-resposta-consulta-145917.md) — Pessoal
+- [Acórdão 164/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-146200](tcu-resposta-consulta-146200.md) — Pessoal
+- [Acórdão 166/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-145959](tcu-resposta-consulta-145959.md) — Convênio
+- [Acórdão 166/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-146140](tcu-resposta-consulta-146140.md) — Convênio
+- [Acórdão 324/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-146762](tcu-resposta-consulta-146762.md) — Pessoal
+- [Acórdão 518/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-148202](tcu-resposta-consulta-148202.md) — Competência do TCU
+- [Acórdão 755/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-149533](tcu-resposta-consulta-149533.md) — Licitação
+- [Acórdão 755/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-149840](tcu-resposta-consulta-149840.md) — Finanças Públicas
+- [Acórdão 1207/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-152722](tcu-resposta-consulta-152722.md) — Licitação
+- [Acórdão 1498/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-154454](tcu-resposta-consulta-154454.md) — Finanças Públicas
+- [Acórdão 1588/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-155367](tcu-resposta-consulta-155367.md) — Pessoal
+- [Acórdão 1588/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-155540](tcu-resposta-consulta-155540.md) — Pessoal
+- [Acórdão 1593/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-155348](tcu-resposta-consulta-155348.md) — Desestatização
+- [Acórdão 1593/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-155583](tcu-resposta-consulta-155583.md) — Desestatização
+- [Acórdão 1809/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-156672](tcu-resposta-consulta-156672.md) — Pessoal
+- [Acórdão 1819/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-156682](tcu-resposta-consulta-156682.md) — Gestão Administrativa
+- [Acórdão 1819/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-156880](tcu-resposta-consulta-156880.md) — Gestão Administrativa
+- [Acórdão 2280/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-160562](tcu-resposta-consulta-160562.md) — Pessoal
+- [Acórdão 2280/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-160740](tcu-resposta-consulta-160740.md) — Pessoal
+- [Acórdão 2338/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-161128](tcu-resposta-consulta-161128.md) — Finanças Públicas
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-161897](tcu-resposta-consulta-161897.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162320](tcu-resposta-consulta-162320.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162321](tcu-resposta-consulta-162321.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162322](tcu-resposta-consulta-162322.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162323](tcu-resposta-consulta-162323.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162324](tcu-resposta-consulta-162324.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162325](tcu-resposta-consulta-162325.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162327](tcu-resposta-consulta-162327.md) — Convênio
+- [Acórdão 2529/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162330](tcu-resposta-consulta-162330.md) — Convênio
+- [Acórdão 2717/2023 — Plenário · JURISPRUDENCIA-SELECIONADA-162271](tcu-resposta-consulta-162271.md) — Finanças Públicas
+- [Acórdão 799/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-167109](tcu-resposta-consulta-167109.md) — Finanças Públicas
+- [Acórdão 965/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-168425](tcu-resposta-consulta-168425.md) — Pessoal
+- [Acórdão 1106/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-169047](tcu-resposta-consulta-169047.md) — Finanças Públicas
+- [Acórdão 1106/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-169281](tcu-resposta-consulta-169281.md) — Contrato Administrativo
+- [Acórdão 1106/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-169381](tcu-resposta-consulta-169381.md) — Finanças Públicas
+- [Acórdão 1207/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-169900](tcu-resposta-consulta-169900.md) — Licitação
+- [Acórdão 1207/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-170041](tcu-resposta-consulta-170041.md) — Licitação
+- [Acórdão 1268/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-170389](tcu-resposta-consulta-170389.md) — Pessoal
+- [Acórdão 1323/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-170411](tcu-resposta-consulta-170411.md) — Finanças Públicas
+- [Acórdão 1666/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-172652](tcu-resposta-consulta-172652.md) — Gestão Administrativa
+- [Acórdão 1918/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-173962](tcu-resposta-consulta-173962.md) — Licitação
+- [Acórdão 1930/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-173968](tcu-resposta-consulta-173968.md) — Pessoal
+- [Acórdão 1934/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-173965](tcu-resposta-consulta-173965.md) — Pessoal
+- [Acórdão 1948/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-173969](tcu-resposta-consulta-173969.md) — Convênio
+- [Acórdão 1948/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-174206](tcu-resposta-consulta-174206.md) — Convênio
+- [Acórdão 2266/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-175512](tcu-resposta-consulta-175512.md) — Pessoal
+- [Acórdão 2267/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-175766](tcu-resposta-consulta-175766.md) — Pessoal
+- [Acórdão 2319/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-175806](tcu-resposta-consulta-175806.md) — Finanças Públicas
+- [Acórdão 2598/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-178014](tcu-resposta-consulta-178014.md) — Responsabilidade
+- [Acórdão 2598/2024 — Plenário · JURISPRUDENCIA-SELECIONADA-178106](tcu-resposta-consulta-178106.md) — Convênio
+- [Acórdão 274/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-179405](tcu-resposta-consulta-179405.md) — Competência do TCU
+- [Acórdão 308/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-179775](tcu-resposta-consulta-179775.md) — Finanças Públicas
+- [Acórdão 611/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-180923](tcu-resposta-consulta-180923.md) — Pessoal
+- [Acórdão 643/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-181314](tcu-resposta-consulta-181314.md) — Pessoal
+- [Acórdão 643/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-181316](tcu-resposta-consulta-181316.md) — Pessoal
+- [Acórdão 897/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-182980](tcu-resposta-consulta-182980.md) — Pessoal
+- [Acórdão 897/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-183206](tcu-resposta-consulta-183206.md) — Pessoal
+- [Acórdão 1465/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-186268](tcu-resposta-consulta-186268.md) — Gestão Administrativa
+- [Acórdão 1915/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-189091](tcu-resposta-consulta-189091.md) — Finanças Públicas
+- [Acórdão 2007/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-189678](tcu-resposta-consulta-189678.md) — Pessoal
+- [Acórdão 2007/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-190008](tcu-resposta-consulta-190008.md) — Pessoal
+- [Acórdão 2007/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-190009](tcu-resposta-consulta-190009.md) — Pessoal
+- [Acórdão 2024/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-189695](tcu-resposta-consulta-189695.md) — Licitação
+- [Acórdão 2104/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-190070](tcu-resposta-consulta-190070.md) — Pessoal
+- [Acórdão 2105/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-190071](tcu-resposta-consulta-190071.md) — Pessoal
+- [Acórdão 2282/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-191289](tcu-resposta-consulta-191289.md) — Finanças Públicas
+- [Acórdão 2388/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-191670](tcu-resposta-consulta-191670.md) — Licitação
+- [Acórdão 2388/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-191906](tcu-resposta-consulta-191906.md) — Licitação
+- [Acórdão 2679/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-193112](tcu-resposta-consulta-193112.md) — Pessoal
+- [Acórdão 2873/2025 — Plenário · JURISPRUDENCIA-SELECIONADA-194188](tcu-resposta-consulta-194188.md) — Finanças Públicas
+- [Acórdão 162/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-195370](tcu-resposta-consulta-195370.md) — Finanças Públicas
+- [Acórdão 162/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-195887](tcu-resposta-consulta-195887.md) — Convênio
+- [Acórdão 162/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-195888](tcu-resposta-consulta-195888.md) — Competência do TCU
+- [Acórdão 310/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-196835](tcu-resposta-consulta-196835.md) — Convênio
+- [Acórdão 310/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197188](tcu-resposta-consulta-197188.md) — Convênio
+- [Acórdão 310/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197189](tcu-resposta-consulta-197189.md) — Convênio
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-196825](tcu-resposta-consulta-196825.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-196828](tcu-resposta-consulta-196828.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-196831](tcu-resposta-consulta-196831.md) — Contrato Administrativo
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197147](tcu-resposta-consulta-197147.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197148](tcu-resposta-consulta-197148.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197149](tcu-resposta-consulta-197149.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197207](tcu-resposta-consulta-197207.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197208](tcu-resposta-consulta-197208.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197209](tcu-resposta-consulta-197209.md) — Contrato Administrativo
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197210](tcu-resposta-consulta-197210.md) — Licitação
+- [Acórdão 318/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-197211](tcu-resposta-consulta-197211.md) — Licitação
+- [Acórdão 552/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-198767](tcu-resposta-consulta-198767.md) — Gestão Administrativa
+- [Acórdão 679/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-198980](tcu-resposta-consulta-198980.md) — Pessoal
+- [Acórdão 859/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-200570](tcu-resposta-consulta-200570.md) — Competência do TCU
+- [Acórdão 1737/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-205749](tcu-resposta-consulta-205749.md) — Gestão Administrativa
+- [Acórdão 1753/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-205645](tcu-resposta-consulta-205645.md) — Contrato Administrativo
+- [Acórdão 1753/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-205751](tcu-resposta-consulta-205751.md) — Contrato Administrativo
+- [Acórdão 1753/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-205767](tcu-resposta-consulta-205767.md) — Contrato Administrativo
+- [Acórdão 1777/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-205960](tcu-resposta-consulta-205960.md) — Pessoal
+- [Acórdão 2605/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-209483](tcu-resposta-consulta-209483.md) — Gestão Administrativa
+- [Acórdão 2772/2026 — Plenário · JURISPRUDENCIA-SELECIONADA-210534](tcu-resposta-consulta-210534.md) — Finanças Públicas

@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-17122
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-17122`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-17122`
+- **Número do acórdão:** 310
+- **Ano do acórdão:** 2013
+- **Colegiado:** Plenário
+- **Área:** Contrato Administrativo
+- **Tema:** Formalização do contrato
+- **Subtema:** Seguro
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-17122) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É indevida a exigência de seguro em licitações que se destinem a compras de equipamentos que não demandem pagamentos antecipados, por ser medida antieconômica, salvo motivo justificado constante do instrumento convocatório.

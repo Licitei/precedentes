@@ -1,9 +1,18 @@
 # TCMBA
 
-Tribunal de Contas dos Municípios do Estado da Bahia. **16 registros.**
+Tribunal de Contas dos Municípios do Estado da Bahia. **1.063 registros.**
 
 | Espécie | Registros |
 | --- | ---: |
+| [Acórdão](acordao/) | 458 |
+| [Decisão monocrática](dm/) | 203 |
+| [Despacho](despacho/) | 181 |
+| [Deliberação colegiada sobre medida cautelar](rat-cautelar/) | 21 |
+| [Parecer prévio](parecer-previo/) | 93 |
+| [Deliberação de imputação de débito](imputacao-debito/) | 69 |
+| [Resultado de recurso ordinário](recurso-ordinario/) | 16 |
+| [Resultado de pedido de revisão](revisao/) | 1 |
+| [Resultado de agravo](agravo/) | 5 |
 | [Parecer Normativo](pn/) | 14 |
 | [Súmula](sum/) | 2 |
 

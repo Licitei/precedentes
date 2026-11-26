@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-34246
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-34246`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-34246`
+- **Número do acórdão:** 603
+- **Ano do acórdão:** 2004
+- **Colegiado:** Plenário
+- **Área:** Pessoal
+- **Tema:** Aposentadoria
+- **Subtema:** Cargo em comissão
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-34246) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É reconhecido o direito à aposentadoria estatutária dos servidores públicos federais comissionados não detentores de cargos efetivos na Administração Pública Federal, desde que possuam todos os requisitos à inativação na vigência da Lei 8.112/90 e até 13/04/93, véspera da publicação da Lei 8.647/93, que extinguiu esse direito.

@@ -4,8 +4,8 @@ Procuradoria-Geral do Estado de Mato Grosso. Inventário parcial (04/11/2026).
 
 | Espécie | Registros publicados | PDFs dual-matched inventariados |
 | --- | ---: | ---: |
-| [Orientação Jurídico-Normativa (OJN)](ojn/) | 0 | 33 |
-| [Parecer referencial](parecer-referencial/) | 0 | 33 |
+| [Orientação Jurídico-Normativa (OJN)](ojn/) | 79 | 33 |
+| [Parecer referencial](parecer-referencial/) | 57 | 33 |
 
 Fonte: catálogo HTML da PGE/MT (duas capturas; texto jurídico normalizado idêntico). Dos 86 links candidatos, 66 são PDFs com SHA-256 coincidente nas duas passagens; os demais são anexos DOCX/minutas editáveis, HTML de erro ou falha de segunda passagem (reprocessados quando possível).
 

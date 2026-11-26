@@ -1,6 +1,8 @@
 # CNPG/COPEDH — enunciados publicados no portal do CNPG
 
-Dezenove enunciados do Grupo Nacional de Defesa dos Direitos Humanos em Sentido Estrito (COPEDH), Eixo dos Grupos Nacionais de Direitos Humanos (GNDH) do CNPG, lidos nos documentos disponibilizados pela [página oficial do grupo no portal do CNPG](https://cnpg.org.br/grupos-nacionais/grupo-nacional-de-defesa-de-direitos-humanos-em-sentido-estrito-copedh/). Duas capturas HTTP 200 da página em 19/11/2026: 143.700 bytes cada, SHA-256 `9fbd257cbd4076add5a7ebbeebbbdfa6fd77b1deffd508d37271fef1249b4d0f` e `0a6c4e3fd1dc722f86960009be33079369f257b0d9eaafbc98c1acf2ae57c77d`; a lista de downloads coincide nas duas capturas.
+**32 registros: 13 de 2023, 11 de 2025 e 8 ocorrências de 2026.**
+
+O lote inicial reúne dezenove enunciados do Grupo Nacional de Defesa dos Direitos Humanos em Sentido Estrito (COPEDH), Eixo dos Grupos Nacionais de Direitos Humanos (GNDH) do CNPG, lidos nos documentos disponibilizados pela [página oficial do grupo no portal do CNPG](https://cnpg.org.br/grupos-nacionais/grupo-nacional-de-defesa-de-direitos-humanos-em-sentido-estrito-copedh/). Duas capturas HTTP 200 da página em 19/11/2026: 143.700 bytes cada, SHA-256 `9fbd257cbd4076add5a7ebbeebbbdfa6fd77b1deffd508d37271fef1249b4d0f` e `0a6c4e3fd1dc722f86960009be33079369f257b0d9eaafbc98c1acf2ae57c77d`; a lista de downloads coincide nas duas capturas.
 
 A página organiza os itens em abas (“Enunciados”, “Notas Técnicas”, “Moções”) e os distribui por download com identificador numérico do plugin (`?sdm_process_download=1&download_id=…`), redirecionando ao arquivo em `wp-content/uploads/`. Cada PDF foi baixado duas vezes, com HTTP 200 e bytes/SHA-256 idênticos registrados na ficha; o texto vem da camada de texto, sem OCR. A série COPEDH é distinta de COPEVID, COPEDS, COPEMA, FONAVID e GNCCRIM; não se declara vigência atual, efeito vinculante ou completude.
 
@@ -33,5 +35,22 @@ Os documentos individuais de 2025 imprimem o cabeçalho “COMISSÃO PERMANENTE 
 ## O que segue pendente
 
 - **Nota Técnica nº 01/2025 – COPEDH – Assinado** (`NOTA_TECNICA_1_2025_COPEDH_assinado.pdf`, 384.711 bytes, duas capturas idênticas): documento de apoio disponível na mesma página, não integrado neste lote; notas técnicas seguem sem registro próprio aqui.
-- **Série 01–13/2023 do COPEDH**: existe na biblioteca de mídia pública do portal (`wp-content/uploads/2025/12/Enunciado_01_COPEDH.pdf` a `Enunciado_13_COPEDH.pdf`), com cabeçalho “COMISSÃO PERMANENTE DE DIREITOS HUMANOS STRICTO SENSU” e numeração própria; nesta consulta, 12 dos 13 arquivos responderam HTTP 200 e o `Enunciado_06_COPEDH.pdf` respondeu 404. Os arquivos não estão na lista de downloads da página do grupo e não foram integrados neste lote; a leitura integral e a conciliação com as séries de 2025/2026 seguem como próximo passo (#270).
+- **Série 01–13/2023 do COPEDH**: em 25/11/2026 foram integrados 12 textos oficiais (01–05 e 07–13), com corpo e nota de aprovação conferidos integralmente em texto e imagem, duas coletas idênticas por PDF. O arquivo `Enunciado_06_COPEDH.pdf` segue retornando HTTP 404 nesta consulta; o texto do nº 06 foi recuperado separadamente na reprodução institucional CAO-Cid/MPAP, edição 007 de dezembro/2024, p. 37, com conferência integral em imagem, sem nota específica de aprovação. Os documentos são da biblioteca pública do CNPG, fora da lista atual de downloads do grupo; não se declara completude da série.
 - **Demais séries do GNDH** (COPEMA, COPEDUC, COPEIJ, COPEDPDI, COPEVID posteriores a 06/2022, GNDC, GNACE) e as notas técnicas e moções de cada grupo: enumeradas nos índices públicos do portal, pendentes de leitura integral e integração (#270).
+
+## Documentos de 2023 integrados em 25/11/2026
+
+- [Enunciado 01/2023](cnpg-en-copedh-1-2023.md)
+- [Enunciado 02/2023](cnpg-en-copedh-2-2023.md)
+- [Enunciado 03/2023](cnpg-en-copedh-3-2023.md)
+- [Enunciado 04/2023](cnpg-en-copedh-4-2023.md)
+- [Enunciado 05/2023](cnpg-en-copedh-5-2023.md)
+- [Enunciado 07/2023](cnpg-en-copedh-7-2023.md)
+- [Enunciado 08/2023](cnpg-en-copedh-8-2023.md)
+- [Enunciado 09/2023](cnpg-en-copedh-9-2023.md)
+- [Enunciado 10/2023](cnpg-en-copedh-10-2023.md)
+- [Enunciado 11/2023](cnpg-en-copedh-11-2023.md)
+- [Enunciado 12/2023](cnpg-en-copedh-12-2023.md)
+- [Enunciado 13/2023](cnpg-en-copedh-13-2023.md)
+
+- [Enunciado 06/2023 — reprodução institucional MPAP](cnpg-en-copedh-6-2023.md) — completa as 13 identidades deste recorte documental; o original individual CNPG continua pendente (HTTP 404).

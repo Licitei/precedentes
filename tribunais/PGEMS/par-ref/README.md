@@ -1,12 +1,12 @@
 # Pareceres referenciais — PGE/MS
 
-8 pareceres referenciais com inteiro teor textual publicado (PDFs de até 20 páginas) a partir do [catálogo da Consultoria Jurídica](https://www.pge.ms.gov.br/consultoria-juridica/), capturado em 04/11/2026.
+50 fichas no repositório a partir do [catálogo da Consultoria Jurídica](https://www.pge.ms.gov.br/consultoria-juridica/). O lote inicial reuniu oito pareceres a partir de PDFs de até 20 páginas.
 
 ## Abrangência
 
-- Publicados neste lote (pareceres referenciais): 8.
+- Fichas do lote inicial: 8.
 - Orientações jurídicas gerais curtas foram publicadas em série própria `ojg/`.
-- Demais pareceres referenciais longos/digitalizados permanecem pendentes de corpo.
+- As fichas dos demais pareceres registram as limitações de transcrição e revisão de cada documento.
 
 ## Registros publicados
 
@@ -21,7 +21,54 @@
 | [`pgems-par-ref-6-2020`](pgems-par-ref-6-2020.md) | Parecer Referencial PGE/MS/PAA 006-2020 - Decisão GAB 264-2020 | 17 |
 | [`pgems-par-ref-8-2023`](pgems-par-ref-8-2023.md) | Parecer Referencial PAA 008-2023 Decisão GAB 068- 2024 | 20 |
 
-## Pendências de corpo
+## Demais fichas
+
+- [Parecer Referencial PGE/MS/PAA 004-2019 - Decisão GAB 245-2020 (Atualizado pelo Parecer PAA 009/2022)](pgems-par-ref-4-2019.md)
+- [Parecer Referencial PGE/MS/PAA 007-2021 - Decisão GAB 180-2022](pgems-par-ref-7-2021.md)
+- [Parecer Referencial PGE/MS/CJUR-SEL 002-2023 - Decisão GAB 224-2023](pgems-par-ref-cjur-sel-2-2023.md)
+- [Parecer Referencial PGE/MS/PAA 003-2023 - Decisão GAB 230-2024](pgems-par-ref-paa-3-2023.md)
+- [Parecer Referencial PGE/MS/CJUR-SEL 001-2023 – Decisão GAB 090-2023](pgems-par-ref-cjur-sel-1-2023.md)
+- [Parecer Referencial PGE/MS/PAA 003- 2021- Decisão GAB 121-2021](pgems-par-ref-paa-3-2021.md)
+- [Parecer Referencial PGE/MS/PAA 007-2019 - Decisão GAB 363-2019 (Atualizado pelo Parecer PAA 073-2022)](pgems-par-ref-7-2019.md)
+- [Parecer Referencial PGE/MS/CJUR-SEJUSP 001-2020 - Decisão GAB 018-2021](pgems-par-ref-cjur-sejusp-1-2020.md)
+- [Parecer Referencial PGE/MS/PAA 002-2023 - Decisão GAB 052-2023](pgems-par-ref-paa-2-2023.md)
+- [Parecer Referencial PGE/MS/CJUR-SAD 001-2022 - Decisão GAB 301-2022](pgems-par-ref-cjur-sad-1-2022.md)
+- [Parecer Referencial PGE/MS/PAA 001-2023 - Decisão GAB 036-2023](pgems-par-ref-paa-1-2023.md)
+- [Parecer Referencial PGE/MS 005-2025 - Decisão GAB 149-2025](pgems-par-ref-5-2025.md)
+- [Parecer Referencial PGE/MS/CJUR-SAD 001-2019 - Decisão GAB 022-2019 (Atualizado pelo Parecer Referencial CJUR-SAD 001-2022)](pgems-par-ref-cjur-sad-1-2019.md)
+- [Parecer Referencial PGE/MS/PAA 001-2022 - Decisão GAB 035-2022 (Atualizado pelo Parecer PAA 005-2022)](pgems-par-ref-paa-1-2022.md)
+- [Parecer Referencial PGE/MS 005-2024 - Decisão GAB 196-2024](pgems-par-ref-5-2024.md)
+- [Parecer Referencial PGE/MS/PAA 009-2022 - Decisão GAB 017-2023](pgems-par-ref-9-2022.md)
+- [Parecer Referencial PGE/MS/PAA 001-2021 - Decisão GAB 069-2021 (Atualizado pelo Parecer Referencial PAA 001-2023)](pgems-par-ref-paa-1-2021.md)
+- [Parecer Referencial PGE/MS/PAA 005-2023 – Decisão GAB 108-2023](pgems-par-ref-5-2023.md)
+- [Parecer Referencial PGE/MS 002-2024 - Decisão GAB 167-2024](pgems-par-ref-2-2024.md)
+- [Parecer Referencial PGE/MS/PAA 005-2022 - Decisão GAB 258-2022](pgems-par-ref-5-2022.md)
+- [Parecer Referencial PGE/MS/PAA 009-2020 - Decisão GAB 372-2020 (Atualizado pelo Parecer PAA 008-2022)](pgems-par-ref-9-2020.md)
+- [Parecer Referencial PGE/MS/CJUR-SUCOMP 002-2021 - Decisão GAB 166-2021 (Alterada pela Decisão GAB 220-2022)](pgems-par-ref-2-2021.md)
+- [Parecer Referencial PGE/MS/PAA 001-2020 - Decisão GAB 062-2020 (Atualizado pelo Parecer PAA 002-2023)](pgems-par-ref-paa-1-2020.md)
+- [Parecer Referencial PGE/MS/PAA 001-2019 - Decisão GAB 152-2019](pgems-par-ref-paa-1-2019.md)
+- [Parecer Referencial PGE/MS/PAA 008-2022 - Decisão GAB 281-2022](pgems-par-ref-8-2022.md)
+- [Parecer Referencial PGE/MS/CJUR-SUCOMP 003-2021 - Decisão GAB 166-2021 (Alterada pela Decisão GAB 220-2022)](pgems-par-ref-cjur-sucomp-3-2021.md)
+- [Parecer Referencial PGE/MS 004-2025 - Decisão GAB 104-2025](pgems-par-ref-4-2025.md)
+- [Parecer Referencial PGE/MS 012-2024 - Decisão GAB 260-2024](pgems-par-ref-12-2024.md)
+- [Parecer Referencial PGE/MS/PAA 008-2021 - Decisão GAB 226-2021](pgems-par-ref-8-2021.md)
+- [Parecer Referencial PGE/MS/CJUR-SUCOMP 001-2021 - DEC GAB 166-2021 (Alterada pela Decisão GAB 220-2022)](pgems-par-ref-cjur-sucomp-1-2021.md)
+- [Parecer Referencial PGE/MS 004-2024 - Decisão GAB 269-2024](pgems-par-ref-4-2024.md)
+- [Parecer Referencial PGE/MS 001-2026 - Decisão 151-2026](pgems-par-ref-1-2026.md)
+- [Parecer Referencial PGE/MS/PAA 008-2020 - Decisão GAB 312-2020 (Atualizado pelo Parecer Refencial PGE/MS/PAA/N. 001/2022)](pgems-par-ref-8-2020.md)
+- [Parecer Referencial PGE/MS/PAA 004-2023 – Decisão GAB 103-2023](pgems-par-ref-4-2023.md)
+- [Parecer Referencial PGE/MS 001-2025 - Decisão GAB 066-2025](pgems-par-ref-1-2025.md)
+- [Parecer Referencial PGE/MS/CJUR-SUCOMP 001-2020 - Decisão GAB 287-2020 (Atualizada pela Decisão GAB 192-2022)](pgems-par-ref-cjur-sucomp-1-2020.md)
+- [Parecer Referencial PGE/MS/PAA 007-2023 – Decisão GAB 206-2023](pgems-par-ref-7-2023.md)
+- [Parecer Referencial PGE/MS/CJUR-SEL 003-2023 – Decisão GAB 002-2024](pgems-par-ref-cjur-sel-3-2023.md)
+- [Parecer Referencial PGE/MS/PAA 004-2021 - Decisão GAB 215-2021](pgems-par-ref-4-2021.md)
+- [Parecer Referencial PGE/MS 003-2024 - Decisão GAB 169-2024](pgems-par-ref-3-2024.md)
+- [Parecer Referencial PGE/MS/PAA 003-2022 - Decisão GAB 122-2022](pgems-par-ref-3-2022.md)
+- [Parecer Referencial PGE/MS 002-2025 - Decisão GAB 069-2025](pgems-par-ref-2-2025.md)
+
+## Inventário de documentos do lote inicial
+
+As duas entradas do catálogo para o PAA nº 003/2021 e a Decisão GAB nº 121/2021 remetem a URLs diferentes com o mesmo conteúdo binário. Ambas estão reunidas na [ficha do parecer](pgems-par-ref-paa-3-2021.md).
 
 Três linhas sem identidade recuperada no inventário inicial permanecem pendentes de reconciliação com o catálogo; não são contadas como pareceres identificados.
 
@@ -69,6 +116,23 @@ Três linhas sem identidade recuperada no inventário inicial permanecem pendent
 - Parecer Referencial PGE/MS/PAA 007-2019 - Decisão GAB 363-2019 (Atualizado pelo Parecer PAA 073-2022) — longo-29p
 - Parecer Referencial PGE/MS/CJUR-SAD 001-2019 - Decisão GAB 022-2019 (Atualizado pelo Parecer Referencial CJUR-SAD 001-2022) — longo-39p
 
+
+## Atualizações indicadas no catálogo
+
+| Matéria | Parecer anterior | Parecer que o atualiza |
+| --- | --- | --- |
+| Alienação de imóveis provenientes de ação judicial ou dação em pagamento | [PAA nº 001/2020](pgems-par-ref-paa-1-2020.md) | [PAA nº 002/2023](pgems-par-ref-paa-2-2023.md) |
+| Cessão de servidores entre Estado e municípios, com reembolso à origem | [CJUR-SAD nº 001/2019](pgems-par-ref-cjur-sad-1-2019.md) | [CJUR-SAD nº 001/2022](pgems-par-ref-cjur-sad-1-2022.md) |
+| Cessão de uso de bens móveis estaduais | [PAA nº 008/2020](pgems-par-ref-8-2020.md) | [PAA nº 001/2022](pgems-par-ref-paa-1-2022.md) |
+| Cessão de uso de bens móveis estaduais | [PAA nº 001/2022](pgems-par-ref-paa-1-2022.md) | [PAA nº 005/2022](pgems-par-ref-5-2022.md) |
+| Cessão de uso de bens imóveis estaduais | [PAA nº 004/2019](pgems-par-ref-4-2019.md) | [PAA nº 009/2022](pgems-par-ref-9-2022.md) |
+| Doação de imóveis do Estado a municípios | [PAA nº 001/2021](pgems-par-ref-paa-1-2021.md) | [PAA nº 001/2023](pgems-par-ref-paa-1-2023.md) |
+| Convênio para consignação em folha de pagamento | [PAA nº 009/2020](pgems-par-ref-9-2020.md) | [PAA nº 008/2022](pgems-par-ref-8-2022.md) |
+
+## Alterações e revogação registradas no catálogo
+
+- A Decisão GAB nº 220/2022 alterou a Decisão GAB nº 166/2021, associada aos pareceres CJUR-SUCOMP [001/2021](pgems-par-ref-cjur-sucomp-1-2021.md), [002/2021](pgems-par-ref-2-2021.md) e [003/2021](pgems-par-ref-cjur-sucomp-3-2021.md).
+- A Decisão GAB nº 217/2022 é indicada como ato de revogação do [Parecer Referencial PAA nº 005/2020](pgems-par-ref-5-2020.md).
 
 ## Limites
 

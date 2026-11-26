@@ -1,6 +1,6 @@
 # TJRJ
 
-Tribunal de Justiça do Estado do Rio de Janeiro. **487 registros.**
+Tribunal de Justiça do Estado do Rio de Janeiro. **525 registros.**
 
 | Espécie | Registros |
 | --- | ---: |
@@ -8,3 +8,4 @@ Tribunal de Justiça do Estado do Rio de Janeiro. **487 registros.**
 | [Incidente de Resolução de Demandas Repetitivas](irdr/) | 56 |
 | [Nota Técnica](nt/) | 26 |
 | [Súmula](sum/) | 396 |
+| [Súmula do extinto TACível — registro histórico](sum-tacivel/) | 38 |

@@ -18,6 +18,8 @@ A eficácia do título judicial resultante de ação coletiva promovida por sind
 
 ## Processos paradigma
 
+O [REsp 1.966.058/AL](../julgados-em-boletins/stj-resp-1966058.md) integra os recursos julgados sob este tema. A ficha contém a transcrição do acórdão publicado em 11 de outubro de 2024.
+
 - [08066140420194058000](https://processo.stj.jus.br/processo/pesquisa/?termo=202103353514&aplicacao=processos.ea&tipoPesquisa=tipoPesquisaGenerica&chkordem=DESC&chkMorto=MORTO)
 - [08100414320184058000](https://processo.stj.jus.br/processo/pesquisa/?termo=202103354358&aplicacao=processos.ea&tipoPesquisa=tipoPesquisaGenerica&chkordem=DESC&chkMorto=MORTO)
 - [08066219320194058000](https://processo.stj.jus.br/processo/pesquisa/?termo=202103353462&aplicacao=processos.ea&tipoPesquisa=tipoPesquisaGenerica&chkordem=DESC&chkMorto=MORTO)

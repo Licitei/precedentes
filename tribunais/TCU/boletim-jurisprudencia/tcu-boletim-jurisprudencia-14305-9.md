@@ -1,0 +1,14 @@
+# TCU · Boletim de Jurisprudência 515/2024 · BOLETIM-JURISPRUDENCIA-14305-9
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado do Boletim de Jurisprudência
+- **Identificador:** `tcu-boletim-jurisprudencia-14305-9`
+- **Registro na fonte:** `BOLETIM-JURISPRUDENCIA-14305-9`
+- **Edição:** Boletim de Jurisprudência 515/2024
+- **Julgado no boletim:** Acórdão 7092/2024 Segunda Câmara (Tomada de Contas Especial, Relator Ministro Vital do Rêgo)
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [CSV oficial do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/boletim-jurisprudencia/boletim-jurisprudencia.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A ausência de notificação do responsável na fase interna do processo de tomada de contas especial não implica vício, porquanto a fase interna constitui procedimento inquisitório de coleta de provas, assemelhado ao inquérito policial, e a fase externa, que se inicia com a autuação do processo no TCU, é que garante o direito à ampla defesa e ao contraditório.

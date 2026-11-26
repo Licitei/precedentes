@@ -1,5 +1,92 @@
 # PGEMT — Orientações Jurídico-Normativas (inventário)
 
+## Fichas do catálogo oficial
+
+As fichas abaixo registram o número, o assunto e o link de publicação de 71 orientações listadas pela PGE-MT. Quando o catálogo indica parecer associado, o link também consta da ficha. O inteiro teor segue pendente. [Catálogo oficial](https://www.pge.mt.gov.br/orientacoes-juridico-normativas-e-pareceres-referenciais)
+
+- [OJN 001/CPPGE/2020](pgemt-ojn-001-2020.md) — Prorrogação de contrato de obra.
+- [OJN 002/CPPGE/2020](pgemt-ojn-002-2020.md) — Prorrogação de convênio administrativo.
+- [OJN 003/CPPGE/2020](pgemt-ojn-003-2020.md) — Prorrogação de cooperação técnica.
+- [OJN 004/CPPGE/2020](pgemt-ojn-004-2020.md) — Dispensa de licitação de baixo valor sob a Lei nº 8.666/1993.
+- [OJN 005/CPPGE/2020](pgemt-ojn-005-2020.md) — Adesão de órgão participante a ata de registro de preços.
+- [OJN 006/CPPGE/2020](pgemt-ojn-2020-6.md) — Ajuste de TAC ao Código Florestal e unificação de imóveis rurais para inscrição no SIMCAR.
+- [OJN 007/CPPGE/2020](pgemt-ojn-007-2020.md) — Prorrogação de locação direta de imóvel sob a Lei nº 8.666/1993.
+- [OJN 008/CPPGE/2020](pgemt-ojn-008-2020.md) — Reajuste e repactuação de contratos sob as Leis nº 8.666/1993, 10.520/2002 e 12.462/2011.
+- [OJN 009/CPPGE/2020](pgemt-ojn-009-2020.md) — Parceria para estágio supervisionado.
+- [OJN 010/CPPGE/2020](pgemt-ojn-010-2020.md) — Indenização por locação de imóvel.
+- [OJN 011/CPPGE/2020](pgemt-ojn-011-cppge-2020.md) — Indenização por locação de veículo.
+- [OJN 012/CPPGE/2020](pgemt-ojn-012-2020.md) — Dispensa de licitação de baixo valor sob a Lei nº 13.303/2016.
+- [OJN 013/CPPGE/2020](pgemt-ojn-013-cppge-2020.md) — Prorrogação de serviços contínuos.
+- [OJN 001/CPPGE/2021](pgemt-ojn-001-cppge-2021.md) — Prorrogação de bolsa ou auxílio a pessoa física.
+- [OJN 002/CPPGE/2021](pgemt-ojn-002-2021.md) — Prorrogação de credenciamento para consignação em folha.
+- [OJN 003/CPPGE/2021](pgemt-ojn-2021-3.md) — Acréscimos ou supressões de até 25% em contratos derivados de atas de registro de preços.
+- [OJN 004/CPPGE/2021](pgemt-ojn-2021-4.md) — Progressão horizontal e vertical dos empregados públicos da MTI.
+- [OJN 005/CPPGE/2021](pgemt-ojn-2021-5.md) — Doação de bens móveis estaduais inservíveis.
+- [OJN 006/CPPGE/2021](pgemt-ojn-2021-6.md) — Brigada mista de incêndios no período crítico.
+- [OJN 001/CPPGE/2022](pgemt-ojn-2022-1.md) — Horas extras e adicional noturno para servidores em cargo em comissão ou função de confiança. O catálogo informa suspensão no processo PJC-PRO-2022/02508.
+- [OJN 002/CPPGE/2022](pgemt-ojn-2022-2.md) — Convênio do Mais MT para substituir ou recuperar pontes.
+- [OJN 003/CPPGE/2022](pgemt-ojn-2022-3.md) — Compra emergencial de medicamentos para atendimento inicial de ordem judicial.
+- [OJN 004/CPPGE/2022](pgemt-ojn-2022-4.md) — Dispensa de licitação de baixo valor sob a Lei nº 14.133/2021.
+- [OJN 005/CPPGE/2022](pgemt-ojn-2022-5.md) — Intermediação do trabalho remunerado de recuperandos.
+- [OJN 006/CPPGE/2022](pgemt-ojn-2022-6.md) — Reequilíbrio do contrato de fornecimento de material betuminoso.
+- [OJN 007/CPPGE/2022](pgemt-ojn-2022-7.md) — Termo de cooperação técnica.
+- [OJN 008/CPPGE/2022](pgemt-ojn-2022-8.md) — Convênio do Mais MT para pavimentação em município selecionado.
+- [OJN 009/CPPGE/2022](pgemt-ojn-2022-9.md) — Prorrogação em hipótese de dispensa sob a Lei nº 13.303/2016. O objeto aparece incompleto no rótulo do catálogo.
+- [OJN 010/CPPGE/2022](pgemt-ojn-2022-10.md) — Alteração do índice de reajuste com base nas Resoluções CONDES nº 001/2021 e 005/2021.
+- [OJN 011/CPPGE/2022](pgemt-ojn-2022-11.md) — Convênio municipal de iluminação pública do Programa MT Iluminado.
+- [OJN 012/CPPGE/2022](pgemt-ojn-2022-12.md) — Convênio municipal do Programa SER Família Habitação.
+- [OJN 013/CPPGE/2022](pgemt-ojn-2022-13.md) — Inexigibilidade para contratação de bens e serviços de baixo valor.
+- [OJN 014/CPPGE/2022](pgemt-ojn-2022-14.md) — Compensação de créditos e débitos contratuais com fornecedores antes da cobrança judicial.
+- [OJN 001/CPPGE/2023](pgemt-ojn-2023-1.md) — Prorrogação de execução e vigência de contratos por escopo sob a Lei nº 8.666/1993.
+- [OJN 002/CPPGE/2023](pgemt-ojn-2023-2.md) — Uso de ata de registro de preços por órgão participante.
+- [OJN 003/CPPGE/2023](pgemt-ojn-2023-3.md) — Prorrogação de locação de imóvel.
+- [OJN 005/CPPGE/2023](pgemt-ojn-2023-5.md) — Indenização por locação de veículo.
+- [OJN 009/CPPGE/2023](pgemt-ojn-2023-9.md) — Inexigibilidade de licitação em contratação de baixo valor.
+- [OJN 010/CPPGE/2023](pgemt-ojn-2023-10.md) — Aditivo para alterar a contrapartida municipal em convênio.
+- [OJN 011/CPPGE/2023](pgemt-ojn-2023-11.md) — Prorrogação de credenciamento de serviços médico-hospitalares do MT Saúde sob a Lei nº 8.666/1993.
+- [OJN 012/CPPGE/2023](pgemt-ojn-2023-12.md) — Reajuste e repactuação de contratos sob a Lei nº 14.133/2021.
+- [OJN 013/CPPGE/2023](pgemt-ojn-2023-13.md) — Aditivo a convênios municipais do SER Família Habitação.
+- [OJN 014/CPPGE/2023](pgemt-ojn-2023-14.md) — Termo de fomento com recursos de emenda parlamentar impositiva.
+- [OJN 015/CPPGE/2023](pgemt-ojn-2023-15.md) — Adesão de órgão não participante a ata de registro de preços sob a Lei nº 8.666/1993.
+- [OJN 016/CPPGE/2023](pgemt-ojn-2023-16.md) — Contratação direta emergencial pela Secretaria Municipal de Saúde de Cuiabá sob intervenção estadual.
+- [OJN 017/CPPGE/2023](pgemt-ojn-2023-17.md) — Pagamento indenizatório pela Secretaria Municipal de Saúde de Cuiabá e pela Empresa Cuiabana de Saúde Pública sob intervenção estadual.
+- [OJN 018/CPPGE/2023](pgemt-ojn-2023-18.md) — Contratação direta emergencial pela Empresa Cuiabana de Saúde Pública sob intervenção estadual.
+- [OJN 019/CPPGE/2023](pgemt-ojn-2023-19.md) — Intermediação de trabalho de recuperandos para empresas privadas.
+- [OJN 020/CPPGE/2023](pgemt-ojn-2023-20.md) — Adesão a credenciamento de serviços médico-hospitalares contínuos do MT Saúde.
+- [OJN 001/CPPGE/2024](pgemt-ojn-2024-1.md) — Regularização fundiária urbana de imóveis oriundos da COHAB-MT.
+- [OJN 002/CPPGE/2024](pgemt-ojn-2024-2.md) — Prorrogação de contratos por escopo sob a Lei nº 14.133/2021.
+- [OJN 003/CPPGE/2024](pgemt-ojn-2024-3.md) — Doação de bens móveis servíveis da SEDUC a municípios.
+- [OJN 006/CPPGE/2024](pgemt-ojn-2024-6.md) — Substituição de marca de medicamento em ata de registro de preços ou contrato.
+- [OJN 007/CPPGE/2024](pgemt-ojn-2024-7.md) — Reajuste e repactuação por apostilamento sob a Lei nº 14.133/2021.
+- [OJN 001/CPPGE/2025](pgemt-ojn-001-cppge-2025.md) — Alteração de jornada em contratos temporários de profissionais de educação profissional e tecnológica.
+- [OJN 002/CPPGE/2025](pgemt-ojn-002-2025.md) — Cessão de uso de bens móveis entre órgãos e entidades sob a Lei Estadual nº 11.109/2020.
+- [OJN 003/CPPGE/2025](pgemt-ojn-003-2025.md) — Uso, por entidades privadas sem fins lucrativos, de 441 bens móveis em estoque da Secretaria de Agricultura Familiar.
+- [OJN 006/CPPGE/2025](pgemt-ojn-006-2025.md) — Formalização da doação de bens do Programa MT Produtivo – Mecanização.
+- [OJN 007/CPPGE/2025](pgemt-ojn-007-2025.md) — Adesão inicial e prorrogação do credenciamento hospitalar contínuo no Mato Grosso Saúde.
+- [OJN 008/CPPGE/2025](pgemt-ojn-008-2025.md) — Adesão inicial e prorrogação do credenciamento de atendimento domiciliar no Mato Grosso Saúde.
+- [OJN 009/CPPGE/2025](pgemt-ojn-009-cppge-2025.md) — Adesão inicial e prorrogação do credenciamento de apoio diagnóstico e terapia e de oncologia no Mato Grosso Saúde.
+- [OJN 010/CPPGE/2025](pgemt-ojn-010-2025.md) — Adesão inicial e prorrogação do credenciamento de fornecedores de órteses, próteses, materiais especiais e equipamentos cirúrgicos no Mato Grosso Saúde.
+- [OJN 001/CPPGE/2026](pgemt-ojn-001-2026.md) — Aproveitamento de candidatos de processo seletivo simplificado em outra localidade ou por outro órgão para contratação temporária.
+- [OJN 002/CPPGE/2026](pgemt-ojn-002-2026.md) — Aplicação da Emenda Constitucional nº 138/2025 à acumulação de cargos com o de professor.
+- [OJN 003/CPPGE/2026](pgemt-ojn-003-2026.md) — Doação de nebulizadores motorizados pela Secretaria de Saúde a municípios para combate a arboviroses.
+- [OJN 004/CPPGE/2026](pgemt-ojn-004-2026.md) — Compra emergencial de medicamentos para início ou continuidade do cumprimento de ordem judicial.
+- [OJN 005/CPPGE/2026](pgemt-ojn-005-2026.md) — Adesão a atas de registro de preços para aquisição de medicamentos, insumos, suprimentos e equipamentos de saúde.
+- [OJN 006/CPPGE/2026](pgemt-ojn-006-cppge-2026.md) — Doação a municípios e consórcios de caminhões e caçambas para gestão de resíduos sólidos.
+- [OJN 007/CPPGE/2026](pgemt-ojn-007-2026.md) — Apuração administrativa de supressão não autorizada de horários no transporte coletivo, especialmente no trecho Cuiabá–Várzea Grande.
+- [OJN 008/CPPGE/2026](pgemt-ojn-008-2026.md) — Adesão inicial e prorrogação do credenciamento de auditoria especializada em saúde.
+- [OJN 009/CPPGE/2026](pgemt-ojn-009-2026.md) — Pagamento por indenização pelo fornecimento de alimentação preparada.
+
+## Complementos do catálogo
+
+- [OJN 004/CPPGE/2023](pgemt-ojn-2023-4.md) — Pagamento por indenização pela continuidade do uso de imóvel após o término da locação.
+- [OJN 006/CPPGE/2023](pgemt-ojn-2023-6.md) — Prorrogação de vigência de serviços e fornecimentos contínuos e dispensa de parecer.
+- [OJN 007/CPPGE/2023](pgemt-ojn-2023-7.md) — Compra direta de medicamentos para atendimento inicial de ordem judicial.
+- [OJN 008/CPPGE/2023](pgemt-ojn-2023-8.md) — Dispensa de licitação para contratação de baixo valor.
+- [OJN 004/CPPGE/2024](pgemt-ojn-2024-4.md) — Rescisão de contrato temporário de professor da SECITECI.
+- [OJN 005/CPPGE/2024](pgemt-ojn-2024-5.md) — Aumento da carga horária de professor temporário da SECITECI.
+
+## Inventário histórico de arquivos
+
 Inventário parcial a partir do [catálogo da PGE/MT](https://www.pge.mt.gov.br/) (página de orientações/pareceres capturada em 04/11/2026). **Nenhum inteiro teor publicado nesta PR.**
 
 PDFs OJN com captura dual coincidente: **33** (total 87 páginas físicas).

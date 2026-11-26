@@ -1,0 +1,71 @@
+# Deliberações de imputação de débito do TCM-BA
+
+- [Deliberação de imputação de débito nº PCO09730e25APR](tcmba-imputacao-debito-09730e25.md) · Barra do Mendes.
+- [Deliberação de imputação de débito nº PCO09782e25APR](tcmba-imputacao-debito-09782e25.md) · Conde.
+- [Deliberação de imputação de débito nº PCO09654e25APR](tcmba-imputacao-debito-09654e25.md) · Firmino Alves.
+- [Deliberação de imputação de débito nº PCO09531e24APR](tcmba-imputacao-debito-09531e24.md) · Taperoá.
+- [Deliberação de imputação de débito nº PCO09917e25APR](tcmba-imputacao-debito-09917e25.md) · Morro do Chapéu.
+- [Deliberação de imputação de débito nº PCO09893e25APR](tcmba-imputacao-debito-09893e25.md) · Presidente Tancredo Neves.
+- [Deliberação de imputação de débito nº PCO12515e25APR](tcmba-imputacao-debito-12515e25.md) · Mulungu do Morro.
+- [Deliberação de imputação de débito nº PCO09809e25APR](tcmba-imputacao-debito-09809e25.md) · Souto Soares.
+- [Deliberação de imputação de débito nº PCO09970e25REC](tcmba-imputacao-debito-09970e25.md) · Luís Eduardo Magalhães.
+- [Deliberação de imputação de débito nº PCO09815e25APR](tcmba-imputacao-debito-09815e25.md) · Teixeira de Freitas.
+- [Deliberação de imputação de débito nº PCO07662e24APR](tcmba-imputacao-debito-07662e24.md) · Ibotirama.
+- [Deliberação de imputação de débito nº PCO09837e25APR](tcmba-imputacao-debito-09837e25.md) · Várzea do Poço.
+- [Deliberação de imputação de débito nº PCO10019e25APR](tcmba-imputacao-debito-10019e25.md) · Candeal.
+- [Deliberação de imputação de débito nº PCO09763e25APR](tcmba-imputacao-debito-09763e25.md) · Ibitiara.
+- [Deliberação de imputação de débito nº PCO09712e25APR](tcmba-imputacao-debito-09712e25.md) · Ipirá.
+- [Deliberação de imputação de débito nº PCO10011e25APR](tcmba-imputacao-debito-10011e25.md) · Aramari.
+- [Deliberação de imputação de débito nº PCO10018e25APR](tcmba-imputacao-debito-10018e25.md) · Jacaraci.
+- [Deliberação de imputação de débito nº PCO08016e23APR](tcmba-imputacao-debito-08016e23.md) · Xique-Xique.
+- [Deliberação de imputação de débito nº PCO07572e24APR](tcmba-imputacao-debito-07572e24.md) · Caatiba.
+- [Deliberação de imputação de débito nº PCO09884e25APR](tcmba-imputacao-debito-09884e25.md) · Planalto.
+- [Deliberação de imputação de débito nº PCO07729e24APR](tcmba-imputacao-debito-07729e24.md) · Macarani.
+- [Deliberação de imputação de débito nº PCO09784e25APR](tcmba-imputacao-debito-09784e25.md) · Mansidão.
+- [Deliberação de imputação de débito nº PCO09923e25APR](tcmba-imputacao-debito-09923e25.md) · Muquém do São Francisco.
+- [Deliberação de imputação de débito nº PCO09982e25APR](tcmba-imputacao-debito-09982e25.md) · Guanambi.
+- [Deliberação de imputação de débito nº PCO09113e24APR](tcmba-imputacao-debito-09113e24.md) · Santa Brígida.
+- [Deliberação de imputação de débito nº PCO09818e25APR](tcmba-imputacao-debito-09818e25.md) · Cordeiros.
+- [Deliberação de imputação de débito nº PCO07868e23APR](tcmba-imputacao-debito-07868e23.md) · Mortugaba.
+- [Deliberação de imputação de débito nº PCO07772e24APR](tcmba-imputacao-debito-07772e24.md) · Olindina.
+- [Deliberação de imputação de débito nº PCO09638e25APR](tcmba-imputacao-debito-09638e25.md) · Cardeal da Silva.
+- [Deliberação de imputação de débito nº PCO10003e25APR](tcmba-imputacao-debito-10003e25.md) · Caém.
+- [Deliberação de imputação de débito nº PCO09911e25APR](tcmba-imputacao-debito-09911e25.md) · São José da Vitória.
+- [Deliberação de imputação de débito nº PCO07976e23APR](tcmba-imputacao-debito-07976e23.md) · Serra Preta.
+- [Deliberação de imputação de débito nº PCO09945e25APR](tcmba-imputacao-debito-09945e25.md) · Aurelino Leal.
+- [Deliberação de imputação de débito nº PCO19552e25APR](tcmba-imputacao-debito-19552e25.md) · Novo Triunfo.
+- [Deliberação de imputação de débito nº PCO09900e25APR](tcmba-imputacao-debito-09900e25.md) · Madre de Deus.
+- [Deliberação de imputação de débito nº PCO07731e23APR](tcmba-imputacao-debito-07731e23.md) · Érico Cardoso.
+- [Deliberação de imputação de débito nº PCO07723e24APR](tcmba-imputacao-debito-07723e24.md) · Lapão.
+- [Deliberação de imputação de débito nº PCO09851e25APR](tcmba-imputacao-debito-09851e25.md) · Salinas da Margarida.
+- [Deliberação de imputação de débito nº PCO23226e25APR](tcmba-imputacao-debito-23226e25.md) · Itapebi.
+- [Deliberação de imputação de débito nº PCO07601e24APR](tcmba-imputacao-debito-07601e24.md) · Caturama.
+- [Deliberação de imputação de débito nº PCO12014e22APR](tcmba-imputacao-debito-12014e22.md) · Itororó.
+- [Deliberação de imputação de débito nº PCO07721e24APR](tcmba-imputacao-debito-07721e24.md) · Lajedo do Tabocal.
+- [Deliberação de imputação de débito nº PCO07986e23APR](tcmba-imputacao-debito-07986e23.md) · Teixeira de Freitas.
+- [Deliberação de imputação de débito nº PCO12062e22APR](tcmba-imputacao-debito-12062e22.md) · Macururé.
+- [Deliberação de imputação de débito nº PCO07660e24APR](tcmba-imputacao-debito-07660e24.md) · Ibitiara.
+- [Deliberação de imputação de débito nº PCO07809e24APR](tcmba-imputacao-debito-07809e24.md) · Ribeira do Amparo.
+- [Deliberação de imputação de débito nº PCO07661e23APR](tcmba-imputacao-debito-07661e23.md) · Prefeitura Municipal de Cabaceiras do Paraguaçu.
+- [Deliberação de imputação de débito nº PCO09951e25APR](tcmba-imputacao-debito-09951e25.md) · Senhor do Bonfim.
+- [Deliberação de imputação de débito nº PCO11954e22APR](tcmba-imputacao-debito-11954e22.md) · Fátima.
+- [Deliberação de imputação de débito nº PCO07756e24APR](tcmba-imputacao-debito-07756e24.md) · Mucuri.
+- [Deliberação de imputação de débito nº PCO09656e25APR](tcmba-imputacao-debito-09656e25.md) · Formosa do Rio Preto.
+- [Deliberação de imputação de débito nº PCO07841e24APR](tcmba-imputacao-debito-07841e24.md) · São Miguel das Matas.
+- [Deliberação de imputação de débito nº PCO07855e24APR](tcmba-imputacao-debito-07855e24.md) · Sítio do Mato.
+- [Deliberação de imputação de débito nº PCO07531e24APR](tcmba-imputacao-debito-07531e24.md) · Andorinha.
+- [Deliberação de imputação de débito nº PCO07865e24REC](tcmba-imputacao-debito-07865e24.md) · Teodoro Sampaio.
+- [Deliberação de imputação de débito nº PCO07702e24APR](tcmba-imputacao-debito-07702e24.md) · Iuiu.
+- [Deliberação de imputação de débito nº PCO09869e21APR](tcmba-imputacao-debito-09869e21.md) · Jeremoabo.
+- [Deliberação de imputação de débito nº PCO07687e23APR](tcmba-imputacao-debito-07687e23.md) · Catu.
+- [Deliberação de imputação de débito nº PCO07591e24APR](tcmba-imputacao-debito-07591e24.md) · Cansanção.
+- [Deliberação de Imputação de Débito nº PCO10032e25APR](tcmba-imputacao-debito-10032e25.md) · Prefeitura Municipal de Miguel Calmon.
+- [Deliberação de Imputação de Débito nº PCO09896e25APR](tcmba-imputacao-debito-09896e25.md) · Prefeitura Municipal de Macajuba.
+- [Deliberação de Imputação de Débito nº PCO09879e25APR](tcmba-imputacao-debito-09879e25.md) · Prefeitura Municipal de Cabaceiras do Paraguaçu.
+- [Deliberação de Imputação de Débito nº PCO12216e22APR](tcmba-imputacao-debito-12216e22.md) · Prefeitura Municipal de Tucano.
+- [Deliberação de Imputação de Débito nº PCO07757e24APR](tcmba-imputacao-debito-07757e24.md) · Prefeitura Municipal de Mundo Novo.
+- [Deliberação de Imputação de Débito nº PCO09680e25APR](tcmba-imputacao-debito-09680e25.md) · Lagoa Real.
+- [Deliberação de Imputação de Débito nº PCO09808e25APR](tcmba-imputacao-debito-09808e25.md) · Sobradinho.
+- [Deliberação de Imputação de Débito nº PCO07797e24APR](tcmba-imputacao-debito-07797e24.md) · Ponto Novo.
+- [Deliberação de Imputação de Débito nº PCO09770e25APR](tcmba-imputacao-debito-09770e25.md) · Catu.
+- [Deliberação de Imputação de Débito nº PCO07849e23APR](tcmba-imputacao-debito-07849e23.md) · Mairi.

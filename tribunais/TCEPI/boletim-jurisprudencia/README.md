@@ -1,0 +1,116 @@
+# TCE-PI · Boletins de jurisprudência
+
+[Voltar ao órgão](../) · [Catálogo oficial](https://www.tcepi.tc.br/publicacoes/boletins-de-jurisprudencia/). Consulta em 25/11/2026.
+
+O inventário reúne 106 edições mensais, a edição consolidada de agosto a dezembro de 2017 e uma retificação de edições de 2021. Cada ficha corresponde a uma publicação editorial.
+
+| Edição | PDF oficial |
+| --- | --- |
+| [Outubro de 2026](tcepi-boletim-jurisprudencia-outubro-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/11/Boletim-Outubro-2026.pdf) |
+| [Setembro de 2026](tcepi-boletim-jurisprudencia-setembro-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/10/Boletim-Setembro-2026.pdf) |
+| [Agosto de 2026](tcepi-boletim-jurisprudencia-agosto-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/09/boletim-agosto-2026.pdf) |
+| [Julho de 2026](tcepi-boletim-jurisprudencia-julho-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/08/boletim-julho-2026.pdf) |
+| [Junho de 2026](tcepi-boletim-jurisprudencia-junho-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/07/boletim-junho-2026.pdf) |
+| [Maio de 2026](tcepi-boletim-jurisprudencia-maio-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/06/boletim-maio-2026.pdf) |
+| [Abril de 2026](tcepi-boletim-jurisprudencia-abril-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/05/Boletim-Abril-2026.pdf) |
+| [Março de 2026](tcepi-boletim-jurisprudencia-marco-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/04/Boletim-Marco-2026.pdf) |
+| [Fevereiro de 2026](tcepi-boletim-jurisprudencia-fevereiro-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/03/Boletim-Fevereiro-2026.pdf) |
+| [Janeiro de 2026](tcepi-boletim-jurisprudencia-janeiro-2026.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/02/boletim-janeiro-2026.pdf) |
+| [Dezembro de 2025](tcepi-boletim-jurisprudencia-dezembro-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2026/01/boletim-dezembro-2025.pdf) |
+| [Novembro de 2025](tcepi-boletim-jurisprudencia-novembro-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/12/Boletim-Novembro-2025.pdf) |
+| [Outubro de 2025](tcepi-boletim-jurisprudencia-outubro-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/11/Boletim-Outubro-2025.pdf) |
+| [Setembro de 2025](tcepi-boletim-jurisprudencia-setembro-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/10/Boletim-Setembro-2025.pdf) |
+| [Agosto de 2025](tcepi-boletim-jurisprudencia-agosto-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/09/boletim-agosto-2025.pdf) |
+| [Julho de 2025](tcepi-boletim-jurisprudencia-julho-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/08/boletim-julho-2025.pdf) |
+| [Junho de 2025](tcepi-boletim-jurisprudencia-junho-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/07/boletim-junho-2025.pdf) |
+| [Maio de 2025](tcepi-boletim-jurisprudencia-maio-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/06/boletim-maio-2025.pdf) |
+| [Abril de 2025](tcepi-boletim-jurisprudencia-abril-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/05/boletim-abril-2025.pdf) |
+| [Março de 2025](tcepi-boletim-jurisprudencia-marco-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/04/boletim-marco-2025.pdf) |
+| [Fevereiro de 2025](tcepi-boletim-jurisprudencia-fevereiro-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/03/boletim-fevereiro-2025.pdf) |
+| [Janeiro de 2025](tcepi-boletim-jurisprudencia-janeiro-2025.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/02/boletim-janeiro-2025.pdf) |
+| [Dezembro de 2024](tcepi-boletim-jurisprudencia-dezembro-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2025/01/Boletim-DEZEMBRO-2024.pdf) |
+| [Novembro de 2024](tcepi-boletim-jurisprudencia-novembro-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/12/boletim-novembro-2024.pdf) |
+| [Outubro de 2024](tcepi-boletim-jurisprudencia-outubro-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/11/Boletim-OUTUBRO-2024.pdf) |
+| [Setembro de 2024](tcepi-boletim-jurisprudencia-setembro-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/10/boletim-setembro-2024.pdf) |
+| [Agosto de 2024](tcepi-boletim-jurisprudencia-agosto-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/09/boletim-agosto-2024.pdf) |
+| [Julho de 2024](tcepi-boletim-jurisprudencia-julho-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/08/Boletim-JULHO-2024.pdf) |
+| [Junho de 2024](tcepi-boletim-jurisprudencia-junho-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/07/boletim_juris_05_jun_2024.pdf) |
+| [Maio de 2024](tcepi-boletim-jurisprudencia-maio-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/06/boletim_juris_05_mai_2024.pdf) |
+| [Abril de 2024](tcepi-boletim-jurisprudencia-abril-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/05/Boletim-de-Jurisprudencia-TCE-PI-Abril-2024.pdf) |
+| [Março de 2024](tcepi-boletim-jurisprudencia-marco-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/04/Boletim_Juris_03_MAR_2024.pdf) |
+| [Fevereiro de 2024](tcepi-boletim-jurisprudencia-fevereiro-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/03/Boletim_Juris_02_FEV_2024.pdf) |
+| [Janeiro de 2024](tcepi-boletim-jurisprudencia-janeiro-2024.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/02/Boletim_Juris_01_JAN_2024-1.pdf) |
+| [Dezembro de 2023](tcepi-boletim-jurisprudencia-dezembro-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2024/01/Boletim_Jurisprudencia_12_DEZ_2023.pdf) |
+| [Novembro de 2023](tcepi-boletim-jurisprudencia-novembro-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/12/Boletim_Jurisprudencia_11_NOV_2023.pdf) |
+| [Outubro de 2023](tcepi-boletim-jurisprudencia-outubro-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/11/Boletim_Jurisprudencia_10_OUT_2023.pdf) |
+| [Setembro de 2023](tcepi-boletim-jurisprudencia-setembro-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/10/Boletim_Jurisprudencia_09_SET_2023.pdf) |
+| [Agosto de 2023](tcepi-boletim-jurisprudencia-agosto-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/09/Boletim_Jurisprudencia_08_AGO_2023.pdf) |
+| [Julho de 2023](tcepi-boletim-jurisprudencia-julho-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/08/Boletim_Jurisprudencia_07_JUL_2023.pdf) |
+| [Junho de 2023](tcepi-boletim-jurisprudencia-junho-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/07/Boletim_Jurisprudencia_06_JUN_2023.pdf) |
+| [Maio de 2023](tcepi-boletim-jurisprudencia-maio-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/06/Boletim_Jurisprudencia_05_MAI_2023.pdf) |
+| [Abril de 2023](tcepi-boletim-jurisprudencia-abril-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/05/Boletim_Jurisprudencia_04_ABR_2023.pdf) |
+| [Março de 2023](tcepi-boletim-jurisprudencia-marco-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/04/Boletim_Jurisprudencia_03_FMAR_2023.pdf) |
+| [Fevereiro de 2023](tcepi-boletim-jurisprudencia-fevereiro-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/03/Boletim_Jurisprudencia_02_FEV_2023.pdf) |
+| [Janeiro de 2023](tcepi-boletim-jurisprudencia-janeiro-2023.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/02/Boletim_Jurisprudencia_01_JAN_2023.pdf) |
+| [Dezembro de 2022](tcepi-boletim-jurisprudencia-dezembro-2022.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/01/Boletim_Jurisprudencia_12_DEZ_2022.pdf) |
+| [Novembro de 2022](tcepi-boletim-jurisprudencia-novembro-2022.md) | [PDF](https://www.tcepi.tc.br/wp-content/uploads/2023/01/Boletim_Jurisprudencia_11_NOV_2022.pdf) |
+| [Outubro de 2022](tcepi-boletim-jurisprudencia-outubro-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/11/Boletim_Jurisprudencia_10_OUT_2022.pdf) |
+| [Setembro de 2022](tcepi-boletim-jurisprudencia-setembro-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/10/Boletim_Jurisprudencia_09_SET_2022.pdf) |
+| [Agosto de 2022](tcepi-boletim-jurisprudencia-agosto-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/09/Boletim_Jurisprudencia_08_AGO_2022.pdf) |
+| [Julho de 2022](tcepi-boletim-jurisprudencia-julho-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/09/Boletim_Jurisprudencia_07_JUL_2022.pdf) |
+| [Junho de 2022](tcepi-boletim-jurisprudencia-junho-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/07/Boletim_Jurisprudencia_06_JUN_2022.pdf) |
+| [Maio de 2022](tcepi-boletim-jurisprudencia-maio-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/06/Boletim_Jurisprudencia_05_MAI_2022.pdf) |
+| [Abril de 2022](tcepi-boletim-jurisprudencia-abril-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/05/Boletim_Jurisprudencia_04_ABR_2022.pdf) |
+| [Março de 2022](tcepi-boletim-jurisprudencia-marco-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/04/Boletim_Jurisprudencia_03_MARV_2022.pdf) |
+| [Fevereiro de 2022](tcepi-boletim-jurisprudencia-fevereiro-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/03/Boletim_Jurisprudencia_02_FEV_2022.pdf) |
+| [Janeiro de 2022](tcepi-boletim-jurisprudencia-janeiro-2022.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/02/Boletim_Jurisprudencia_01_JAN_2022.pdf) |
+| [Dezembro de 2021](tcepi-boletim-jurisprudencia-dezembro-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/01/Boletim_Jurisprudencia_12_DEZ_2021.pdf) |
+| [Novembro de 2021](tcepi-boletim-jurisprudencia-novembro-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/12/Boletim_Jurisprudencia_11_NOV_2021.pdf) |
+| [Outubro de 2021](tcepi-boletim-jurisprudencia-outubro-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/11/Boletim_Jurisprudencia_10_OUT_2021.pdf) |
+| [Setembro de 2021](tcepi-boletim-jurisprudencia-setembro-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/10/Boletim_Jurisprudencia_09_SET_2021.pdf) |
+| [Agosto de 2021](tcepi-boletim-jurisprudencia-agosto-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/09/Boletim_Jurisprudencia_08_AGO_2021.pdf) |
+| [Julho de 2021](tcepi-boletim-jurisprudencia-julho-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/08/Boletim_Jurisprudencia_07_JUL_2021.pdf) |
+| [Junho de 2021](tcepi-boletim-jurisprudencia-junho-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/07/Boletim_Jurisprudencia__06_JUN_2021.pdf) |
+| [Maio de 2021](tcepi-boletim-jurisprudencia-maio-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/06/Boletim_Jurisprudencia_MAI_2021.pdf) |
+| [Abril de 2021](tcepi-boletim-jurisprudencia-abril-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/05/Boletim_Jurisprudencia_ABR_2021.pdf) |
+| [Março de 2021](tcepi-boletim-jurisprudencia-marco-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/04/Boletim_Juris_MAR_2021.pdf) |
+| [Fevereiro de 2021](tcepi-boletim-jurisprudencia-fevereiro-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/04/Boletim_Juris_FEV_2021.pdf) |
+| [Janeiro de 2021](tcepi-boletim-jurisprudencia-janeiro-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/04/Boletim_Juris_JAN_2021.pdf) |
+| [Dezembro de 2020](tcepi-boletim-jurisprudencia-dezembro-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/04/Boletim_Juris_DEZ_2020.pdf) |
+| [Novembro de 2020](tcepi-boletim-jurisprudencia-novembro-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2021/02/BOLETIM-NOVEMBRO-DE-2020-HIPERLINK.pdf) |
+| [Outubro de 2020](tcepi-boletim-jurisprudencia-outubro-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/11/BOLETIM-OUTUBRO-DE-2020-HIPERLINK.pdf) |
+| [Setembro de 2020](tcepi-boletim-jurisprudencia-setembro-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/10/BOLETIM-SETEMBRO-DE-2020.pdf) |
+| [Agosto de 2020](tcepi-boletim-jurisprudencia-agosto-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/09/BOLETIM-AGOSTO-DE-2020.pdf) |
+| [Julho de 2020](tcepi-boletim-jurisprudencia-julho-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/08/BOLETIM-JULHO-DE-2020.pdf) |
+| [Junho de 2020](tcepi-boletim-jurisprudencia-junho-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/07/BOLETIM-TCE-JUNHO-DE-2020.pdf) |
+| [Maio de 2020](tcepi-boletim-jurisprudencia-maio-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/06/BOLETIM-TCE-maio-DE-2020.pdf) |
+| [Abril de 2020](tcepi-boletim-jurisprudencia-abril-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/05/BOLETIM-TCE-ABRIL-DE-2020.pdf) |
+| [Março de 2020](tcepi-boletim-jurisprudencia-marco-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/05/BOLETIM-TCE-MARCO-DE-2020.pdf) |
+| [Fevereiro de 2020](tcepi-boletim-jurisprudencia-fevereiro-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/05/BOLETIM-TCE-FEVEREIRO-DE-2020.pdf) |
+| [Janeiro de 2020](tcepi-boletim-jurisprudencia-janeiro-2020.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/02/BOLETIM-TCE-JANEIRO-DE-2020.pdf) |
+| [Dezembro de 2019](tcepi-boletim-jurisprudencia-dezembro-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/01/BOLETIM-TCE-DEZEMBRO-DE-2019.pdf) |
+| [Novembro de 2019](tcepi-boletim-jurisprudencia-novembro-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2020/01/BOLETIM-TCE-NOVEMBRO-DE-2019.pdf) |
+| [Outubro de 2019](tcepi-boletim-jurisprudencia-outubro-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/11/BOLETIM-TCE-OUTUBRO-DE-2019.pdf) |
+| [Setembro de 2019](tcepi-boletim-jurisprudencia-setembro-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/11/BOLETIM-TCE-SETEMBRO-DE-2019.pdf) |
+| [Agosto de 2019](tcepi-boletim-jurisprudencia-agosto-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/10/BOLETIM-TCE-AGOSTO-DE-2019.pdf) |
+| [Julho de 2019](tcepi-boletim-jurisprudencia-julho-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/09/BOLETIM-TCE-JULHO-DE-2019.pdf) |
+| [Junho de 2019](tcepi-boletim-jurisprudencia-junho-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/08/BOLETIM-TCE-JUNHO-DE-2019.pdf) |
+| [Maio de 2019](tcepi-boletim-jurisprudencia-maio-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/07/BOLETIM-TCE-MAIO-DE-2019.pdf) |
+| [Abril de 2019](tcepi-boletim-jurisprudencia-abril-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/07/BOLETIM-TCE-ABRIL-DE-2019-10-07.pdf) |
+| [Março de 2019](tcepi-boletim-jurisprudencia-marco-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/05/BOLETIM-TCE-MARÇO-DE-2019-a.pdf) |
+| [Fevereiro de 2019](tcepi-boletim-jurisprudencia-fevereiro-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/04/BOLETIM-TCE-FEVEREIRO-DE-2019.pdf) |
+| [Janeiro de 2019](tcepi-boletim-jurisprudencia-janeiro-2019.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/03/BOLETIM-TCE-JANEIRO-DE-2019.pdf) |
+| [Dezembro de 2018](tcepi-boletim-jurisprudencia-dezembro-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/03/BOLETIM-TCE-DEZEMBRO-DE-2018.pdf) |
+| [Novembro de 2018](tcepi-boletim-jurisprudencia-novembro-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2019/03/BOLETIM-TCE-NOVEMBRO-DE-2018.pdf) |
+| [Outubro de 2018](tcepi-boletim-jurisprudencia-outubro-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/11/Boletim-outubro-de-2018.pdf) |
+| [Setembro de 2018](tcepi-boletim-jurisprudencia-setembro-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/10/Boletim-setembro-de-2018.pdf) |
+| [Agosto de 2018](tcepi-boletim-jurisprudencia-agosto-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/09/BOLETIM-TCE-AGOSTO-DE-2018.pdf) |
+| [Julho de 2018](tcepi-boletim-jurisprudencia-julho-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/09/BOLETIM-TCE-JULHO-DE-2018.pdf) |
+| [Junho de 2018](tcepi-boletim-jurisprudencia-junho-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/07/boletim-JUNHO.pdf) |
+| [Maio de 2018](tcepi-boletim-jurisprudencia-maio-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/06/boletim_MAIO.pdf) |
+| [Abril de 2018](tcepi-boletim-jurisprudencia-abril-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/05/boletim-2018-abril.pdf) |
+| [Março de 2018](tcepi-boletim-jurisprudencia-marco-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/04/boletim-2018-marco.pdf) |
+| [Fevereiro de 2018](tcepi-boletim-jurisprudencia-fevereiro-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/03/boletim-fev.pdf) |
+| [Janeiro de 2018](tcepi-boletim-jurisprudencia-janeiro-2018.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/02/boletim-janeiro-2018.pdf) |
+| [Retificação dos boletins de agosto, outubro e dezembro de 2021](tcepi-boletim-jurisprudencia-retificacao-2021.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2022/03/Boletim_Jurisprudencia_RETIFICACAO_2021.pdf) |
+| [Agosto a dezembro de 2017](tcepi-boletim-jurisprudencia-agosto-dezembro-2017.md) | [PDF](https://www.tce.pi.gov.br/wp-content/uploads/2018/02/boletins-AGOSTO-DEZEMBRO-CONSOLIDADO.pdf) |

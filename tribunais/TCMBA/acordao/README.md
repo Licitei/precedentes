@@ -1,0 +1,460 @@
+# Acórdãos do TCM-BA
+
+- [Acórdão nº 16696e22APR](tcmba-acordao-16696e22.md) · Prefeitura Municipal de Banzaê.
+- [Acórdão nº 19950e22APR](tcmba-acordao-19950e22.md) · Prefeitura Municipal de Santa Luzia.
+- [Acórdão nº 03264e24APR](tcmba-acordao-03264e24.md) · Câmara Municipal de Santaluz.
+- [Acórdão nº 31023e23APR](tcmba-acordao-31023e23.md) · Prefeitura Municipal de Itapicuru.
+- [Acórdão nº 13931e23APR](tcmba-acordao-13931e23.md) · Prefeitura Municipal de São Francisco do Conde.
+- [Acórdão nº 10208e20APR](tcmba-acordao-10208e20.md) · Prefeitura Municipal de Fátima.
+- [Acórdão nº 18543e21APR](tcmba-acordao-18543e21.md) · Prefeitura Municipal de Cícero Dantas.
+- [Acórdão nº 09184e25APR](tcmba-acordao-09184e25.md) · Câmara Municipal de Antônio Gonçalves.
+- [Acórdão nº 09428e25APR](tcmba-acordao-09428e25.md) · Câmara Municipal de Muquém do São Francisco.
+- [Acórdão nº 09353e25APR](tcmba-acordao-09353e25.md) · Câmara Municipal de Itaparica.
+- [Acórdão nº 09406e25APR](tcmba-acordao-09406e25.md) · Câmara Municipal de Mansidão.
+- [Acórdão nº 09437e25APR](tcmba-acordao-09437e25.md) · Câmara Municipal de Nova Itarana.
+- [Acórdão nº 09544e25APR](tcmba-acordao-09544e25.md) · Câmara Municipal de Tapiramutá.
+- [Acórdão nº 15674e22APR](tcmba-acordao-15674e22.md) · Prefeitura Municipal de Mata de São João.
+- [Acórdão nº 00014e21APR](tcmba-acordao-00014e21.md) · Prefeitura Municipal de Pé de Serra.
+- [Acórdão nº 11732e21APR](tcmba-acordao-11732e21.md) · Prefeitura Municipal de Salvador.
+- [Acórdão nº 02084e21APR](tcmba-acordao-02084e21.md) · Instituto de Previdência de Feira de Santana.
+- [Acórdão nº 02082e21APR](tcmba-acordao-02082e21.md) · Instituto de Previdência de Feira de Santana.
+- [Acórdão nº 26964e24APR](tcmba-acordao-26964e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 26664e23APR](tcmba-acordao-26664e23.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 22424e24APR](tcmba-acordao-22424e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 20814e24APR](tcmba-acordao-20814e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 16424e24APR](tcmba-acordao-16424e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 13894e24APR](tcmba-acordao-13894e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 13774e24APR](tcmba-acordao-13774e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 13909e234APR](tcmba-acordao-13909e23.md) · Prefeitura Municipal de Ilhéus.
+- [Acórdão nº 01927e24APR](tcmba-acordao-01927e24.md) · Câmara Municipal de Itapitanga.
+- [Acórdão nº 23296e24APR](tcmba-acordao-23296e24.md) · Câmara Municipal de Conde.
+- [Acórdão nº 26047e24APR](tcmba-acordao-26047e24.md) · Câmara Municipal de Caetité.
+- [Acórdão nº 14938e25APR](tcmba-acordao-14938e25.md) · Prefeitura Municipal de Irará.
+- [Acórdão nº 25707e23APR](tcmba-acordao-25707e23.md) · Câmara Municipal de Santaluz.
+- [Acórdão nº 26038e24APR](tcmba-acordao-26038e24.md) · Prefeitura Municipal de Barra.
+- [Acórdão nº 31178e23APR](tcmba-acordao-31178e23.md) · Prefeitura Municipal de Uauá.
+- [Acórdão nº 28472e25APR](tcmba-acordao-28472e25.md) · Consórcio de Desenvolvimento Sustentável do Velho Chico, em Bom Jesus da Lapa.
+- [Acórdão nº 00855e26APR](tcmba-acordao-00855e26.md) · Prefeitura Municipal de Barrocas.
+- [Acórdão nº 13493e25APR](tcmba-acordao-13493e25.md) · Prefeitura Municipal de Ibitiara.
+- [Acórdão nº 13495e23APR](tcmba-acordao-13495e23.md) · Prefeitura Municipal de Ilhéus.
+- [Acórdão nº 00270e26APR](tcmba-acordao-00270e26.md) · Prefeitura Municipal de Várzea Nova.
+- [Acórdão nº 06563e26APR](tcmba-acordao-06563e26.md) · Prefeitura Municipal de Coribe.
+- [Acórdão nº 09186e25APR](tcmba-acordao-09186e25.md) · Câmara Municipal de Apuarema.
+- [Acórdão nº 08128e24APR](tcmba-acordao-08128e24.md) · Câmara Municipal de Juazeiro.
+- [Acórdão nº 08901e25APR](tcmba-acordao-08901e25.md) · Serviço Autônomo de Água e Esgoto de Riacho de Santana.
+- [Acórdão nº 09045e25APR](tcmba-acordao-09045e25.md) · Consórcio Interfederativo de Saúde da Costa do Descobrimento de Santa Cruz Cabrália.
+- [Acórdão nº 18437e25APR](tcmba-acordao-18437e25.md) · Fundação Hospitalar de Wenceslau Guimarães.
+- [Acórdão nº 09171e25APR](tcmba-acordao-09171e25.md) · Câmara Municipal de Alagoinhas.
+- [Acórdão nº 09515e25APR](tcmba-acordao-09515e25.md) · Câmara Municipal de São Gabriel.
+- [Acórdão nº 09567e25APR](tcmba-acordao-09567e25.md) · Câmara Municipal de Varzedo.
+- [Acórdão nº 07653e21APR](tcmba-acordao-07653e21.md) · Prefeitura Municipal de Cristópolis.
+- [Acórdão nº 26543e23APR](tcmba-acordao-26543e23.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 10439e24APR](tcmba-acordao-10439e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 08497e24APR](tcmba-acordao-08497e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 09552e21APR](tcmba-acordao-09552e21.md) · Instituto de Previdência Social dos Servidores Públicos Municipais de Filadélfia.
+- [Acórdão nº 31617e25APR](tcmba-acordao-31617e25.md) · Valença.
+- [Acórdão nº 08888e23APR](tcmba-acordao-08888e23.md) · Gavião.
+- [Acórdão nº 06810e23APR](tcmba-acordao-06810e23.md) · Jaborandi.
+- [Acórdão nº 20147e19APR](tcmba-acordao-20147e19.md) · Câmara Municipal de Morro do Chapéu.
+- [Acórdão nº 10107e23APR](tcmba-acordao-10107e23.md) · Prefeitura Municipal de Maetinga.
+- [Acórdão nº 12199e23APR](tcmba-acordao-12199e23.md) · Prefeitura Municipal de Prado.
+- [Acórdão nº 16330e20APR](tcmba-acordao-16330e20.md) · Prefeitura Municipal de Nazaré.
+- [Acórdão nº 00319-16APR](tcmba-acordao-00319-16.md) · Câmara Municipal de Irecê.
+- [Acórdão nº 09354e23APR](tcmba-acordao-09354e23.md) · Prefeitura Municipal de Sobradinho.
+- [Acórdão nº 11962e21APR](tcmba-acordao-11962e21.md) · Prefeitura Municipal de Ibiquera.
+- [Acórdão nº 12714e21APR](tcmba-acordao-12714e21.md) · Prefeitura Municipal de Ibiquera.
+- [Acórdão nº 12491e19APR](tcmba-acordao-12491e19.md) · Prefeitura Municipal de Mascote.
+- [Acórdão nº 09640e20REC](tcmba-acordao-08496e21.md) · Conceição do Coité.
+- [Acórdão nº 03480e22APR](tcmba-acordao-03480e22.md) · Itabuna.
+- [Acórdão nº 22992e21APR](tcmba-acordao-22992e21.md) · Riachão das Neves.
+- [Acórdão nº 02152e24APR](tcmba-acordao-02152e24.md) · Lauro de Freitas.
+- [Acórdão nº 01138e23APR](tcmba-acordao-01138e23.md) · Santaluz.
+- [Acórdão nº 30808e23APR](tcmba-acordao-30808e23.md) · Caetité.
+- [Acórdão nº 25897e24APR](tcmba-acordao-25897e24.md) · Canarana.
+- [Acórdão nº 13331e22APR](tcmba-acordao-13331e22.md) · Feira de Santana.
+- [Acórdão nº 00744e23APR](tcmba-acordao-00744e23.md) · Instituto de Previdência de Feira de Santana.
+- [Acórdão nº 00884e23APR](tcmba-acordao-00884e23.md) · Instituto de Previdência de Feira de Santana.
+- [Acórdão nº 00894e23APR](tcmba-acordao-00894e23.md) · Instituto de Previdência de Feira de Santana.
+- [Acórdão nº 01434e23APR](tcmba-acordao-01434e23.md) · Instituto de Previdência de Feira de Santana.
+- [Acórdão nº 08834e25APR](tcmba-acordao-08834e25.md) · Instituto de Previdência dos Servidores de Ibicoara.
+- [Acórdão nº 12834e24APR](tcmba-acordao-12834e24.md) · Instituto de Previdência dos Servidores de Ibicoara.
+- [Acórdão nº 12854e24APR](tcmba-acordao-12854e24.md) · Instituto de Previdência dos Servidores de Ibicoara.
+- [Acórdão nº 19302e22APR](tcmba-acordao-19302e22.md) · Instituto de Previdência dos Servidores Públicos de Morro do Chapéu.
+- [Acórdão nº 12724e23APR](tcmba-acordao-12724e23.md) · Instituto de Previdência de Ponto Novo.
+- [Acórdão nº 17944e21APR](tcmba-acordao-17944e21.md) · Instituto de Previdência de Ponto Novo.
+- [Acórdão nº 12507e25APR](tcmba-acordao-12507e25.md) · Fundo de Previdência Social dos Servidores Públicos de Tapiramutá.
+- [Acórdão nº 09334e25APR](tcmba-acordao-09334e25.md) · Câmara Municipal de Iraquara.
+- [Acórdão nº 09347e25APR](tcmba-acordao-09347e25.md) · Câmara Municipal de Itajuípe.
+- [Acórdão nº 09326e25APR](tcmba-acordao-09326e25.md) · Câmara Municipal de Ilhéus.
+- [Acórdão nº 09404e25APR](tcmba-acordao-09404e25.md) · Câmara Municipal de Malhada de Pedras.
+- [Acórdão nº 09450e25APR](tcmba-acordao-09450e25.md) · Câmara Municipal de Paripiranga.
+- [Acórdão nº 13173e25APR](tcmba-acordao-13173e25.md) · Câmara Municipal de Gentio do Ouro.
+- [Acórdão nº 04419e23APR](tcmba-acordao-04419e23.md) · Prefeitura Municipal de Ilhéus.
+- [Acórdão nº 25659e23APR](tcmba-acordao-25659e23.md) · Prefeitura Municipal de Santaluz.
+- [Acórdão nº 00765e25APR](tcmba-acordao-00765e25.md) · Câmara Municipal de Itapebi.
+- [Acórdão nº 05929e25APR](tcmba-acordao-05929e25.md) · Prefeitura Municipal de Central.
+- [Acórdão nº 13377e23APR](tcmba-acordao-13377e23.md) · Prefeitura Municipal de Gandu.
+- [Acórdão nº 12734e23APR](tcmba-acordao-12734e23.md) · Prefeitura Municipal de Brotas de Macaúbas.
+- [Acórdão nº 15073e23APR](tcmba-acordao-15073e23.md) · Prefeitura Municipal de Maiquinique.
+- [Acórdão nº 09167e25APR](tcmba-acordao-09167e25.md) · Adustina.
+- [Acórdão nº 09348e25APR](tcmba-acordao-09348e25.md) · Itamaraju.
+- [Acórdão nº 09361e25APR](tcmba-acordao-09361e25.md) · Itatim.
+- [Acórdão nº 09574e25APR](tcmba-acordao-09574e25.md) · Xique-Xique.
+- [Acórdão nº 09540e25APR](tcmba-acordao-09540e25.md) · Tanhaçu.
+- [Acórdão nº 09244e25APR](tcmba-acordao-09244e25.md) · Capim Grosso.
+- [Acórdão nº 09278e25APR](tcmba-acordao-09278e25.md) · Crisópolis.
+- [Acórdão nº 09296e25APR](tcmba-acordao-09296e25.md) · Formosa do Rio Preto.
+- [Acórdão nº 09314e25APR](tcmba-acordao-09314e25.md) · Ibipitanga.
+- [Acórdão nº 09315e25APR](tcmba-acordao-09315e25.md) · Ibiquera.
+- [Acórdão nº 02481e25PR](tcmba-acordao-02481e25.md) · Salvador, aposentadoria voluntária.
+- [Acórdão nº 05831e25APR](tcmba-acordao-05831e25.md) · Salvador, aposentadoria por invalidez.
+- [Acórdão nº 10331e24APR](tcmba-acordao-10331e24.md) · Salvador, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 27473e24APR](tcmba-acordao-27473e24.md) · Salvador, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 29165e23APR](tcmba-acordao-29165e23.md) · Serra do Ramalho, concessão de pensão.
+- [Acórdão nº 01381e23APR](tcmba-acordao-01381e23.md) · Feira de Santana, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 16863e23APR](tcmba-acordao-16863e23.md) · Juazeiro, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 07562e21APR](tcmba-acordao-07562e21.md) · Ribeirão do Largo, aposentadoria voluntária.
+- [Acórdão nº 25529e23APR](tcmba-acordao-25529e23.md) · Salvador, aposentadoria voluntária por idade.
+- [Acórdão nº 25569e23APR](tcmba-acordao-25569e23.md) · Salvador, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 25571e23APR](tcmba-acordao-25571e23.md) · Salvador, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 23072e22APR](tcmba-acordao-23072e22.md) · Várzea Nova, aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 23444e25APR](tcmba-acordao-23444e25.md) · Prefeitura Municipal de Apuarema.
+- [Acórdão nº 28211e23APR](tcmba-acordao-28211e23.md) · Consórcio Público Interfederativo de Saúde da Região de Barreiras.
+- [Acórdão nº 33455e25APR](tcmba-acordao-33455e25.md) · Prefeitura Municipal de Boa Vista do Tupim.
+- [Acórdão nº 03624e25APR](tcmba-acordao-03624e25.md) · Prefeitura Municipal de São Felipe.
+- [Acórdão nº 30152e25APR](tcmba-acordao-30152e25.md) · Ituberá.
+- [Acórdão nº 07798e20APR](tcmba-acordao-07798e20.md) · Caém.
+- [Acórdão nº 02528e26APR](tcmba-acordao-02528e26.md) · Ibirapuã.
+- [Acórdão nº 30941e25APR](tcmba-acordao-30941e25.md) · Barrocas.
+- [Acórdão nº 16632e23APR](tcmba-acordao-16632e23.md) · Mansidão.
+- [Acórdão nº 12994e22APR](tcmba-acordao-12994e22.md) · Gandu.
+- [Acórdão nº 06968e19APR](tcmba-acordao-06968e19.md) · Itapebi.
+- [Acórdão nº 12496e19APR](tcmba-acordao-12496e19.md) · Jussari.
+- [Acórdão nº 13305e22APR](tcmba-acordao-13305e22.md) · Feira de Santana.
+- [Acórdão nº 06057e21REC](tcmba-acordao-06057e21.md) · Curaçá.
+- [Acórdão nº 00956e26APR](tcmba-acordao-00956e26.md) · Cocos.
+- [Acórdão nº 20054e21APR](tcmba-acordao-20054e21.md) · Conceição do Almeida.
+- [Acórdão nº 02019-17APR](tcmba-acordao-02019-17.md) · Carinhanha.
+- [Acórdão nº 10425e24APR](tcmba-acordao-10425e24.md) · Seabra.
+- [Acórdão nº 18234e22APR](tcmba-acordao-18234e22.md) · Souto Soares.
+- [Acórdão nº 05616e24APR](tcmba-acordao-05616e24.md) · Laje.
+- [Acórdão nº 01717e24APR](tcmba-acordao-01717e24.md) · Itapetinga.
+- [Acórdão nº 27321e23APR](tcmba-acordao-27321e23.md) · Santaluz.
+- [Acórdão nº 08879e25APR](tcmba-acordao-08879e25.md) · Buritirama.
+- [Acórdão nº 08894e25APR](tcmba-acordao-08894e25.md) · Juazeiro.
+- [Acórdão nº 09304e25APR](tcmba-acordao-09304e25.md) · Guajeru.
+- [Acórdão nº 09313e25APR](tcmba-acordao-09313e25.md) · Ibipeba.
+- [Acórdão nº 09173e25APR](tcmba-acordao-09173e25.md) · Almadina.
+- [Acórdão nº 12500e25APR](tcmba-acordao-12500e25.md) · Nova Redenção.
+- [Acórdão nº 09444e25APR](tcmba-acordao-09444e25.md) · Ouriçangas.
+- [Acórdão nº 09561e25APR](tcmba-acordao-09561e25.md) · Utinga.
+- [Acórdão nº 08037e24APR](tcmba-acordao-08037e24.md) · Esplanada.
+- [Acórdão nº 08038e24APR](tcmba-acordao-08038e24.md) · Eunápolis.
+- [Acórdão nº 19197e24APR](tcmba-acordao-19197e24.md) · Salvador. Aposentadoria.
+- [Acórdão nº 19505e24APR](tcmba-acordao-19505e24.md) · Salvador. Aposentadoria.
+- [Acórdão nº 31099e23APR](tcmba-acordao-31099e23.md) · Salvador. Aposentadoria.
+- [Acórdão nº 27867e24APR](tcmba-acordao-27867e24.md) · Salvador. Pensão.
+- [Acórdão nº 14519e24APR](tcmba-acordao-14519e24.md) · Salvador. Pensão.
+- [Acórdão nº 25527e24APR](tcmba-acordao-25527e24.md) · Salvador. Pensão.
+- [Acórdão nº 25537e24APR](tcmba-acordao-25537e24.md) · Salvador. Pensão.
+- [Acórdão nº 13513e24APR](tcmba-acordao-13513e24.md) · Serra do Ramalho. Pensão.
+- [Acórdão nº 01067e26APR](tcmba-acordao-01067e26.md) · Licínio de Almeida.
+- [Acórdão nº 29329e25APR](tcmba-acordao-29329e25.md) · Itajuípe.
+- [Acórdão nº 01378e24APR](tcmba-acordao-01378e24.md) · Castro Alves.
+- [Acórdão nº 22700e25APR](tcmba-acordao-22700e25.md) · Santa Terezinha.
+- [Acórdão nº 31129e25REC](tcmba-acordao-31129e25.md) · Nilo Peçanha.
+- [Acórdão nº 06892e22REC](tcmba-acordao-06892e22.md) · Consórcio CONSTRUIR, Itanhém.
+- [Acórdão nº 08021e20APR](tcmba-acordao-08021e20.md) · Cansanção.
+- [Acórdão nº 03287e22APR](tcmba-acordao-03287e22.md) · Itororó.
+- [Acórdão nº 05423e23APR](tcmba-acordao-05423e23.md) · Bom Jesus da Lapa.
+- [Acórdão nº 14842e22APR](tcmba-acordao-14842e22.md) · Eunápolis.
+- [Acórdão nº 00430e23APR](tcmba-acordao-00430e23.md) · Itambé.
+- [Acórdão nº 16280e22APR](tcmba-acordao-16280e22.md) · Souto Soares.
+- [Acórdão nº 09024e24APR](tcmba-acordao-09024e24.md) · Luís Eduardo Magalhães.
+- [Acórdão nº 10045e23APR](tcmba-acordao-10045e23.md) · Nova Fátima.
+- [Acórdão nº 09480e23APR](tcmba-acordao-09480e23.md) · Barrocas.
+- [Acórdão nº 19638e21APR](tcmba-acordao-19638e21.md) · Porto Seguro.
+- [Acórdão nº 25733e25APR](tcmba-acordao-25733e25.md) · Riachão das Neves.
+- [Acórdão nº 17754e20APR](tcmba-acordao-17754e20.md) · Cândido Sales.
+- [Acórdão nº 14882e24APR](tcmba-acordao-14882e24.md) · Barra do Mendes.
+- [Acórdão nº 23809e22APR](tcmba-acordao-23809e22.md) · Lauro de Freitas.
+- [Acórdão nº 24293e25APR](tcmba-acordao-24293e25.md) · Aiquara.
+- [Acórdão nº 01099e21APR](tcmba-acordao-01099e21.md) · Canudos.
+- [Acórdão nº 09573e24APR](tcmba-acordao-09573e24.md) · Itamaraju.
+- [Acórdão nº 05414e23APR](tcmba-acordao-05414e23.md) · Itabuna.
+- [Acórdão nº 08681-15APR](tcmba-acordao-08681-15.md) · Piripá.
+- [Acórdão nº 18450e21APR](tcmba-acordao-18450e21.md) · Barreiras.
+- [Acórdão nº 12230e23APR](tcmba-acordao-12230e23.md) · Ibotirama.
+- [Acórdão nº 16066e23APR](tcmba-acordao-16066e23.md) · Itaquara.
+- [Acórdão nº 30802e23APR](tcmba-acordao-30802e23.md) · Guanambi.
+- [Acórdão nº 27623e23APR](tcmba-acordao-27623e23.md) · Dom Basílio.
+- [Acórdão nº 01041e25APR](tcmba-acordao-01041e25.md) · Santaluz.
+- [Acórdão nº 29823e23APR](tcmba-acordao-29823e23.md) · Brejões.
+- [Acórdão nº 01018e22APR](tcmba-acordao-01018e22.md) · Mulungu do Morro.
+- [Acórdão nº 00123-15APR](tcmba-acordao-00123-15.md) · Santo Estêvão.
+- [Acórdão nº 27032e23APR](tcmba-acordao-27032e23.md) · Dias d’Ávila.
+- [Acórdão nº 25953e23APR](tcmba-acordao-25953e23.md) · Mirante.
+- [Acórdão nº 30948e23APR](tcmba-acordao-30948e23.md) · Teixeira de Freitas.
+- [Acórdão nº 14888e21APR](tcmba-acordao-14888e21.md) · Ouriçangas.
+- [Acórdão nº 30922e23APR](tcmba-acordao-30922e23.md) · Teofilândia.
+- [Acórdão nº 21084e25APR](tcmba-acordao-21084e25.md) · Candeias.
+- [Acórdão nº 07786e20APR](tcmba-acordao-07786e20.md) · Brumado.
+- [Acórdão nº 22793e23APR](tcmba-acordao-22793e23.md) · Miguel Calmon.
+- [Acórdão nº 05598e18APR](tcmba-acordao-05598e18.md) · Eunápolis.
+- [Acórdão nº 19074e20APR](tcmba-acordao-19074e20.md) · João Dourado.
+- [Acórdão nº 12452e21APR](tcmba-acordao-12452e21.md) · Jussari.
+- [Acórdão nº 19185e25APR](tcmba-acordao-19185e25.md) · Várzea do Poço.
+- [Acórdão nº 22971e21APR](tcmba-acordao-22971e21.md) · Luís Eduardo Magalhães.
+- [Acórdão nº 24480e22APR](tcmba-acordao-24480e22.md) · Crisópolis.
+- [Acórdão nº 08973e21APR](tcmba-acordao-08973e21.md) · Sebastião Laranjeiras.
+- [Acórdão nº 01248e23APR](tcmba-acordao-01248e23.md) · Itabuna.
+- [Acórdão nº 03396e24APR](tcmba-acordao-03396e24.md) · Baianópolis.
+- [Acórdão nº 11160e23APR](tcmba-acordao-11160e23.md) · Candeias.
+- [Acórdão nº 16428e20APR](tcmba-acordao-16428e20.md) · Santo Estêvão.
+- [Acórdão nº 30739e25APR](tcmba-acordao-30739e25.md) · Mansidão.
+- [Acórdão nº 26496e24APR](tcmba-acordao-26496e24.md) · Maraú.
+- [Acórdão nº 00346e24APR](tcmba-acordao-00346e24.md) · São Domingos.
+- [Acórdão nº 11038e19APR](tcmba-acordao-11038e19.md) · Juazeiro.
+- [Acórdão nº 01320e25APR](tcmba-acordao-01320e25.md) · Barra da Estiva.
+- [Acórdão nº 22127e21APR](tcmba-acordao-22127e21.md) · Santa Inês.
+- [Acórdão nº 14693e18APR](tcmba-acordao-14693e18.md) · Irará.
+- [Acórdão nº 12918e20APR](tcmba-acordao-12918e20.md) · Angical.
+- [Acórdão nº 14049e20APR](tcmba-acordao-14049e20.md) · Barreiras.
+- [Acórdão nº 08853e24APR](tcmba-acordao-08853e24.md) · Nilo Peçanha.
+- [Acórdão nº 11978e20APR](tcmba-acordao-11978e20.md) · Curaçá.
+- [Acórdão nº 15449e21APR](tcmba-acordao-15449e21.md) · Barreiras.
+- [Acórdão nº 19358e21APR](tcmba-acordao-19358e21.md) · Caculé.
+- [Acórdão nº 06957e19REV](tcmba-acordao-13283e20.md) · Contendas do Sincorá.
+- [Acórdão nº 16125e25APR](tcmba-acordao-16125e25.md) · Serrinha.
+- [Acórdão nº 15235e21APR](tcmba-acordao-15235e21.md) · Ouriçangas.
+- [Acórdão nº 21647e22APR](tcmba-acordao-21647e22.md) · Camamu.
+- [Acórdão nº 04200e23APR](tcmba-acordao-04200e23.md) · Catu.
+- [Acórdão nº 12358e21APR](tcmba-acordao-12358e21.md) · Iguaí.
+- [Acórdão nº 16360e20APR](tcmba-acordao-16360e20.md) · Palmeiras.
+- [Acórdão nº 14733e24REC](tcmba-acordao-14733e24.md) · Jequié.
+- [Acórdão nº 20889e24REC](tcmba-acordao-20889e24.md) · Itaju do Colônia.
+- [Acórdão nº 13501e23APR](tcmba-acordao-13501e23.md) · Aurelino Leal.
+- [Acórdão nº 19572e22APR](tcmba-acordao-19572e22.md) · Lençóis.
+- [Acórdão nº 08171e25APR](tcmba-acordao-08171e25.md) · Queimadas.
+- [Acórdão nº 04804e21APR](tcmba-acordao-04804e21.md) · Cruz das Almas.
+- [Acórdão nº 01016e21APR](tcmba-acordao-01016e21.md) · Anagé.
+- [Acórdão nº 14530e23APR](tcmba-acordao-14530e23.md) · Anagé.
+- [Acórdão nº 18761e22APR](tcmba-acordao-18761e22.md) · Lajedão.
+- [Acórdão nº 07586e20APR](tcmba-acordao-07586e20.md) · Mundo Novo.
+- [Acórdão nº 31000-16APR](tcmba-acordao-31000-16.md) · São Félix.
+- [Acórdão nº 13999e20APR](tcmba-acordao-13999e20.md) · Inhambupe.
+- [Acórdão nº 10519e22APR](tcmba-acordao-10519e22.md) · Monte Santo.
+- [Acórdão nº 16361e20APR](tcmba-acordao-16361e20.md) · Palmeiras.
+- [Acórdão nº 12074e23REC](tcmba-acordao-12074e23.md) · Dias d’Ávila.
+- [Acórdão nº 01574e21APR](tcmba-acordao-01574e21.md) · Lamarão.
+- [Acórdão nº 07687e21APR](tcmba-acordao-07687e21.md) · Rio do Antônio.
+- [Acórdão nº 10789e21APR](tcmba-acordao-10789e21.md) · Barro Preto.
+- [Acórdão nº 10526e22APR](tcmba-acordao-10526e22.md) · Serrinha.
+- [Acórdão nº 22710e21APR](tcmba-acordao-22710e21.md) · Araci.
+- [Acórdão nº 16076e22APR](tcmba-acordao-16076e22.md) · Ubaitaba.
+- [Acórdão nº 10426e22APR](tcmba-acordao-10426e22.md) · Prefeitura Municipal de Itamaraju.
+- [Acórdão nº 08179-14APR](tcmba-acordao-08179-14.md) · Prefeitura Municipal de Barra do Choça.
+- [Acórdão nº 00043-24REC](tcmba-acordao-00043-24.md) · Prefeitura Municipal de Jacobina.
+- [Acórdão nº 08032e24REC](tcmba-acordao-08032e24.md) · Câmara Municipal de Dom Basílio.
+- [Acórdão nº 01423-15APR](tcmba-acordao-01423-15.md) · Novo Triunfo.
+- [Acórdão nº 16056e19APR](tcmba-acordao-16056e19.md) · Presidente Tancredo Neves.
+- [Acórdão nº 14324e21APR](tcmba-acordao-14324e21.md) · Jitaúna.
+- [Acórdão nº 10005e23APR](tcmba-acordao-10005e23.md) · Dom Basílio.
+- [Acórdão nº 22464e22APR](tcmba-acordao-22464e22.md) · Ibipitanga.
+- [Acórdão nº 08148e20APR](tcmba-acordao-08148e20.md) · São Miguel das Matas.
+- [Acórdão nº 08834e22APR](tcmba-acordao-08834e22.md) · Santa Maria da Vitória.
+- [Acórdão nº 14765e21APR](tcmba-acordao-14765e21.md) · Inhambupe.
+- [Acórdão nº 00381e25APR](tcmba-acordao-00381e25.md) · Quijingue.
+- [Acórdão nº 04703e21APR](tcmba-acordao-04703e21.md) · Manoel Vitorino.
+- [Acórdão nº 08161e22APR](tcmba-acordao-08161e22.md) · Cansanção.
+- [Acórdão nº 05729e23APR](tcmba-acordao-05729e23.md) · São Francisco do Conde.
+- [Acórdão nº 25055e24APR](tcmba-acordao-25055e24.md) · Prefeitura Municipal de Pedrão.
+- [Acórdão nº 26495e24APR](tcmba-acordao-26495e24.md) · Câmara Municipal de Itaguaçu da Bahia.
+- [Acórdão nº 23488e22APR](tcmba-acordao-23488e22.md) · Prefeitura Municipal de Bom Jesus da Serra.
+- [Acórdão nº 03079e23APR](tcmba-acordao-03079e23.md) · Prefeitura Municipal de Caculé.
+- [Acórdão nº 09222e25APR](tcmba-acordao-09222e25.md) · Câmara Municipal de Cachoeira.
+- [Acórdão nº 09273e25APR](tcmba-acordao-09273e25.md) · Câmara Municipal de Coribe.
+- [Acórdão nº 09552e25APR](tcmba-acordao-09552e25.md) · Câmara Municipal de Uauá.
+- [Acórdão nº 09566e25APR](tcmba-acordao-09566e25.md) · Câmara Municipal de Várzea Nova.
+- [Acórdão nº 08920e25APR](tcmba-acordao-08920e25.md) · JACOPREV de Jacobina.
+- [Acórdão nº 09041e25APR](tcmba-acordao-09041e25.md) · Consórcio Público Interfederativo de Saúde da Região de Senhor do Bonfim.
+- [Acórdão nº 09254e25APR](tcmba-acordao-09254e25.md) · Câmara Municipal de Central.
+- [Acórdão nº 09370e25APR](tcmba-acordao-09370e25.md) · Câmara Municipal de Jacobina.
+- [Acórdão nº 09557e25APR](tcmba-acordao-09557e25.md) · Câmara Municipal de Umburanas.
+- [Acórdão nº 18431e25APR](tcmba-acordao-18431e25.md) · Consórcio de Desenvolvimento Sustentável do Sertão Baiano de Paulo Afonso.
+- [Acórdão nº 08913e25APR](tcmba-acordao-08913e25.md) · Instituto Municipal de Previdência Social de São Félix do Coribe.
+- [Acórdão nº 08353e24APR](tcmba-acordao-08353e24.md) · Câmara Municipal de Wanderley.
+- [Acórdão nº 08346e24APR](tcmba-acordao-08346e24.md) · Câmara Municipal de Várzea do Poço.
+- [Acórdão nº 08964e25APR](tcmba-acordao-08964e25.md) · Superintendência Municipal de Transportes e Trânsito de Alagoinhas.
+- [Acórdão nº 09022e25APR](tcmba-acordao-09022e25.md) · Consórcio Interfederativo de Saúde da Região de Alagoinhas.
+- [Acórdão nº 08875e25APR](tcmba-acordao-08875e25.md) · Serviço Autônomo de Água e Esgoto de Alagoinhas.
+- [Acórdão nº 09044e25APR](tcmba-acordao-09044e25.md) · Agência Reguladora de Serviços de Saneamento Básico de Serra do Ramalho.
+- [Acórdão nº 08063e24APR](tcmba-acordao-08063e24.md) · Câmara Municipal de Ibipeba.
+- [Acórdão nº 08235e24APR](tcmba-acordao-08235e24.md) · Câmara Municipal de Piritiba.
+- [Acórdão nº 26539e23APR](tcmba-acordao-26539e23.md) · Salvador. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 27335e23APR](tcmba-acordao-27335e23.md) · Salvador. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 28529e23APR](tcmba-acordao-28529e23.md) · Salvador. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 29785e23APR](tcmba-acordao-29785e23.md) · Salvador. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 14459e23APR](tcmba-acordao-14459e23.md) · Serra do Ramalho. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 10609e24APR](tcmba-acordao-10609e24.md) · Jacobina. Aposentadoria voluntária por idade.
+- [Acórdão nº 19195e24APR](tcmba-acordao-19195e24.md) · Salvador. Aposentadoria voluntária.
+- [Acórdão nº 21767e24APR](tcmba-acordao-21767e24.md) · Salvador. Aposentadoria voluntária.
+- [Acórdão nº 21805e24APR](tcmba-acordao-21805e24.md) · Salvador. Aposentadoria voluntária.
+- [Acórdão nº 22045e24APR](tcmba-acordao-22045e24.md) · Salvador. Aposentadoria voluntária.
+- [Acórdão nº 246654e24APR](tcmba-acordao-24665e24.md) · Salvador. Aposentadoria voluntária.
+- [Acórdão nº 29765e23APR](tcmba-acordao-29765e23.md) · Camaçari. Aposentadoria voluntária.
+- [Acórdão nº 05179e23APR](tcmba-acordao-05179e23.md) · Camaçari. Aposentadoria voluntária por idade.
+- [Acórdão nº 16285e23APR](tcmba-acordao-16285e23.md) · Camaçari. Aposentadoria voluntária por idade.
+- [Acórdão nº 00739e23APR](tcmba-acordao-00739e23.md) · Feira de Santana. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 01429e23APR](tcmba-acordao-01429e23.md) · Feira de Santana. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 08605e23APR](tcmba-acordao-08605e23.md) · Ourolândia. Aposentadoria por invalidez.
+- [Acórdão nº 10997e23APR](tcmba-acordao-10997e23.md) · Ponto Novo. Aposentadoria por invalidez.
+- [Acórdão nº 12749e23APR](tcmba-acordao-12749e23.md) · Ponto Novo. Aposentadoria por invalidez.
+- [Acórdão nº 13420e22APR](tcmba-acordao-13420e22.md) · São Francisco do Conde. Aposentadoria voluntária por tempo de contribuição.
+- [Acórdão nº 20163e21APR](tcmba-acordao-20163e21.md) · Prefeitura Municipal de Governador Mangabeira.
+- [Acórdão nº 25675e23APR](tcmba-acordao-25675e23.md) · Prefeitura Municipal de Lauro de Freitas.
+- [Acórdão nº 01571e22APR](tcmba-acordao-01571e22.md) · Prefeitura Municipal de Jaguarari.
+- [Acórdão nº 08990e21APR](tcmba-acordao-08990e21.md) · Prefeitura Municipal de Itagibá.
+- [Acórdão nº 22070e21APR](tcmba-acordao-22070e21.md) · Prefeitura Municipal de Serrinha.
+- [Acórdão nº 20565e22APR](tcmba-acordao-20565e22.md) · Prefeitura Municipal de Gentio do Ouro.
+- [Acórdão nº 14025e25APR](tcmba-acordao-14925e25.md) · Prefeitura Municipal de Barra da Estiva.
+- [Acórdão nº 03965e23APR](tcmba-acordao-03965e23.md) · Câmara Municipal de Piraí do Norte.
+- [Acórdão nº 23115e22APR](tcmba-acordao-23115e22.md) · Dom Basílio.
+- [Acórdão nº 10194e23APR](tcmba-acordao-10194e23.md) · Ruy Barbosa.
+- [Acórdão nº 08012e22APR](tcmba-acordao-08012e22.md) · Aurelino Leal.
+- [Acórdão nº 13935e24APR](tcmba-acordao-13935e24.md) · Cândido Sales.
+- [Acórdão nº 48408-16APR](tcmba-acordao-48408-16.md) · Malhada.
+- [Acórdão nº 21119e22APR](tcmba-acordao-21119e22.md) · Camacã.
+- [Acórdão nº 21318e22APR](tcmba-acordao-21318e22.md) · São Felipe.
+- [Acórdão nº 30755e23APR](tcmba-acordao-30755e23.md) · Prefeitura Municipal de Uibaí.
+- [Acórdão nº 12891e24APR](tcmba-acordao-12891e24.md) · Prefeitura Municipal de Candeal.
+- [Acórdão nº 16770e21APR](tcmba-acordao-16770e21.md) · Prefeitura Municipal de Dom Basílio.
+- [Acórdão nº 23921e22APR](tcmba-acordao-23921e22.md) · Prefeitura Municipal de Prado.
+- [Acórdão nº 08022e20APR](tcmba-acordao-08022e20.md) · Prefeitura Municipal de Gongogi.
+- [Acórdão nº 01879e23APR](tcmba-acordao-01879e23.md) · Câmara Municipal de Correntina.
+- [Acórdão nº 08904e24APR](tcmba-acordao-08904e24.md) · Serviço Autônomo de Água e Esgoto de Jaborandi.
+- [Acórdão nº 20484e22APR](tcmba-acordao-20484e22.md) · Prefeitura Municipal de Iramaia.
+- [Acórdão nº 16936e22APR](tcmba-acordao-16936e22.md) · Câmara Municipal de Mairi.
+- [Acórdão nº 17889e25APR](tcmba-acordao-17889e25.md) · Brumado.
+- [Acórdão nº 09377e18APR](tcmba-acordao-09377e18.md) · Uauá.
+- [Acórdão nº 17685e25APR](tcmba-acordao-17685e25.md) · Boa Nova.
+- [Acórdão nº 11026e24APR](tcmba-acordao-11026e24.md) · Ipupiara.
+- [Acórdão nº 25090e25REC](tcmba-acordao-25090e25.md) · Ipiaú.
+- [Acórdão nº 16214e22APR](tcmba-acordao-16214e22.md) · Prefeitura Municipal de Banzaê.
+- [Acórdão nº 26042e23APR](tcmba-acordao-26042e23.md) · Aposentadoria.
+- [Acórdão nº 17394e21APR](tcmba-acordao-17394e21.md) · Aposentadoria.
+- [Acórdão nº 04598e21APR](tcmba-acordao-04598e21.md) · Aposentadoria.
+- [Acórdão nº 03492e24APR](tcmba-acordao-03492e24.md) · Aposentadoria.
+- [Acórdão nº 04764e24APR](tcmba-acordao-04764e24.md) · Aposentadoria.
+- [Acórdão nº 08824e24APR](tcmba-acordao-08824e24.md) · Aposentadoria.
+- [Acórdão nº 09204e24APR](tcmba-acordao-09204e24.md) · Aposentadoria.
+- [Acórdão nº 12505e25APR](tcmba-acordao-12505e25.md) · Superintendência Municipal de Transporte e Trânsito de Itaparica.
+- [Acórdão nº 08970e25APR](tcmba-acordao-08970e25.md) · Guarda Civil Municipal de Salvador.
+- [Acórdão nº 09430e25APR](tcmba-acordao-09430e25.md) · Câmara Municipal de Mutuípe.
+- [Acórdão nº 09461e25APR](tcmba-acordao-09461e25.md) · Câmara Municipal de Piraí do Norte.
+- [Acórdão nº 08968e25APR](tcmba-acordao-08968e25.md) · Instituto de Previdência de Jequié.
+- [Acórdão nº 08969e25APR](tcmba-acordao-08969e25.md) · Superintendência Municipal de Trânsito de Jequié.
+- [Acórdão nº 09352e25APR](tcmba-acordao-09352e25.md) · Câmara Municipal de Itanhém.
+- [Acórdão nº 09527e25APR](tcmba-acordao-09527e25.md) · Câmara Municipal de Senhor do Bonfim.
+- [Acórdão nº 01604e22APR](tcmba-acordao-01604e22.md) · Prefeitura Municipal de João Dourado.
+- [Acórdão nº 00158e22APR](tcmba-acordao-00158e22.md) · Prefeitura Municipal de Itagimirim.
+- [Acórdão nº 12575e22APR](tcmba-acordao-12575e22.md) · Gestão em Saúde de Candeias.
+- [Acórdão nº 07941e24APR](tcmba-acordao-07941e24.md) · Câmara Municipal de Biritinga.
+- [Acórdão nº 07500e24APR](tcmba-acordao-07500e24.md) · Gestão em Educação de Lauro de Freitas.
+- [Acórdão nº 07963e24APR](tcmba-acordao-07963e24.md) · Câmara Municipal de Caetité.
+- [Acórdão nº 08343e24APR](tcmba-acordao-08343e24.md) · Câmara Municipal de Valença.
+- [Acórdão nº 17093e20APR](tcmba-acordao-17093e20.md) · Prefeitura Municipal de Conceição do Coité.
+- [Acórdão nº 03021e21APR](tcmba-acordao-03021e21.md) · Prefeitura Municipal de Vitória da Conquista.
+- [Acórdão nº 29525e23APR](tcmba-acordao-29525e23.md) · Aposentadoria voluntária. Instituto de Previdência dos Servidores de Ibicoara.
+- [Acórdão nº 06685e25APR](tcmba-acordao-06685e25.md) · Aposentadoria voluntária. Diretoria de Previdência de Salvador.
+- [Acórdão nº 10437e24APR](tcmba-acordao-10437e24.md) · Aposentadoria voluntária. Diretoria de Previdência de Salvador.
+- [Acórdão nº 10449e24APR](tcmba-acordao-10449e24.md) · Aposentadoria voluntária. Diretoria de Previdência de Salvador.
+- [Acórdão nº 10567e24APR](tcmba-acordao-10567e24.md) · Aposentadoria voluntária. Diretoria de Previdência de Salvador.
+- [Acórdão nº 23173e23APR](tcmba-acordao-23173e23.md) · Aposentadoria voluntária. Instituto de Previdência de Jequié.
+- [Acórdão nº 21781e24APR](tcmba-acordao-21781e24.md) · Aposentadoria voluntária. Diretoria de Previdência de Salvador.
+- [Acórdão nº 21852e22APR](tcmba-acordao-21852e22.md) · Aposentadoria voluntária. Instituto de Previdência Social dos Servidores de Santa Maria da Vitória.
+- [Acórdão nº 09039e25APR](tcmba-acordao-09039e25.md) · Consórcio Público Desenvolvimento Sustentável Território Litoral Norte de Catu.
+- [Acórdão nº 08882e25APR](tcmba-acordao-08882e25.md) · Serviço Autônomo de Água e Esgoto de Catu.
+- [Acórdão nº 08914e25APR](tcmba-acordao-08914e25.md) · Fundação Hospitalar de Feira de Santana.
+- [Acórdão nº 08915e25APR](tcmba-acordao-08915e25.md) · Sítio de Integração da Criança e do Adolescente de Itabuna.
+- [Acórdão nº 08941e25APR](tcmba-acordao-08941e25.md) · Instituto Municipal de Previdência de Serra do Ramalho.
+- [Acórdão nº 19867e22APR](tcmba-acordao-19867e22.md) · Aiquara.
+- [Acórdão nº 19138e22APR](tcmba-acordao-19138e22.md) · Conceição da Feira.
+- [Acórdão nº 19043e22APR](tcmba-acordao-19043e22.md) · Jucuruçu.
+- [Acórdão nº 19716e22APR](tcmba-acordao-19716e22.md) · Medeiros Neto.
+- [Acórdão nº 11990e25APR](tcmba-acordao-11990e25.md) · Iraquara.
+- [Acórdão nº 06080e25APR](tcmba-acordao-06080e25.md) · Jequié.
+- [Acórdão nº 16940e22APR](tcmba-acordao-16940e22.md) · Ipirá.
+- [Acórdão nº 05951e22APR](tcmba-acordao-05951e22.md) · Serrinha.
+- [Acórdão nº 16346e22APR](tcmba-acordao-16346e22.md) · Nordestina.
+- [Acórdão nº 01711e21APR](tcmba-acordao-01711e21.md) · Cachoeira.
+- [Acórdão nº 12510e22APR](tcmba-acordao-12510e22.md) · Dom Basílio.
+- [Acórdão nº 21257e22APR](tcmba-acordao-21257e22.md) · Itiúba.
+- [Acórdão nº 21339e22APR](tcmba-acordao-21339e22.md) · Palmeiras.
+- [Acórdão nº 13168e22APR](tcmba-acordao-13168e22.md) · Nazaré.
+- [Acórdão nº 19089e24APR](tcmba-acordao-19089e24.md) · Água Fria.
+- [Acórdão nº 19235e25APR](tcmba-acordao-19235e25.md) · Câmara Municipal de Irecê.
+- [Acórdão nº 19201e24APR](tcmba-acordao-19201e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 19421e24APR](tcmba-acordao-19421e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 21681e24APR](tcmba-acordao-21681e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 21763e24APR](tcmba-acordao-21763e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 24693e24APR](tcmba-acordao-24693e24.md) · Diretoria de Previdência de Salvador.
+- [Acórdão nº 09206e25APR](tcmba-acordao-09206e25.md) · Câmara Municipal de Boa Nova.
+- [Acórdão nº 09218e25APR](tcmba-acordao-09218e25.md) · Câmara Municipal de Buerarema.
+- [Acórdão nº 08959e25APR](tcmba-acordao-08959e25.md) · Fundação Cultural Egberto Tavares Costa de Feira de Santana.
+- [Acórdão nº 08948e25APR](tcmba-acordao-08948e25.md) · Superintendência Municipal de Trânsito de Feira de Santana.
+- [Acórdão nº 09228e25APR](tcmba-acordao-09228e25.md) · Câmara Municipal de Cairu.
+- [Acórdão nº 09498e25APR](tcmba-acordao-09498e25.md) · Câmara Municipal de Santa Inês.
+- [Acórdão nº 12585e22APR](tcmba-acordao-12585e22.md) · Gestão em Saúde de Lauro de Freitas.
+- [Acórdão nº 07927e24APR](tcmba-acordao-07927e24.md) · Câmara Municipal de Baixa Grande.
+- [Acórdão nº 07955e24APR](tcmba-acordao-07955e24.md) · Câmara Municipal de Buerarema.
+- [Acórdão nº 10551e22APR](tcmba-acordao-10551e22.md) · Salvador.
+- [Acórdão nº 11587e22APR](tcmba-acordao-11587e22.md) · Várzea da Roça.
+- [Acórdão nº 22677e22APR](tcmba-acordao-22677e22.md) · Jeremoabo.
+- [Acórdão nº 20292e22APR](tcmba-acordao-20292e22.md) · Câmara Municipal de Santaluz.
+- [Acórdão nº 19717e22APR](tcmba-acordao-19717e22.md) · Ubaíra.
+- [Acórdão nº 23168e23APR](tcmba-acordao-23168e23.md) · Aposentadoria.
+- [Acórdão nº 08608e24APR](tcmba-acordao-08608e24.md) · Aposentadoria.
+- [Acórdão nº 09190e24APR](tcmba-acordao-09190e24.md) · Aposentadoria.
+- [Acórdão nº 09240e24APR](tcmba-acordao-09240e24.md) · Aposentadoria.
+- [Acórdão nº 09344e24APR](tcmba-acordao-09344e24.md) · Aposentadoria.
+- [Acórdão nº 09356e24APR](tcmba-acordao-09356e24.md) · Aposentadoria.
+- [Acórdão nº 10392e24APR](tcmba-acordao-10392e24.md) · Aposentadoria.
+- [Acórdão nº 10452e24APR](tcmba-acordao-10452e24.md) · Aposentadoria.
+- [Acórdão nº 10564e24APR](tcmba-acordao-10564e24.md) · Aposentadoria.
+- [Acórdão nº 10668e24APR](tcmba-acordao-10668e24.md) · Aposentadoria.
+- [Acórdão nº 09055e25APR](tcmba-acordao-09055e25.md) · Companhia de Desenvolvimento e Mobilização de Ativos do Salvador.
+- [Acórdão nº 09286e25APR](tcmba-acordao-09286e25.md) · Câmara Municipal de Elísio Medrado.
+- [Acórdão nº 09382e25APR](tcmba-acordao-09382e25.md) · Câmara Municipal de Jussara.
+- [Acórdão nº 09413e25APR](tcmba-acordao-09413e25.md) · Câmara Municipal de Matina.
+- [Acórdão nº 09259e25APR](tcmba-acordao-09259e25.md) · Câmara Municipal de Cocos.
+- [Acórdão nº 09518e25APR](tcmba-acordao-09518e25.md) · Câmara Municipal de São José do Jacuípe.
+- [Acórdão nº 09214e25APR](tcmba-acordao-09214e25.md) · Câmara Municipal de Brejões.
+- [Acórdão nº 09255e25APR](tcmba-acordao-09255e25.md) · Câmara Municipal de Chorrochó.
+- [Acórdão nº 09409e25APR](tcmba-acordao-09409e25.md) · Contas da Câmara Municipal de Maraú em 2024.
+- [Acórdão nº 09453e25APR](tcmba-acordao-09453e25.md) · Contas da Câmara Municipal de Pé de Serra em 2024.
+- [Acórdão nº 09523e25APR](tcmba-acordao-09523e25.md) · Contas da Câmara Municipal de Saubara em 2024.
+- [Acórdão nº 09415e25APR](tcmba-acordao-09415e25.md) · Contas da Câmara Municipal de Miguel Calmon em 2024.
+- [Acórdão nº 01374e21APR](tcmba-acordao-01374e21.md) · Vera Cruz.
+- [Acórdão nº 18807e21APR](tcmba-acordao-18807e21.md) · Governador Mangabeira.
+- [Acórdão nº 01598e21APR](tcmba-acordao-01598e21.md) · Planalto.
+- [Acórdão nº 11545e20APR](tcmba-acordao-11545e20.md) · Barra do Mendes.
+- [Acórdão nº 06421e23APR](tcmba-acordao-06421e23.md) · Santaluz.
+- [Acórdão nº 09711e19APR](tcmba-acordao-09711e19.md) · Xique-Xique.
+- [Acórdão nº 09015e23APR](tcmba-acordao-09015e23.md) · Santaluz.
+- [Acórdão nº 05409e22APR](tcmba-acordao-05409e22.md) · Alagoinhas.
+- [Acórdão nº 01759e21APR](tcmba-acordao-01759e21.md) · Vera Cruz.
+- [Acórdão nº 24550e22APR](tcmba-acordao-24550e22.md) · Porto Seguro.
+- [Acórdão nº 10462e22APR](tcmba-acordao-10462e22.md) · Eunápolis.
+- [Acórdão nº 00693e23APR](tcmba-acordao-00693e23.md) · Itiúba.
+- [Acórdão nº 12793e22APR](tcmba-acordao-12793e22.md) · Itaberaba.
+- [Acórdão nº 14060e22APR](tcmba-acordao-14060e22.md) · Nilo Peçanha.
+- [Acórdão nº 03068e22APR](tcmba-acordao-03068e22.md) · Ibicuí.
+- [Acórdão nº 03512e20APR](tcmba-acordao-03512e20.md) · Xique-Xique.
+- [Acórdão nº 08065e20APR](tcmba-acordao-08065e20.md) · Alcobaça.
+- [Acórdão nº 03957e21APR](tcmba-acordao-03957e21.md) · Poções.
+- [Acórdão nº 11310e22APR](tcmba-acordao-11310e22.md) · Salvador.
+- [Acórdão nº 21578e22APR](tcmba-acordao-21578e22.md) · Araçás. Extinção.
+- [Acórdão nº 03472e25APR](tcmba-acordao-03472e25.md) · Queimadas. Improcedência.
+- [Acórdão nº 23673e23PR](tcmba-acordao-23673e23.md) · Salvador. Improcedência.
+- [Acórdão nº 21270e21APR](tcmba-acordao-21270e21.md) · Barra do Choça. Improcedência.

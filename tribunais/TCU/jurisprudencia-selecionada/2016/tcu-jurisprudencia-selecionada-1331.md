@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-1331
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-1331`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-1331`
+- **Número do acórdão:** 269
+- **Ano do acórdão:** 2016
+- **Colegiado:** Plenário
+- **Área:** Direito Processual
+- **Tema:** Prova (Direito)
+- **Subtema:** Fotografia
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-1331) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A apresentação de fotografias de imagens de satélite, como as do Google Earth, pode comprovar as dimensões da obra, mas não é suficiente para comprovar a qualidade dos serviços e a quantidade dos materiais empregados.

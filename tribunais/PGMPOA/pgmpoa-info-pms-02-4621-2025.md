@@ -1,0 +1,10 @@
+# PGM de Porto Alegre · Informação PMS-02 nº 4621/2025
+
+- **Órgão:** Procuradoria-Geral do Município de Porto Alegre
+- **Espécie:** Informação jurídica
+- **Identificador:** `pgmpoa-info-pms-02-4621-2025`
+- **Data no catálogo:** 17/10/2025
+
+Examina minuta de decreto sobre estrutura organizacional. [Registro oficial no DocPOA](https://dspace.portoalegre.rs.gov.br/handle/123456789/14358)
+
+A síntese se baseia no resumo público do DocPOA. A conferência da íntegra segue pendente.

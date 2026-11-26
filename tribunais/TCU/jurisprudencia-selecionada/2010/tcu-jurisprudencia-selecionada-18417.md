@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-18417
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-18417`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-18417`
+- **Número do acórdão:** 2929
+- **Ano do acórdão:** 2010
+- **Colegiado:** Plenário
+- **Área:** Contrato Administrativo
+- **Tema:** Empreitada por preço global
+- **Subtema:** Pagamento
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-18417) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+No regime de empreitada por preço global é possível admitir acréscimos de pagamentos por diferenças de quantitativos apurados no projeto executivo em relação ao projeto básico.

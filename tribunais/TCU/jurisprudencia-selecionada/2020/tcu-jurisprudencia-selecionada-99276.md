@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-99276
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-99276`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-99276`
+- **Número do acórdão:** 9709
+- **Ano do acórdão:** 2020
+- **Colegiado:** Segunda Câmara
+- **Área:** Pessoal
+- **Tema:** Ato sujeito a registro
+- **Subtema:** Ato complexo
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-99276) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É cabível o sobrestamento de processo de apreciação de ato de pessoal sujeito a registro que tenha ingressado há mais de cinco anos no TCU até que sobrevenha decisão definitiva do STF no âmbito do RE 636.553 (Tema 445 da Repercussão Geral).

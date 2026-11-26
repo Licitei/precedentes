@@ -1,17 +1,20 @@
-# PGEMT · PDF `manifestacao-tecnica-ojn-12-2023` (divergência catálogo × conteúdo visual)
+# PGE-MT · Manifestação Técnica nº 00020/2023/SGAC/PGE
 
-- **Órgão:** Procuradoria-Geral do Estado de Mato Grosso (PGEMT)
-- **Espécie:** Documento de suporte / evidência de divergência de atribuição (não cria identidade OJN nova)
+- **Órgão:** Procuradoria-Geral do Estado de Mato Grosso
+- **Espécie:** Manifestação técnica com ementa de parecer referencial
 - **Identificador:** `pgemt-parecer-manifestacao-ojn-012-2023`
-- **Atribuição no catálogo PGE/MT:** link `[parecer referencial]` sob a entrada **OJN 012/CPPGE/2023** (“Reajuste e repactuação de valores contratuais — Lei Federal 14.133/2021”), URL `https://www.pge.mt.gov.br/documents/d/pge/manifestacao-tecnica-ojn-12-2023`
-- **Conteúdo visual do PDF baixado:** texto e anexos da **Orientação Jurídico-Normativa 002/CPPGE/2021** (prorrogação de vigência dos credenciamentos para consignação em folha; processo 418588/2020), com autenticação SIGADOC PGECAP202425840 de 11/06/2024 (Documento Nº 17874347-1162)
-- **OJN visual correlata já publicada nesta partição:** [002/CPPGE/2021](../ojn/pgemt-ojn-002-2021.md)
-- **OJN de catálogo 012/CPPGE/2023:** corpo da OJN permanece em Google Drive (`drive.google.com/open?id=13lhXDdsurxGw1yBt3fUjWlJHL11cx-7P`); **não** está neste PDF e **não** é contada como identidade desta partição
-- **Fonte documental capturada:** [PDF oficial (URL de catálogo)](https://www.pge.mt.gov.br/documents/d/pge/manifestacao-tecnica-ojn-12-2023)
-- **Páginas físicas do PDF:** 22; lidas visualmente página a página
-- **Capturas:** duas respostas HTTP 200 em 04/11/2026, 6437968 bytes cada; SHA-256 `bfe8ca7a15276de4d81e2c4473ed4b2dbe6cbe22f4be08e2ee19a3b63cca2d9f`
-- **Bundle da partição:** arquivo veio agrupado sob a identidade de inventário OJN 002/CPPGE/2021; atribuição de catálogo aponta para OJN 012/CPPGE/2023 — ambas as atribuições são preservadas aqui sem inflar contagens
+- **Processo no cabeçalho da manifestação:** 2854/CPPGE/2022
+- **Data impressa:** 22/02/2023
+- **Relatoria:** Waldemar Pinheiro dos Santos
+- **Orientação associada:** [OJN 012/CPPGE/2023](../ojn/pgemt-ojn-2023-12.md)
 
-## Texto documental pendente
+## Síntese do assunto
 
-O corpo anteriormente publicado foi retido porque sua transcrição visual não foi certificada por cotejo fiel com o documento oficial. Identidade, fontes e metadados acima permanecem registrados; o conteúdo aguarda conferência.
+Reajuste e repactuação de contratos por apostilamento, com fundamento nos arts. 135 e 136, I, da Lei nº 14.133/2021. A ementa trata da dispensa de parecer jurídico individualizado e ressalva a hipótese de dúvida jurídica indicada pelos setores competentes.
+
+## Fontes
+
+- [PDF indicado pela PGE-MT](https://www.pge.mt.gov.br/documents/d/pge/manifestacao-tecnica-ojn-12-2023). Primeira página conferida visualmente. SHA-256 `bfe8ca7a15276de4d81e2c4473ed4b2dbe6cbe22f4be08e2ee19a3b63cca2d9f`.
+- [Versão publicada pelo DETRAN-MT](https://transparencia.detran.mt.gov.br/documents/d/detran-transparencia/pareceres-referenciais-reajuste-e-repactuacao-2026-4-pdf). A primeira página contém o mesmo cabeçalho, assunto, processo e identificadores documentais. Os quatro links do DETRAN-MT com sufixos 3 a 6 retornaram o mesmo arquivo, com SHA-256 `255fd534be8fb94a6529f0c48b1714e37ff7e512469a620768216a070d3c286d`.
+
+A republicação da OJN cita 2854/CPPGE/2023, enquanto o cabeçalho da manifestação registra 2854/CPPGE/2022. A revisão do inteiro teor e a comparação das demais páginas das duas versões seguem pendentes.

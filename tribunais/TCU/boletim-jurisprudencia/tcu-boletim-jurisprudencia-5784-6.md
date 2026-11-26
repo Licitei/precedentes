@@ -1,0 +1,14 @@
+# TCU · Boletim de Jurisprudência 264/2019 · BOLETIM-JURISPRUDENCIA-5784-6
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado do Boletim de Jurisprudência
+- **Identificador:** `tcu-boletim-jurisprudencia-5784-6`
+- **Registro na fonte:** `BOLETIM-JURISPRUDENCIA-5784-6`
+- **Edição:** Boletim de Jurisprudência 264/2019
+- **Julgado no boletim:** Acórdão 3588/2019 Primeira Câmara (Aposentadoria, Relator Ministro Walton Alencar Rodrigues)
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [CSV oficial do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/boletim-jurisprudencia/boletim-jurisprudencia.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A posterior alteração da função exercida pelo servidor não implica a modificação do valor da função já incorporada como quintos. Os quintos são calculados sobre a remuneração da função comissionada efetivamente exercida ao tempo da incorporação.

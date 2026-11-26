@@ -49,3 +49,7 @@ A página, criada em 01/09/2023 e atualizada em 15/09/2025, lista 31 vínculos: 
 - Datas foram lidas dos campos “Data de emissão” e dos fechos “Belo Horizonte, …” de cada PDF. Quando o documento não trazia data de emissão, a ficha registra a data do carimbo ou a ausência, sem inferência.
 
 CPFs encontrados em carimbos de assinatura, inclusive parciais ou fragmentados pela diagramação, foram substituídos por `[CPF omitido]`. Capturas, PDFs e extrações permanecem privados; público apenas o Markdown. Nenhuma vigência, revogação ou substituição foi inferida além do que cada documento enuncia.
+
+- [Parecer Referencial DIJA/PGM nº 040/2023](pgmbh-parecer-ref-dija-40-2023.md) — Programa Adoro BH. Ato anterior, identificado no parecer substituto.
+
+- [Parecer Jurídico AJU-OBI nº 037/2024](pgmbh-parecer-aju-obi-37-2024.md) — Dispensa de licitação para manutenção dos elevadores do BH Resolve.

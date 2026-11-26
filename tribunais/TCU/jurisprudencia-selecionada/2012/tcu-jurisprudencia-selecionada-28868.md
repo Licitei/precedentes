@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-28868
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-28868`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-28868`
+- **Número do acórdão:** 2296
+- **Ano do acórdão:** 2012
+- **Colegiado:** Plenário
+- **Área:** Gestão Administrativa
+- **Tema:** Governança de TI
+- **Subtema:** Planejamento
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-28868) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É recomendável à Administração definir processo de gerenciamento de configuração dos artefatos do sistema integrado de gestão, à semelhança das orientações dos objetivos de controle DS9.1 a DS9.3 do Cobit 4.1.

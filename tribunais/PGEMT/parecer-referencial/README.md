@@ -1,5 +1,61 @@
 # PGEMT — Pareceres referenciais (inventário)
 
+## Fichas identificadas pela primeira página
+
+- [Processo 2.998/CPPGE/2025](pgemt-parecer-ref-2998-cppge-2025.md) — Cessão de uso de bens móveis entre órgãos e entidades públicos sob a Lei Estadual nº 11.109/2020. O parecer trata dos requisitos, da consulta à PGE em caso de dúvida específica e dos modelos de cessão e entrega.
+- [Processo 3.104/CPPGE/2026](pgemt-parecer-voto-3104-2026.md) — Atualização da orientação para aquisição emergencial de medicamentos em cumprimento inicial ou continuado de ordem judicial. O voto aborda os requisitos da dispensa, a lista de verificação e a minuta contratual.
+
+## Fichas dos PDFs vinculados no catálogo
+
+Identificação pela camada textual da primeira página. A revisão visual e do inteiro teor permanece pendente.
+
+- [Voto · 2.583/CPPGE/2017](pgemt-parecer-voto-ojn-2021-3.md) — Aditamento quantitativo de contrato oriundo de ata de registro de preços.
+- [Parecer referencial · 002/CPPGE/2022](pgemt-parecer-ref-ojn-2022-2.md) — Convênios para substituição ou recuperação de pontes no Programa Mais MT.
+- [Parecer referencial · 003/CPPGE/2022](pgemt-parecer-ref-ojn-2022-3.md) — Aquisição emergencial de medicamentos para cumprir ordem judicial no atendimento inicial de paciente.
+- [Parecer referencial · 004/CPPGE/2022](pgemt-parecer-ref-ojn-2022-4.md) — Dispensa de licitação para compras de pequeno valor sob a Lei nº 14.133/2021.
+- [Parecer referencial · 005/CPPGE/2022](pgemt-parecer-ref-ojn-2022-5.md) — Termo de intermediação de trabalho remunerado de recuperandos.
+- [Parecer referencial · 006/CPPGE/2022](pgemt-parecer-ref-ojn-2022-6.md) — Aditivo de reequilíbrio econômico-financeiro para fornecimento de material betuminoso.
+- [Parecer referencial · PGE-PRO-2022/0295](pgemt-parecer-ref-ojn-2022-7.md) — Celebração de termo de cooperação técnica.
+- [Parecer referencial · 008/CPPGE/2022](pgemt-parecer-ref-ojn-2022-8.md) — Convênio municipal para pavimentação asfáltica no Programa Mais MT.
+- [Parecer referencial · 009/CPPGE/2022](pgemt-parecer-ref-ojn-2022-9.md) — Prorrogação de locação de imóvel sob a Lei nº 13.303/2016.
+- [Voto · 2.780/CPPGE/2022](pgemt-parecer-voto-ojn-2022-10.md) — Alteração do índice de reajuste contratual sob as Resoluções CONDES nº 001/2021 e 005/2021.
+- [Parecer referencial · 2808/CPPGE/2022](pgemt-parecer-ref-ojn-2022-11.md) — Convênios com municípios contemplados pelo Programa Mato Grosso Iluminado.
+- [Parecer referencial · 2815/CPPGE/2022](pgemt-parecer-ref-ojn-2022-12.md) — Convênios com municípios contemplados pelo Programa SER Família Habitação.
+- [Parecer referencial · 2823/CPPGE/2022](pgemt-parecer-ref-ojn-2022-13.md) — Inexigibilidade de licitação para compras ou serviços de pequeno valor e dispensa de parecer individual.
+- [Parecer referencial · 2.807/CPPGE/2022](pgemt-parecer-ref-ojn-2022-14.md) — Compensação de créditos contratuais do Estado com pagamentos devidos a fornecedores, inclusive em contratos ou secretarias distintos.
+- [Parecer referencial · 013/CPPGE/2023](pgemt-parecer-ref-ojn-2023-13.md) — Aditivo a convênio com municípios aderentes. O catálogo associa o documento ao Programa SER Família Habitação.
+- [Parecer referencial · 10262/CPPGE/2023](pgemt-parecer-ref-ojn-2023-14.md) — Termo de fomento financiado por emenda parlamentar.
+- [Parecer referencial · 2023/11737](pgemt-parecer-ref-ojn-2023-15.md) — Adesão a ata de registro de preços por órgão não participante sob a Lei nº 8.666/1993.
+- [Parecer referencial · 2023/11714](pgemt-parecer-ref-ojn-2023-16.md) — Dispensa emergencial de licitação pela Secretaria Municipal de Saúde de Cuiabá sob intervenção estadual.
+- [Parecer referencial · 2023/11741](pgemt-parecer-ref-ojn-2023-17.md) — Pagamento por indenização na Secretaria Municipal de Saúde de Cuiabá e na Empresa Cuiabana de Saúde Pública sob intervenção estadual.
+- [Parecer referencial · 2023/11742](pgemt-parecer-ref-ojn-2023-18.md) — Contratação direta emergencial na Empresa Cuiabana de Saúde Pública sob intervenção estadual.
+- [Parecer referencial · FUNAC-PRO-2023/00503](pgemt-parecer-ref-ojn-2023-19.md) — Atualização da orientação sobre intermediação de mão de obra remunerada de recuperandos.
+- [Parecer referencial · 020/CPPGE/2023](pgemt-parecer-ref-ojn-2023-20.md) — Adesão inicial a contrato de credenciamento de serviços médico-hospitalares contínuos do Mato Grosso Saúde.
+- [Parecer referencial · 2.905/CPPGE/2024](pgemt-parecer-ref-ojn-2024-2.md) — Prorrogação de contratos por escopo sob a Lei nº 14.133/2021.
+- [Voto · SEDUC-PRO-2024/21373](pgemt-parecer-voto-ojn-2024-3.md) — Doação de bens móveis servíveis pela SEDUC a municípios de Mato Grosso.
+- [Voto · SECITECI-PRO-2024/00662](pgemt-parecer-voto-seciteci-pro-2024-00662.md) — Solicitação de parecer referencial para rescisão de contratos temporários.
+- [Voto · SECITECI-PRO-2024/00943](pgemt-parecer-voto-seciteci-pro-2024-00943.md) — Solicitação de parecer referencial para aumento da jornada de professores temporários.
+- [Parecer referencial · 2963/CPPGE/2024](pgemt-parecer-ref-ojn-2024-6.md) — Substituição de medicamento registrado em ata ou previsto em contrato.
+- [Parecer referencial · SINFRA-PRO-2024/8322](pgemt-parecer-ref-ojn-2024-7.md) — Reajuste de preços sob o art. 136, I, da Lei nº 14.133/2021 e atualização da lista de verificação documental.
+
+## Documentos de 2023 com cabeçalho conferido nas imagens
+
+- [Manifestação Técnica nº 00020/2023/SGAC/PGE](pgemt-parecer-manifestacao-ojn-012-2023.md) — Reajuste e repactuação por apostilamento sob a Lei nº 14.133/2021.
+
+- [Manifestação técnica nº 00009/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-9-2023.md) — Prorrogação dos prazos de execução e vigência de contrato por escopo sob a Lei nº 8.666/1993.
+- [Manifestação técnica nº 00010/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-10-2023.md) — Utilização de ata de registro de preços por órgão participante e dispensa de parecer.
+- [Manifestação técnica nº 00011/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-11-2023.md) — Prorrogação de contrato de locação de imóvel.
+- [Manifestação técnica nº 00015/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-15-2023.md) — Pagamento por indenização pela continuidade do uso de imóvel após o término da locação.
+- [Manifestação técnica nº 00012/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-12-2023.md) — Indenização por locação de veículos e dotações orçamentárias.
+- [Manifestação técnica nº 00013/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-13-2023.md) — Prorrogação de vigência de serviços e fornecimentos contínuos e dispensa de parecer.
+- [Manifestação técnica nº 00014/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-14-2023.md) — Compra direta de medicamentos para atendimento inicial de ordem judicial.
+- [Manifestação técnica nº 00019/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-19-2023.md) — Compras de pequeno valor.
+- [Manifestação técnica nº 00018/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-18-2023.md) — Inexigibilidade de licitação para compras ou serviços de pequeno valor e dispensa de parecer.
+- [Manifestação técnica nº 00017/2023/SGAC/PGE](pgemt-manifestacao-tecnica-sgac-17-2023.md) — Aditivo de valor a convênio para aumentar a contrapartida municipal.
+- [Parecer nº 00006/2023/SGAC/PGE](pgemt-parecer-sgac-6-2023.md) — Prorrogação de credenciamento de serviços médico-hospitalares contínuos do Mato Grosso Saúde sob a Lei nº 8.666/1993.
+
+## Inventário histórico de arquivos
+
 Inventário parcial dos PDFs classificados como parecer/voto referencial no catálogo da PGE/MT (04/11/2026). **Nenhum inteiro teor publicado nesta PR.**
 
 PDFs com captura dual coincidente: **33** (total 961 páginas).

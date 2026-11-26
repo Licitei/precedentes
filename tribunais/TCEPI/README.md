@@ -1,10 +1,13 @@
 # TCEPI
 
-Tribunal de Contas do Estado do Piauí. **419 registros.**
+Tribunal de Contas do Estado do Piauí. **1.886 registros.**
 
 | Espécie | Registros |
 | --- | ---: |
+| [Boletim de jurisprudência](boletim-jurisprudencia/) | 108 |
 | [Consulta](cons/) | 389 |
+| [Jurisprudência selecionada](jurisprudencia-selecionada/) | 1.309 |
+| [Parecer prévio](jurisprudencia-selecionada/#pareceres-prévios-conferidos-no-diário-oficial) | 50 |
 | [Prejulgado](prej/) | 3 |
 | [Procedimento de uniformização](pu/) | 8 |
 | [Súmula](sum/) | 19 |

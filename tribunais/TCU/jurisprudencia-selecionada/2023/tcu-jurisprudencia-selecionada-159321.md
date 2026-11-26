@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-159321
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-159321`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-159321`
+- **Número do acórdão:** 2076
+- **Ano do acórdão:** 2023
+- **Colegiado:** Plenário
+- **Área:** Licitação
+- **Tema:** Qualificação técnica
+- **Subtema:** Exigência
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-159321) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+Na contratação de serviços de manutenção predial, é irregular a exigência, para fins de qualificação técnica, de registro das empresas licitantes no corpo de bombeiros militar do estado em que os serviços serão prestados. O registro somente pode ser exigido da licitante vencedora, para a execução contratual (Anexo VII-B, item 2.2, da [IN Seges/MPDG 5/2017](<https://www.gov.br/compras/pt-br/acesso-a-informacao/legislacao/instrucoes-normativas/instrucao-normativa-no-5-de-26-de-maio-de-2017-atualizada>)).

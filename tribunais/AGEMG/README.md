@@ -1,12 +1,18 @@
 # AGEMG
 
-Advocacia-Geral do Estado de Minas Gerais. **42 registros** presentes no acervo parcial.
+Advocacia-Geral do Estado de Minas Gerais. **2.887 registros** presentes no acervo parcial.
 
 | Espécie | Registros |
 | --- | ---: |
-| [Pareceres referenciais](par-ref/) | 42 |
+| [Pareceres referenciais](par-ref/) | 50 |
+| [Pareceres normativos](par-norm/) | 19 |
+| [Pareceres jurídicos](pareceres/) | 2.818 |
 
-Catálogo oficial consultado em 04/11/2026. Distinta da CGE/MG. O índice foi reconciliado aos 42 IDs existentes: 40 corpos textuais herdados e dois pareceres novamente transcritos e cotejados (15.722 e 15.823), com ressalvas locais. A reconciliação estrutural não comprova cotejo visual integral; 653 páginas de 42 PDFs locais foram mapeadas para revisão. Nova consulta com TLS padrão falhou por SSLError, mantendo a enumeração atual do portal pendente. Não se afirma completude.
+Em 25/11/2026, foram conferidas as páginas 1 a 145 do catálogo geral. As 2.884 entradas exibiam 2.869 números distintos. A primeira reconciliação, por número exibido, acrescentou 17 fichas. A página 146 retornou sem entradas. A validação TLS padrão falhou e a enumeração foi obtida com a validação de certificado desativada. [Catálogo oficial](https://advocaciageral.mg.gov.br/legislacoes/pareceres/)
+
+As 30 publicações dos 15 pares com número repetido foram comparadas pelas páginas individuais e, quando disponíveis, pelos arquivos oficiais. A conferência acrescentou sete fichas e vinculou à ficha do nº 16.807 uma segunda página com o mesmo título. A lista geral mostra 16.087, 15.971, 15.882, 15.091, 14.992 e 14.304 também em entradas que remetem, respectivamente, às páginas individuais de 16.807, 15.791, 15.822, 15.901-A, 14.922 e 14.307. As duas páginas de 16.807 coincidem nos metadados de autoria, data, procedência e interessados e no conteúdo da ementa. O inteiro teor segue pendente.
+
+Na revisão anterior dos referenciais, 653 páginas de 42 PDFs locais foram mapeadas para cotejo. As notas abaixo registram o avanço dessa revisão.
 
 [15.823](par-ref/agemg-par-ref-15-823.md): sete páginas físicas transcritas de novo e cotejadas integralmente por Astra. Rodapés 1–6,8 e salto 25→32 preservados; página impressa 7 não recuperada. Nesta nova fila, sete de 653 páginas cotejadas; 646 ainda sem revisão concluída. Limitação TLS histórica mantida; sem novo ID ou aceite global da #259.
 

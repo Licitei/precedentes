@@ -1,0 +1,2914 @@
+# AGE Minas Gerais · Pareceres jurídicos
+
+## 2026
+
+Fichas com síntese do assunto e link para a publicação da AGE. Os pareceres referenciais e normativos já presentes no acervo estão indexados nas respectivas séries. [Catálogo geral da AGE](https://advocaciageral.mg.gov.br/legislacoes/pareceres/)
+
+- [Parecer nº 16.808](agemg-par-16-808.md) — Impacto sobre a despesa de pessoal da transformação de escolas estaduais em unidades do Colégio Tiradentes.
+- [Parecer nº 16.807](agemg-par-16-807.md) — Desconto de usuário frequente e diferenciação tarifária na concessão do Contrato SEINFRA nº 005/2023.
+- [Parecer nº 16.806](agemg-par-16-806.md) — Reequilíbrio econômico-financeiro da concessão patrocinada do Lote Sul de Minas diante de frustração de receita de pedágio.
+- [Parecer nº 16.805](agemg-par-16-805.md) — Campanhas contra a violência no futebol no âmbito da parceria público-privada do Mineirão.
+- [Parecer nº 16.803](agemg-par-16-803.md) — Constituição e manutenção de MEI por servidor em licença para tratar de interesses particulares.
+- [Parecer nº 16.802](agemg-par-16-802.md) — Integração de advogados autárquicos à carreira da advocacia pública estadual.
+- [Parecer nº 16.801](agemg-par-16-801.md) — Indenização por férias-prêmio não usufruídas por servidores civis e militares estaduais.
+- [Parecer nº 16.800](agemg-par-16-800.md) — Abono de permanência na base do terço de férias em recurso relativo à Deliberação CAP nº 28.113.
+- [Parecer nº 16.799](agemg-par-16-799.md) — Abono de permanência na base do terço de férias em recurso relativo à Deliberação CAP nº 28.104.
+- [Parecer nº 16.798](agemg-par-16-798.md) — Gratificação de Estímulo à Produção Individual nas carreiras fazendárias.
+- [Parecer nº 16.797](agemg-par-16-797.md) — Dedução e limitação temporal de reajustes da Gratificação de Incentivo à Pesquisa e à Docência.
+- [Parecer nº 16.796](agemg-par-16-796.md) — Incidência dos limites da Lei de Responsabilidade Fiscal em face da Emenda à Constituição mineira nº 118/2025.
+- [Parecer nº 16.795](agemg-par-16-795.md) — Usufruto indígena de águas subterrâneas e uso de poços artesianos.
+- [Parecer nº 16.793](agemg-par-16-793.md) — Contratação de pessoal, cessão de servidores e prestação de contas em consórcio público interestadual.
+- [Parecer nº 16.792](agemg-par-16-792.md) — Ressarcimento ao erário de valores pagos a servidor por decisão judicial posteriormente reformada.
+- [Parecer nº 16.790](agemg-par-16-790.md) — Data de ingresso e continuidade no serviço público para regras de transição da aposentadoria.
+- [Parecer nº 16.788](agemg-par-16-788.md) — Aplicação da revisão geral do vencimento básico à Gratificação de Estímulo à Produção Individual.
+- [Parecer nº 16.787](agemg-par-16-787.md) — Recurso de servidor aposentado sobre Gratificação de Desempenho Individual.
+- [Parecer nº 16.783](agemg-par-16-783.md) — Sanção, veto e publicação de dispositivo da Lei Orçamentária Anual encaminhado após o encerramento do processo legislativo.
+- [Parecer nº 16.782](agemg-par-16-782.md) — Parceria público-privada de reforma, manutenção e serviços não pedagógicos em escolas estaduais.
+- [Parecer nº 16.781](agemg-par-16-781.md) — Credenciamento para aquisição de curativos em mercados fluidos sob a Lei nº 14.133/2021.
+
+## 2025
+
+- [Parecer nº 16.780](agemg-par-16-780.md) — Não conhecimento de reclamação administrativa pelo CAP.
+- [Parecer nº 16.779](agemg-par-16-779.md) — Renegociação de dívidas do FGTS da COHAB-MG no regime de recuperação fiscal.
+- [Parecer nº 16.778](agemg-par-16-778.md) — Abono de permanência de servidor público.
+- [Parecer nº 16.777](agemg-par-16-777.md) — Legitimidade do credor fiduciário para cobrança de IPVA.
+- [Parecer nº 16.776](agemg-par-16-776.md) — Recurso ao governador sobre licença para tratamento de saúde.
+- [Parecer nº 16.775](agemg-par-16-775.md) — Limites de publicidade estadual no primeiro semestre do ano eleitoral.
+- [Parecer nº 16.774](agemg-par-16-774.md) — Taxa de fiscalização e efetivo exercício do poder de polícia.
+- [Parecer nº 16.773](agemg-par-16-773.md) — Consórcio de órgãos públicos para microgeração ou minigeração distribuída de energia.
+- [Parecer nº 16.772](agemg-par-16-772.md) — Auxílio-alimentação e ajuda de custo durante afastamentos.
+- [Parecer nº 16.770](agemg-par-16-770.md) — Interveniência de empresas privadas em parcerias com organizações da sociedade civil.
+- [Parecer nº 16.768](agemg-par-16-768.md) — Intempestividade de reclamação administrativa perante o CAP.
+- [Parecer nº 16.767](agemg-par-16-767.md) — Vinculação de receitas do FPE em matéria de dívida pública.
+- [Parecer nº 16.765](agemg-par-16-765.md) — Regularidade de atos sobre benefícios de ICMS.
+- [Parecer nº 16.764](agemg-par-16-764.md) — Competência do CAP para apreciar recurso administrativo.
+- [Parecer nº 16.763](agemg-par-16-763.md) — Classificação e limites de multas tributárias conforme decisões do STF.
+- [Parecer nº 16.762](agemg-par-16-762.md) — Publicidade e radiodifusão educativa.
+- [Parecer nº 16.760](agemg-par-16-760.md) — Recurso sobre pagamento de verbas retidas reconhecidas pela Administração.
+- [Parecer nº 16.759](agemg-par-16-759.md) — Licenciamento, desapropriação e aquisição de áreas para empreendimentos lineares.
+- [Parecer nº 16.758](agemg-par-16-758.md) — Crédito de quinquênios objeto de recurso administrativo.
+- [Parecer nº 16.757](agemg-par-16-757.md) — Cessão de créditos de compensação pela exploração mineral no Propag.
+- [Parecer nº 16.756](agemg-par-16-756.md) — Cessão de créditos de compensação pela exploração de petróleo no Propag.
+- [Parecer nº 16.755](agemg-par-16-755.md) — Cessão de créditos de compensação pela exploração de recursos hídricos no Propag.
+- [Parecer nº 16.753](agemg-par-16-753.md) — Indenização por férias-prêmio não gozadas na aposentadoria de servidora do TJMG.
+- [Parecer nº 16.752](agemg-par-16-752.md) — Coisa julgada em recurso administrativo ao governador.
+- [Parecer nº 16.751](agemg-par-16-751.md) — Partilha da arrecadação de ICMS.
+- [Parecer nº 16.750](agemg-par-16-750.md) — Continuidade de vínculo estatutário na transição entre cargos para fins previdenciários.
+- [Parecer nº 16.748](agemg-par-16-748.md) — Sigilo fiscal e divulgação de informações de contribuintes.
+- [Parecer nº 16.746](agemg-par-16-746.md) — Tempo anterior e regime previdenciário de servidor público.
+- [Parecer nº 16.745](agemg-par-16-745.md) — Imunidade recíproca e retenção de imposto de renda em pagamento a fornecedor.
+- [Parecer nº 16.744](agemg-par-16-744.md) — Modelo de contrato para serviços de informática por dispensa de licitação.
+- [Parecer nº 16.743](agemg-par-16-743.md) — Não cumulatividade do ICMS em operações interestaduais com energia elétrica.
+- [Parecer nº 16.742](agemg-par-16-742.md) — Substituição temporária da diretora-geral de agência reguladora durante licença-maternidade.
+- [Parecer nº 16.741](agemg-par-16-741.md) — Data de ingresso no serviço público para regras de transição da aposentadoria.
+- [Parecer nº 16.740](agemg-par-16-740.md) — Cessão de servidores das carreiras estaduais da educação básica a outros entes.
+- [Parecer nº 16.739](agemg-par-16-739.md) — Instrumentos de cooperação entre Estado e municípios sem transferência de recursos.
+- [Parecer nº 16.738](agemg-par-16-738.md) — Transferência de ações da Codemig à União no Propag.
+- [Parecer nº 16.737](agemg-par-16-737.md) — Transferência de ações da Codemge à União no Propag.
+- [Parecer nº 16.736](agemg-par-16-736.md) — Cessão à União de ações estaduais em empresas estatais no Propag.
+- [Parecer nº 16.735](agemg-par-16-735.md) — Transformação da Cemig em corporação no contexto do Propag.
+- [Parecer nº 16.734](agemg-par-16-734.md) — Desestatização da Copasa no contexto do Propag.
+- [Parecer nº 16.733](agemg-par-16-733.md) — Transferência de imóveis estaduais à União no Propag.
+- [Parecer nº 16.732](agemg-par-16-732.md) — Retenção de IRPF sobre pagamentos a servidores, aposentados e pensionistas residentes no exterior.
+- [Parecer nº 16.731](agemg-par-16-731.md) — Autorização legislativa para adesão ao Propag e encerramento do regime de recuperação fiscal.
+- [Parecer nº 16.728](agemg-par-16-728.md) — Legitimidade de ex-serventuário para pedir nova certidão de tempo de serviço.
+- [Parecer nº 16.727](agemg-par-16-727.md) — Recurso sobre incorporação de adicional de dedicação integral a proventos.
+- [Parecer nº 16.725](agemg-par-16-725.md) — Extensão da carga horária de docentes da UEMG.
+- [Parecer nº 16.722](agemg-par-16-722.md) — Alterações no Código de Trânsito Brasileiro pela Lei nº 14.229/2021.
+- [Parecer nº 16.721](agemg-par-16-721.md) — Minutas de pregão para registro de preços na administração estadual.
+- [Parecer nº 16.720](agemg-par-16-720.md) — Prescrição e decadência do ITCMD em transmissão por morte.
+- [Parecer nº 16.719](agemg-par-16-719.md) — Requisitos de responsabilidade tributária de contabilistas na execução fiscal.
+
+## 2024
+
+- [Parecer nº 16.717](agemg-par-16-717.md) — Convênios de ciência, tecnologia e inovação com fundações de apoio e alcance do Parecer Referencial nº 16.708.
+- [Parecer nº 16.712](agemg-par-16-712.md) — Revisão tarifária periódica dos serviços de saneamento delegados à Copanor.
+- [Parecer nº 16.711](agemg-par-16-711.md) — Prazo e prorrogação de locações de imóveis sob o regime de transição da Lei nº 14.133/2021.
+- [Parecer nº 16.710](agemg-par-16-710.md) — Ajustamento relativo ao rompimento da barragem de Fundão em Mariana.
+- [Parecer nº 16.709](agemg-par-16-709.md) — Recurso sobre extensão da carga horária de servidor público.
+- [Parecer nº 16.707](agemg-par-16-707.md) — Vencimentos, abono de fardamento e ajuda de custo na mobilização de policial civil.
+- [Parecer nº 16.706](agemg-par-16-706.md) — Sobreposição de unidade de conservação e território indígena e regularização fundiária.
+- [Parecer nº 16.704](agemg-par-16-704.md) — Imunidade tributária recíproca de empresa pública prestadora de serviços públicos.
+- [Parecer nº 16.703](agemg-par-16-703.md) — Aptidão física e mental em concurso público e Tema 1.015 do STF.
+- [Parecer nº 16.702](agemg-par-16-702.md) — Ocupação indígena da aldeia Pataxó Mirueira em unidade de conservação.
+- [Parecer nº 16.701](agemg-par-16-701.md) — Limites financeiros da dispensa por valor em contratos com vigência plurianual.
+- [Parecer nº 16.700](agemg-par-16-700.md) — Eficácia de decisões judiciais em relação tributária continuativa.
+- [Parecer nº 16.699](agemg-par-16-699.md) — Competência legislativa e recursos em processo disciplinar.
+- [Parecer nº 16.697](agemg-par-16-697.md) — Remuneração de servidor público.
+- [Parecer nº 16.696](agemg-par-16-696.md) — Contratação temporária em emergência sanitária e limites de despesa com pessoal.
+- [Parecer nº 16.695](agemg-par-16-695.md) — Duplo grau de revisão disciplinar na Lei Orgânica Nacional das Polícias Civis.
+- [Parecer nº 16.694](agemg-par-16-694.md) — Certidão de conformidade em licenciamento ambiental.
+- [Parecer nº 16.691](agemg-par-16-691.md) — Matriz de riscos na alienação do capital social do Bemge.
+- [Parecer nº 16.690](agemg-par-16-690.md) — Alocação de riscos na alienação do capital social do Bemge.
+- [Parecer nº 16.689](agemg-par-16-689.md) — Riscos do edital de alienação do capital social do Bemge.
+- [Parecer nº 16.688](agemg-par-16-688.md) — ICMS e créditos nas transferências entre estabelecimentos da mesma pessoa jurídica.
+- [Parecer nº 16.687](agemg-par-16-687.md) — Cessão, permissão de uso e doação de imóveis públicos durante as eleições municipais.
+- [Parecer nº 16.686](agemg-par-16-686.md) — Recurso sobre acumulação de cargos públicos.
+- [Parecer nº 16.685](agemg-par-16-685.md) — Restituição de adiantamento para aumento de capital da Cemig e correção pela Selic.
+- [Parecer nº 16.684](agemg-par-16-684.md) — Prescrição disciplinar da pena de demissão e aplicação de tese em IRDR.
+- [Parecer nº 16.681](agemg-par-16-681.md) — Seleção de autoridade sanitária e restrições fiscais à reposição de pessoal.
+- [Parecer nº 16.680](agemg-par-16-680.md) — Procedimentos de contratação de caixas escolares e aplicação da Lei nº 14.133/2021.
+- [Parecer nº 16.679](agemg-par-16-679.md) — Pensão por morte de servidor público.
+- [Parecer nº 16.677](agemg-par-16-677.md) — Recolhimento previdenciário de servidor cedido sem ônus para o cedente.
+- [Parecer nº 16.675](agemg-par-16-675.md) — Termo inicial da licença-paternidade em caso de internação do recém-nascido.
+- [Parecer nº 16.673](agemg-par-16-673.md) — Decadência e prescrição na compensação contratual de sociedade de economia mista.
+- [Parecer nº 16.672](agemg-par-16-672.md) — Férias-prêmio não gozadas, contagem em dobro e conversão em dinheiro.
+- [Parecer nº 16.671](agemg-par-16-671.md) — Dispensa temporária de outorga de uso de recursos hídricos.
+- [Parecer nº 16.670](agemg-par-16-670.md) — Compensação de multa contratual com pagamentos devidos à contratada.
+- [Parecer nº 16.669](agemg-par-16-669.md) — Transferência de recursos ao terceiro setor em ano de eleições municipais.
+- [Parecer nº 16.668](agemg-par-16-668.md) — Competência para declaração de utilidade pública de áreas destinadas a empreendimentos minerários.
+- [Parecer nº 16.667](agemg-par-16-667.md) — Operação de crédito do BDMG com o New Development Bank.
+- [Parecer nº 16.666](agemg-par-16-666.md) — ICMS e ISSQN sobre medicamentos manipulados.
+
+## 2023
+
+- [Parecer nº 16.664](agemg-par-16-664.md) — Recomposição financeira da Epamig e regras fiscais aplicáveis a estatal dependente.
+- [Parecer nº 16.663](agemg-par-16-663.md) — Legalidade do serviço de atendimento Fale com a Unimontes.
+- [Parecer nº 16.662](agemg-par-16-662.md) — Regime jurídico de contratos de prestação complementar de serviços no SUS-MG.
+- [Parecer nº 16.661](agemg-par-16-661.md) — Processo disciplinar de professor da educação básica.
+- [Parecer nº 16.659](agemg-par-16-659.md) — Cômputo da remuneração de profissionais no mínimo constitucional de aplicação em educação.
+- [Parecer nº 16.658](agemg-par-16-658.md) — Recurso disciplinar de agente penitenciário por colisão de veículo oficial.
+- [Parecer nº 16.657](agemg-par-16-657.md) — Processo disciplinar por registro fictício de ponto.
+- [Parecer nº 16.656](agemg-par-16-656.md) — Processo disciplinar de servidora da Fhemig.
+- [Parecer nº 16.655](agemg-par-16-655.md) — Jornada, registro de ponto e inassiduidade em processo disciplinar de médico.
+- [Parecer nº 16.654](agemg-par-16-654.md) — Processo disciplinar por irregularidades na gestão escolar e favorecimento de parentes.
+- [Parecer nº 16.652](agemg-par-16-652.md) — Transgressões disciplinares em processo da Polícia Civil.
+- [Parecer nº 16.650](agemg-par-16-650.md) — Regime de substitutos e interinos de serventias extrajudiciais à luz do Tema 779 do STF.
+- [Parecer nº 16.649](agemg-par-16-649.md) — Prescrição em processo disciplinar por falhas de gestão prisional.
+- [Parecer nº 16.648](agemg-par-16-648.md) — Projeto de lei complementar sobre o regime jurídico de servidores civis estaduais.
+- [Parecer nº 16.647](agemg-par-16-647.md) — Inassiduidade e descumprimento de plantões em processo disciplinar de médico.
+- [Parecer nº 16.646](agemg-par-16-646.md) — Abandono de cargo após o término de licença para tratamento de saúde.
+- [Parecer nº 16.645](agemg-par-16-645.md) — Fornecimento de senha de sistema em processo disciplinar da Polícia Civil.
+- [Parecer nº 16.644](agemg-par-16-644.md) — Descumprimento de escala de plantão e inassiduidade em processo disciplinar de médico.
+- [Parecer nº 16.642](agemg-par-16-642.md) — Jornada de plantão e inassiduidade em processo disciplinar de médico.
+- [Parecer nº 16.641](agemg-par-16-641.md) — Irregularidade na marcação de ponto eletrônico e demissão.
+- [Parecer nº 16.639](agemg-par-16-639.md) — Hierarquia e poder disciplinar no IPSEMG.
+- [Parecer nº 16.638](agemg-par-16-638.md) — Apresentação de diploma falso em concurso e nulidade do ato.
+- [Parecer nº 16.637](agemg-par-16-637.md) — Compatibilidade da minuta de decreto do RP2 Minas Caixa com a Lei Estadual nº 24.402/2023.
+- [Parecer nº 16.636](agemg-par-16-636.md) — Descumprimento de plantões em processo disciplinar de cirurgião-dentista.
+- [Parecer nº 16.635](agemg-par-16-635.md) — Registro de ponto e inassiduidade em processo disciplinar de médico.
+- [Parecer nº 16.633](agemg-par-16-633.md) — Processo disciplinar sobre critérios de vacinação na Secretaria de Saúde.
+- [Parecer nº 16.632](agemg-par-16-632.md) — Escala de plantão e inassiduidade em processo disciplinar de médico.
+- [Parecer nº 16.631](agemg-par-16-631.md) — Revisão contratual de concessão para manutenção e exploração de rodovias.
+- [Parecer nº 16.628](agemg-par-16-628.md) — Revisão de demissão disciplinar de policial civil em caso de homicídio de preso.
+- [Parecer nº 16.627](agemg-par-16-627.md) — Recurso contra suspensão por ingresso com celular em unidade prisional.
+- [Parecer nº 16.626](agemg-par-16-626.md) — Recurso contra demissão de médico por irregularidades de jornada e ponto.
+- [Parecer nº 16.625](agemg-par-16-625.md) — Demissão de médico por inassiduidade e registro irregular de ponto.
+- [Parecer nº 16.624](agemg-par-16-624.md) — Acumulação de cargos de professora e diretora escolar.
+- [Parecer nº 16.623](agemg-par-16-623.md) — Repreensão por falhas no planejamento e na execução de escolta para sessão do júri.
+- [Parecer nº 16.622](agemg-par-16-622.md) — Conversão de desligamento em demissão em processo disciplinar sobre jornada médica.
+- [Parecer nº 16.621](agemg-par-16-621.md) — Transferência irregular de veículos e omissão de registro de infração em processo disciplinar da Polícia Civil.
+- [Parecer nº 16.620](agemg-par-16-620.md) — Alcance da suspensão de licitar e contratar aplicada pela Polícia Militar sob a Lei nº 8.666/1993.
+- [Parecer nº 16.619](agemg-par-16-619.md) — Absolvição criminal como fato novo em processo de demissão de policial civil.
+- [Parecer nº 16.618](agemg-par-16-618.md) — Recurso contra suspensão de agente penitenciário por extravio de materiais.
+- [Parecer nº 16.617](agemg-par-16-617.md) — Intenção de abandonar o cargo e recurso contra demissão.
+- [Parecer nº 16.616](agemg-par-16-616.md) — Recurso ao governador em pedido de revisão de aposentadoria.
+- [Parecer nº 16.615](agemg-par-16-615.md) — Recurso contra demissão de professor por assédio sexual.
+- [Parecer nº 16.614](agemg-par-16-614.md) — Recurso contra suspensão de agente penitenciário por folgas indevidas.
+- [Parecer nº 16.613](agemg-par-16-613.md) — Revisão disciplinar após absolvição criminal de policial civil.
+- [Parecer nº 16.612](agemg-par-16-612.md) — Uso de veículo oficial e de motorista em processo disciplinar de diretor de unidade prisional.
+- [Parecer nº 16.611](agemg-par-16-611.md) — Admissibilidade de recurso contra demissão de médico por inassiduidade.
+- [Parecer nº 16.610](agemg-par-16-610.md) — Reenquadramento funcional e alteração de regime jurídico de servidora do IEF.
+- [Parecer nº 16.609](agemg-par-16-609.md) — Uso particular de veículo oficial durante escolta hospitalar.
+- [Parecer nº 16.608](agemg-par-16-608.md) — Admissibilidade de recurso disciplinar sobre descumprimento de plantões médicos.
+- [Parecer nº 16.607](agemg-par-16-607.md) — Sindicância sobre guarda e extravio de bens em delegacia.
+- [Parecer nº 16.606](agemg-par-16-606.md) — Recurso disciplinar de professor contra demissão por assédio sexual.
+- [Parecer nº 16.605](agemg-par-16-605.md) — Incidente de insanidade mental em processo por abandono de cargo.
+- [Parecer nº 16.604](agemg-par-16-604.md) — Fiscalização contratual em processo disciplinar de servidor do extinto DEOP.
+- [Parecer nº 16.603](agemg-par-16-603.md) — Recurso disciplinar de diretor de presídio por embriaguez ao volante.
+- [Parecer nº 16.602](agemg-par-16-602.md) — Intempestividade em recurso contra suspensão por omissão no dever de vigilância.
+- [Parecer nº 16.601](agemg-par-16-601.md) — Recurso sobre fuga de custodiado autorizado a trabalhar em local diverso.
+- [Parecer nº 16.600](agemg-par-16-600.md) — Acumulação de cargos de professor e assistente técnico de administração.
+- [Parecer nº 16.599](agemg-par-16-599.md) — Abandono de cargo e incompatibilidade de horários.
+- [Parecer nº 16.598](agemg-par-16-598.md) — Substituição da taxa Libor em contratos de financiamento com o Banco do Brasil.
+- [Parecer nº 16.597](agemg-par-16-597.md) — Omissão no dever de vigilância em processo disciplinar de prestador de serviço penitenciário.
+- [Parecer nº 16.596](agemg-par-16-596.md) — Recurso contra demissão de professor por assédio sexual.
+- [Parecer nº 16.595](agemg-par-16-595.md) — Atuação de servidor do IEF na tramitação de processos administrativos.
+- [Parecer nº 16.594](agemg-par-16-594.md) — Prazo prescricional e termo inicial para cobrança de despesas processuais não pagas.
+- [Parecer nº 16.593](agemg-par-16-593.md) — Suspensão disciplinar por descumprimento do regime de dedicação exclusiva.
+- [Parecer nº 16.592](agemg-par-16-592.md) — Documento falso na nomeação de diretor escolar e conversão do desligamento em demissão.
+- [Parecer nº 16.591](agemg-par-16-591.md) — Suspensão disciplinar de agente penitenciário por dormir em serviço.
+- [Parecer nº 16.590](agemg-par-16-590.md) — Suspensão por abandono de posto durante escolta hospitalar.
+- [Parecer nº 16.589](agemg-par-16-589.md) — Intempestividade em recurso disciplinar de professor por assédio sexual.
+- [Parecer nº 16.588](agemg-par-16-588.md) — Omissão na contagem de custodiados em processo disciplinar sobre fuga.
+- [Parecer nº 16.587](agemg-par-16-587.md) — Falhas de escolta durante trabalho externo e fuga de custodiado.
+- [Parecer nº 16.585](agemg-par-16-585.md) — Supressão de área de proteção especial por decreto.
+- [Parecer nº 16.584](agemg-par-16-584.md) — Anteprojeto de lei sobre renúncia a benefício de previdência complementar e acesso a benefício assistencial.
+- [Parecer nº 16.583](agemg-par-16-583.md) — Recurso sobre reversão de aposentadoria por invalidez.
+- [Parecer nº 16.581](agemg-par-16-581.md) — Crédito suplementar e remanejamento orçamentário para projetos de reparação relacionados à barragem de Fundão.
+- [Parecer nº 16.580](agemg-par-16-580.md) — Seleção pública de OSCIP para o Programa Geração Esporte.
+- [Parecer nº 16.579](agemg-par-16-579.md) — Contratação de parte relacionada na PPP de construção e gestão de presídios.
+- [Parecer nº 16.578](agemg-par-16-578.md) — Participação de entidades sem fins lucrativos na licitação do projeto Novo Socioeducativo.
+- [Parecer nº 16.577](agemg-par-16-577.md) — Imunidade tributária recíproca da Fundação Clóvis Salgado.
+- [Parecer nº 16.575](agemg-par-16-575.md) — Saldo remanescente na extinção do plano de previdência complementar MinasCaixa RP-2.
+- [Parecer nº 16.574](agemg-par-16-574.md) — Repreensão disciplinar por ingresso irregular de visitas em unidade prisional.
+- [Parecer nº 16.572](agemg-par-16-572.md) — Dever de lealdade e dedicação exclusiva em processo disciplinar na Secretaria da Fazenda.
+- [Parecer nº 16.571](agemg-par-16-571.md) — Intempestividade de recurso hierárquico em processo disciplinar.
+- [Parecer nº 16.570](agemg-par-16-570.md) — Contratação de terceiros para manutenção de infraestrutura em PPP prisional.
+- [Parecer nº 16.569](agemg-par-16-569.md) — Vedação constitucional de acréscimos remuneratórios em cascata e direito adquirido.
+- [Parecer nº 16.568](agemg-par-16-568.md) — Uso de recursos de caixa escolar e abandono de cargo em processo disciplinar.
+- [Parecer nº 16.567](agemg-par-16-567.md) — Adicional noturno na Polícia Civil e tempestividade de reclamação administrativa.
+- [Parecer nº 16.566](agemg-par-16-566.md) — Recurso contra demissão disciplinar de professor por assédio sexual.
+- [Parecer nº 16.565](agemg-par-16-565.md) — Redistribuição de processos sem autorização em procedimento disciplinar de procurador estadual.
+- [Parecer nº 16.564](agemg-par-16-564.md) — Inassiduidade e exercício de atividade remunerada durante licença de saúde.
+- [Parecer nº 16.563](agemg-par-16-563.md) — Pregão eletrônico para confecção, fornecimento e instalação de persianas na sede da AGE.
+- [Parecer nº 16.562](agemg-par-16-562.md) — Documento falso na nomeação de diretor escolar e conversão do desligamento em demissão.
+- [Parecer nº 16.561](agemg-par-16-561.md) — Pedido de reconsideração de cassação de aposentadoria, efeito suspensivo e prescrição.
+- [Parecer nº 16.560](agemg-par-16-560.md) — Pedido de reconsideração de cassação de aposentadoria, prescrição e constitucionalidade da pena.
+- [Parecer nº 16.559](agemg-par-16-559.md) — Recurso disciplinar contra demissão de professor por assédio sexual.
+- [Parecer nº 16.558](agemg-par-16-558.md) — Recurso contra demissão por ingresso com celular em unidade prisional.
+- [Parecer nº 16.557](agemg-par-16-557.md) — Sindicância sobre autorização de acesso e atuação de pessoa alheia à Polícia Civil.
+- [Parecer nº 16.556](agemg-par-16-556.md) — Recurso contra suspensão disciplinar relacionada a fuga de detento.
+- [Parecer nº 16.555](agemg-par-16-555.md) — Intempestividade de recurso contra suspensão disciplinar após fuga de detento.
+- [Parecer nº 16.554](agemg-par-16-554.md) — Recurso contra demissão em processo disciplinar por agressões que resultaram na morte de custodiado.
+- [Parecer nº 16.552](agemg-par-16-552.md) — Legitimidade para executar multas do TCE-MG em casos de dano ao erário municipal, à luz do Tema 642 do STF.
+- [Parecer nº 16.551](agemg-par-16-551.md) — Nexo entre o serviço de bombeiro militar e o evento que fundamenta pedido de pensão acidentária.
+- [Parecer nº 16.550](agemg-par-16-550.md) — Suspensão disciplinar por falhas na distribuição de agentes e no cumprimento de normas de segurança.
+- [Parecer nº 16.548](agemg-par-16-548.md) — Recurso contra repreensão disciplinar por descumprimento das regras de controle de frequência.
+- [Parecer nº 16.547](agemg-par-16-547.md) — Adaptação razoável de exames físicos para candidatos com deficiência em concurso público.
+- [Parecer nº 16.545](agemg-par-16-545.md) — Revisão de cassação de aposentadoria em caso de ausências reiteradas de investigador.
+- [Parecer nº 16.544](agemg-par-16-544.md) — Suspensão disciplinar por omissão de socorro a detento e suspensão judicial dos efeitos da sanção.
+- [Parecer nº 16.543](agemg-par-16-543.md) — Revisão de repreensão por uso indevido de veículo oficial de presídio.
+- [Parecer nº 16.542](agemg-par-16-542.md) — Regulamentação da contratação temporária para funções de magistério.
+- [Parecer nº 16.539](agemg-par-16-539.md) — Processo disciplinar por descumprimento de normas de segurança na movimentação de custodiado.
+- [Parecer nº 16.538](agemg-par-16-538.md) — Recurso contra suspensão disciplinar por conduta incompatível com o cargo.
+
+## 2022
+
+- [Parecer nº 16.537](agemg-par-16-537.md) — Aproveitamento do adicional de desempenho do cargo anterior após aprovação em novo concurso.
+- [Parecer nº 16.536](agemg-par-16-536.md) — Revisão de alíquotas de contribuição para seguros e pecúlio no IPSEMG.
+- [Parecer nº 16.532](agemg-par-16-532.md) — Reserva de terras devolutas para interesse público e incidência de vedações eleitorais.
+- [Parecer nº 16.531](agemg-par-16-531.md) — Recurso contra suspensão disciplinar por omissão e dolo eventual.
+- [Parecer nº 16.529](agemg-par-16-529.md) — Prova emprestada em processo disciplinar que resultou em demissão.
+- [Parecer nº 16.526](agemg-par-16-526.md) — Intempestividade de recurso contra demissão por ingresso com celular em presídio.
+- [Parecer nº 16.525](agemg-par-16-525.md) — Admissibilidade de recurso contra demissão por ingresso com drogas e celulares em presídio.
+- [Parecer nº 16.522](agemg-par-16-522.md) — Absolvição criminal como fato novo para revisão de demissão disciplinar na Polícia Civil.
+- [Parecer nº 16.521](agemg-par-16-521.md) — Admissibilidade de revisão disciplinar de policial civil após absolvição criminal.
+- [Parecer nº 16.520](agemg-par-16-520.md) — Recurso contra suspensão disciplinar por dormir durante o expediente.
+- [Parecer nº 16.519](agemg-par-16-519.md) — Dever de fiscalização e sanções por omissão na declaração de carga poluidora.
+- [Parecer nº 16.517](agemg-par-16-517.md) — Condições para restituição de valores mediante desconto em folha de servidor.
+- [Parecer nº 16.516](agemg-par-16-516.md) — Intempestividade de recurso contra suspensão por falha de vigilância e fuga de custodiado.
+- [Parecer nº 16.515](agemg-par-16-515.md) — Demarcação de reserva legal em área de vereda e seu entorno.
+- [Parecer nº 16.514](agemg-par-16-514.md) — Repreensão por guarda de arma sem registro e pedido de compromisso disciplinar.
+- [Parecer nº 16.513](agemg-par-16-513.md) — Captação de água por poços artesianos em área urbana e legislação de saneamento básico.
+- [Parecer nº 16.511](agemg-par-16-511.md) — Ajustamento de conduta sobre segurança contra incêndio no Museu da Escola de Minas Gerais.
+- [Parecer nº 16.510](agemg-par-16-510.md) — Promoção por merecimento e antiguidade e restrições fiscais e orçamentárias.
+- [Parecer nº 16.509](agemg-par-16-509.md) — Suspensão disciplinar por abandono de posto de escolta.
+- [Parecer nº 16.508](agemg-par-16-508.md) — Intempestividade de recurso em processo sobre acesso e divulgação de documentos sigilosos.
+- [Parecer nº 16.506](agemg-par-16-506.md) — Intempestividade de recurso contra demissão por falsificação documental na Polícia Civil.
+- [Parecer nº 16.505](agemg-par-16-505.md) — Remoção de pesquisador estadual após alteração da legislação da carreira.
+- [Parecer nº 16.503](agemg-par-16-503.md) — Restrições ao exercício de atividade privada por procuradora estadual e sociedade limitada unipessoal.
+- [Parecer nº 16.502](agemg-par-16-502.md) — Salário mínimo na remuneração de servidor com jornada reduzida.
+- [Parecer nº 16.501](agemg-par-16-501.md) — Apossamento administrativo, desafetação e devolução de imóvel usado em posto de fiscalização.
+- [Parecer nº 16.500](agemg-par-16-500.md) — Anteprojeto de lei complementar sobre imunidade tributária previdenciária qualificada.
+- [Parecer nº 16.499](agemg-par-16-499.md) — Criação de carreiras de apoio técnico, administrativo e operacional da AGE.
+- [Parecer nº 16.495](agemg-par-16-495.md) — Intempestividade de recurso disciplinar por negligência com material bélico.
+- [Parecer nº 16.491](agemg-par-16-491.md) — Suspensão disciplinar por negligência no recebimento de preso que fugiu.
+- [Parecer nº 16.487](agemg-par-16-487.md) — Recurso administrativo sobre revisão de aposentadoria.
+- [Parecer nº 16.484](agemg-par-16-484.md) — Competência da Câmara Disciplinar da Polícia Civil para julgar recursos administrativos.
+- [Parecer nº 16.482](agemg-par-16-482.md) — Fato gerador, vencimento e lançamento da taxa florestal.
+- [Parecer nº 16.481](agemg-par-16-481.md) — Reequilíbrio econômico-financeiro de contratos diante da alta de insumos na pandemia.
+- [Parecer nº 16.480](agemg-par-16-480.md) — Anteprojeto de alteração da legislação estadual de previdência complementar.
+- [Parecer nº 16.479](agemg-par-16-479.md) — Fato gerador e constitucionalidade da taxa florestal.
+- [Parecer nº 16.478](agemg-par-16-478.md) — Contratação temporária no magistério e restrições eleitorais.
+- [Parecer nº 16.477](agemg-par-16-477.md) — Possíveis efeitos tributários da PEC nº 15/2022.
+- [Parecer nº 16.476](agemg-par-16-476.md) — Recurso disciplinar por favorecimento real impróprio.
+- [Parecer nº 16.475](agemg-par-16-475.md) — Independência das instâncias disciplinar e penal diante da prescrição criminal.
+- [Parecer nº 16.472](agemg-par-16-472.md) — Intempestividade de recurso disciplinar por descumprimento de jornada e registros falsos de frequência.
+- [Parecer nº 16.470](agemg-par-16-470.md) — Fiscalização e penalidades aplicáveis ao parceiro privado em concessão administrativa.
+- [Parecer nº 16.467](agemg-par-16-467.md) — Intempestividade de recurso disciplinar por retirada de medicamento sem autorização.
+- [Parecer nº 16.466](agemg-par-16-466.md) — Benefício especial de previdência complementar de servidor estadual.
+- [Parecer nº 16.465](agemg-par-16-465.md) — Efeitos do PLP nº 18/2022 sobre alíquotas de ICMS.
+- [Parecer nº 16.464](agemg-par-16-464.md) — Proventos proporcionais na aposentadoria compulsória disciplinar de juiz do TJMMG.
+- [Parecer nº 16.463](agemg-par-16-463.md) — Uso da Ufemg no cálculo da reposição florestal em situações anteriores ao Decreto nº 47.749/2019.
+- [Parecer nº 16.461](agemg-par-16-461.md) — Aditivo para substituir a Libor pela SOFR em operação de crédito com o Banco do Nordeste.
+- [Parecer nº 16.460](agemg-par-16-460.md) — Titulação de famílias desapropriadas e reassentadas pela construção da barragem de Setúbal.
+- [Parecer nº 16.458](agemg-par-16-458.md) — Revisão de demissão disciplinar na Polícia Civil.
+- [Parecer nº 16.457](agemg-par-16-457.md) — Titularidade da receita de imposto de renda retido na fonte em pagamentos estaduais.
+- [Parecer nº 16.455](agemg-par-16-455.md) — Efeitos futuros da coisa julgada tributária à luz dos Temas 881 e 885 do STF.
+- [Parecer nº 16.454](agemg-par-16-454.md) — Admissibilidade de revisão disciplinar de demissão após prisão em flagrante por tráfico.
+- [Parecer nº 16.453](agemg-par-16-453.md) — Restrições à contagem de tempo de serviço sob a Lei Complementar nº 173/2020.
+- [Parecer nº 16.452](agemg-par-16-452.md) — Regulamento básico da auditoria interna estadual.
+- [Parecer nº 16.451](agemg-par-16-451.md) — Admissibilidade de revisão da demissão disciplinar prevista no art. 158, II, da Lei nº 5.406/1969.
+- [Parecer nº 16.450](agemg-par-16-450.md) — Minuta de decreto sobre conflito de interesses de agentes públicos estaduais.
+- [Parecer nº 16.449](agemg-par-16-449.md) — Compromissos de ajustamento disciplinar e consensualidade nas sanções a agentes públicos.
+- [Parecer nº 16.448](agemg-par-16-448.md) — Recurso disciplinar contra suspensão de servidor público.
+- [Parecer nº 16.447](agemg-par-16-447.md) — Recurso disciplinar contra demissão de servidor público.
+- [Parecer nº 16.446](agemg-par-16-446.md) — Regulamentação estadual da Lei Anticorrupção e do processo de responsabilização.
+- [Parecer nº 16.445](agemg-par-16-445.md) — Retenção de imposto de renda sobre honorários pagos por precatório ou RPV a sociedade optante pelo Simples Nacional.
+- [Parecer nº 16.444](agemg-par-16-444.md) — Reclamação sobre promoção por escolaridade adicional e reposicionamento funcional.
+- [Parecer nº 16.443](agemg-par-16-443.md) — Conversão de tempo de serviço especial em comum para servidor público.
+- [Parecer nº 16.442](agemg-par-16-442.md) — Admissibilidade de revisão da demissão disciplinar de policial civil.
+- [Parecer nº 16.440](agemg-par-16-440.md) — Recurso sobre redução de jornada de servidor com dependente com deficiência e pagamento de ajuda de custo.
+- [Parecer nº 16.439](agemg-par-16-439.md) — Compensação administrativa de créditos não tributários inscritos em dívida ativa entre relações contratuais distintas.
+- [Parecer nº 16.438](agemg-par-16-438.md) — Contribuição previdenciária de militares estaduais e pensionistas à luz do Tema 1.177 do STF.
+- [Parecer nº 16.437](agemg-par-16-437.md) — Suspensão do prazo de posse diante de greve de médicos peritos.
+- [Parecer nº 16.435](agemg-par-16-435.md) — Acumulação de aposentadorias e pensões por morte pelo cônjuge sobrevivente.
+- [Parecer nº 16.434](agemg-par-16-434.md) — Chamamento público para termos de colaboração, fomento e acordos de cooperação com organizações da sociedade civil.
+- [Parecer nº 16.433](agemg-par-16-433.md) — Recurso disciplinar contra suspensão de servidor público.
+- [Parecer nº 16.431](agemg-par-16-431.md) — Compromissos administrativos e tributários em protocolo de intenções com a AXS Energia.
+- [Parecer nº 16.430](agemg-par-16-430.md) — Ressarcimento de pagamento indevido a servidor falecido e prescrição da cobrança.
+- [Parecer nº 16.429](agemg-par-16-429.md) — Apuração de infrações funcionais sob a Lei Estadual nº 869/1952.
+- [Parecer nº 16.428](agemg-par-16-428.md) — Contratação temporária por entidades privadas da administração indireta estadual.
+- [Parecer nº 16.427](agemg-par-16-427.md) — Projeto de lei para criação de serviço social autônomo.
+- [Parecer nº 16.426](agemg-par-16-426.md) — Rateio extraordinário de sobras do Fundeb destinadas a profissionais da educação básica.
+- [Parecer nº 16.424](agemg-par-16-424.md) — Aplicabilidade do art. 8º da Lei Complementar nº 173/2020 após decisão judicial.
+- [Parecer nº 16.423](agemg-par-16-423.md) — Suspensão de servidor por infrações disciplinares previstas na Lei Estadual nº 869/1952.
+- [Parecer nº 16.421](agemg-par-16-421.md) — Motivação e cálculo do valor unitário da cota da GIEFS.
+- [Parecer nº 16.420](agemg-par-16-420.md) — Compensação tributária entre dívida ativa e crédito por indébito reconhecido judicialmente.
+- [Parecer nº 16.419](agemg-par-16-419.md) — Negócio jurídico processual sobre matéria de direito e homologação de acordo.
+
+## 2021
+
+- [Parecer nº 16.415](agemg-par-16-415.md) — Mínimo constitucional destinado ao fomento da pesquisa pela Fapemig.
+- [Parecer nº 16.414](agemg-par-16-414.md) — Protocolo de intenções do consórcio interestadual sobre o clima Brasil Verde.
+- [Parecer nº 16.413](agemg-par-16-413.md) — Pensão por morte de dependentes de ex-servidores contribuintes da CBGC.
+- [Parecer nº 16.412](agemg-par-16-412.md) — Demissão em processo disciplinar da Polícia Civil.
+- [Parecer nº 16.411](agemg-par-16-411.md) — Imunidade previdenciária de aposentados e pensionistas do RPPS mineiro.
+- [Parecer nº 16.410](agemg-par-16-410.md) — Pedido de retificação funcional de investigador de polícia perante o CAP.
+- [Parecer nº 16.409](agemg-par-16-409.md) — Infrações disciplinares no processo nº 162.913/2013.
+- [Parecer nº 16.408](agemg-par-16-408.md) — Alteração do limite da imunidade previdenciária de aposentados e pensionistas.
+- [Parecer nº 16.407](agemg-par-16-407.md) — Infrações funcionais no processo disciplinar COGE nº 72/2017.
+- [Parecer nº 16.406](agemg-par-16-406.md) — Afastamento de servidora gestante durante a pandemia.
+- [Parecer nº 16.405](agemg-par-16-405.md) — Infrações funcionais sob a Lei Estadual nº 869/1952.
+- [Parecer nº 16.403](agemg-par-16-403.md) — Atos administrativos questionados em inquérito civil e ações de improbidade.
+- [Parecer nº 16.402](agemg-par-16-402.md) — Contribuição patronal no sistema de proteção social dos militares estaduais.
+- [Parecer nº 16.401](agemg-par-16-401.md) — Bolsas de formação docente e cooperação federativa no Projeto Mãos Dadas.
+- [Parecer nº 16.400](agemg-par-16-400.md) — Substituição da Libor em empréstimos estaduais com o Banco Internacional para Reconstrução e Desenvolvimento.
+- [Parecer nº 16.399](agemg-par-16-399.md) — Substituição da Libor em empréstimos estaduais com o Banco Interamericano de Desenvolvimento.
+- [Parecer nº 16.398](agemg-par-16-398.md) — Remissão de crédito por reposição florestal, prescrição administrativa e atualização monetária.
+- [Parecer nº 16.397](agemg-par-16-397.md) — Projeto de estatuto disciplinar da Polícia Civil de Minas Gerais.
+- [Parecer nº 16.396](agemg-par-16-396.md) — Duração, prorrogação e eventual retorno antecipado da licença-maternidade de servidora.
+- [Parecer nº 16.395](agemg-par-16-395.md) — Infrações funcionais e demissão a bem do serviço público.
+- [Parecer nº 16.394](agemg-par-16-394.md) — Aplicação da isenção de imposto de renda prevista no art. 6º, XIV, da Lei nº 7.713/1988 a militares estaduais.
+- [Parecer nº 16.393](agemg-par-16-393.md) — Acordo de cooperação técnica e proteção de dados pessoais.
+- [Parecer nº 16.392](agemg-par-16-392.md) — Aditamento de empréstimos estaduais com o BID para substituir a Libor.
+- [Parecer nº 16.389](agemg-par-16-389.md) — Contagem de tempo para adicionais de servidor após a Emenda Constitucional mineira nº 57/2003.
+- [Parecer nº 16.388](agemg-par-16-388.md) — Reiteração de pedido de revisão disciplinar na Polícia Civil.
+- [Parecer nº 16.387](agemg-par-16-387.md) — Recurso contra decisão do Conselho de Administração de Pessoal.
+- [Parecer nº 16.386](agemg-par-16-386.md) — Concessão de inspeção e vistoria veicular após o julgamento da ADI nº 5.360.
+- [Parecer nº 16.385](agemg-par-16-385.md) — IPTU e imunidade recíproca em imóvel locado pelo Estado.
+- [Parecer nº 16.384](agemg-par-16-384.md) — Recurso ao governador contra suspensão disciplinar de servidor.
+- [Parecer nº 16.383](agemg-par-16-383.md) — Pedido de reconsideração de cassação disciplinar de aposentadoria.
+- [Parecer nº 16.382](agemg-par-16-382.md) — Novo requerimento ao CAP após deliberação ratificada pelo governador.
+- [Parecer nº 16.381](agemg-par-16-381.md) — Dação em pagamento de bem público e repartição de receitas tributárias.
+- [Parecer nº 16.380](agemg-par-16-380.md) — Cassação de aposentadoria em processo disciplinar.
+- [Parecer nº 16.379](agemg-par-16-379.md) — Reclamação ao CAP para revisão de decisão disciplinar.
+- [Parecer nº 16.378](agemg-par-16-378.md) — Redirecionamento de execução fiscal e responsabilidade tributária.
+- [Parecer nº 16.376](agemg-par-16-376.md) — Acumulação de cargos e demissão em processo disciplinar.
+- [Parecer nº 16.375](agemg-par-16-375.md) — Cômputo da licença-maternidade como efetivo exercício.
+- [Parecer nº 16.374](agemg-par-16-374.md) — Teto remuneratório e base da contribuição previdenciária.
+- [Parecer nº 16.373](agemg-par-16-373.md) — Constitucionalidade da norma estadual sobre poluição sonora.
+- [Parecer nº 16.372](agemg-par-16-372.md) — Transparência, acesso à informação e proteção de dados pessoais.
+- [Parecer nº 16.371](agemg-par-16-371.md) — Acordo arbitral e reequilíbrio econômico-financeiro no procedimento CAMARB nº 29/2018.
+- [Parecer nº 16.370](agemg-par-16-370.md) — Processo administrativo disciplinar e precedentes da AGE.
+- [Parecer nº 16.369](agemg-par-16-369.md) — Acordo em ação civil pública sobre a Mata Atlântica.
+- [Parecer nº 16.368](agemg-par-16-368.md) — Teto remuneratório na acumulação de aposentadoria e pensão por morte.
+- [Parecer nº 16.367](agemg-par-16-367.md) — Processo administrativo de servidor sob o Decreto Estadual nº 46.549/2014.
+- [Parecer nº 16.366](agemg-par-16-366.md) — Reclamação administrativa de servidor da Secretaria de Educação perante o CAP.
+- [Parecer nº 16.364](agemg-par-16-364.md) — Limites fiscais à reposição de pessoal, à criação de cargos e à concessão de vantagens.
+- [Parecer nº 16.363](agemg-par-16-363.md) — Remarcação de teste físico em concurso para candidata gestante.
+- [Parecer nº 16.362](agemg-par-16-362.md) — Abono de permanência de servidor público.
+- [Parecer nº 16.361](agemg-par-16-361.md) — Base de cálculo do Pasep em operações intragovernamentais e no RPPS.
+- [Parecer nº 16.360](agemg-par-16-360.md) — Devido processo legal no ressarcimento ao erário mediante desconto em folha.
+- [Parecer nº 16.359](agemg-par-16-359.md) — Curso de formação, validade de concurso e restrições fiscais à reposição de pessoal.
+- [Parecer nº 16.358](agemg-par-16-358.md) — Processo administrativo disciplinar e precedentes sobre sua revisão.
+- [Parecer nº 16.357](agemg-par-16-357.md) — Minutas-padrão do marco regulatório das organizações da sociedade civil.
+- [Parecer nº 16.356](agemg-par-16-356.md) — Regulamentação estadual da imunidade tributária previdenciária qualificada.
+- [Parecer nº 16.355](agemg-par-16-355.md) — Recurso em processo disciplinar.
+- [Parecer nº 16.353](agemg-par-16-353.md) — Prorrogação de contrato de concessão de serviço público.
+- [Parecer nº 16.352](agemg-par-16-352.md) — Base de cálculo da pensão por morte e teto remuneratório.
+- [Parecer nº 16.351](agemg-par-16-351.md) — Processo disciplinar sob a Lei Estadual nº 5.406/1969.
+- [Parecer nº 16.350](agemg-par-16-350.md) — Aposentadoria e proventos de servidor público.
+- [Parecer nº 16.349](agemg-par-16-349.md) — Contratação da folha dos servidores da educação e regras do FNDE para recursos do Fundeb.
+- [Parecer nº 16.348](agemg-par-16-348.md) — Recurso de servidora contra decisão do Conselho de Administração de Pessoal.
+- [Parecer nº 16.347](agemg-par-16-347.md) — Concessão dos serviços públicos de inspeção e vistoria veicular.
+- [Parecer nº 16.346](agemg-par-16-346.md) — Regime previdenciário aplicável a membro do Ministério Público.
+- [Parecer nº 16.345](agemg-par-16-345.md) — Aproveitamento de créditos de ICMS e efeitos de decisão transitada em julgado.
+- [Parecer nº 16.344](agemg-par-16-344.md) — Aposentadoria de servidor público estadual.
+- [Parecer nº 16.343](agemg-par-16-343.md) — Classificação orçamentária das receitas de acordo judicial de reparação.
+- [Parecer nº 16.342](agemg-par-16-342.md) — Processo disciplinar sob as Leis Estaduais nº 869/1952 e nº 14.184/2002.
+- [Parecer nº 16.341](agemg-par-16-341.md) — Competência para dispor sobre servidão em imóvel público em termo de ajustamento de conduta.
+- [Parecer nº 16.340](agemg-par-16-340.md) — Pedido de revisão de processo administrativo disciplinar.
+- [Parecer nº 16.339](agemg-par-16-339.md) — Recurso de servidor contra decisão do Conselho de Administração de Pessoal.
+- [Parecer nº 16.338](agemg-par-16-338.md) — Reclamação funcional perante o Conselho de Administração de Pessoal.
+- [Parecer nº 16.337](agemg-par-16-337.md) — Processo disciplinar sob a legislação estadual de servidores e processo administrativo.
+- [Parecer nº 16.336](agemg-par-16-336.md) — Substituição da taxa Libor em contratos de empréstimo com o BIRD.
+- [Parecer nº 16.335](agemg-par-16-335.md) — Minuta de decreto sobre crédito outorgado de ICMS para investimento viário.
+- [Parecer nº 16.334](agemg-par-16-334.md) — Recurso hierárquico impróprio em sindicância da Polícia Civil.
+- [Parecer nº 16.333](agemg-par-16-333.md) — Substituição da taxa Libor em contratos de empréstimo com o BID.
+- [Parecer nº 16.332](agemg-par-16-332.md) — Restrições fiscais à reposição e à substituição de pessoal.
+- [Parecer nº 16.331](agemg-par-16-331.md) — Contribuição previdenciária sobre vantagens que não se incorporam a proventos.
+- [Parecer nº 16.329](agemg-par-16-329.md) — Teto remuneratório aplicável a procuradores do Estado.
+- [Parecer nº 16.328](agemg-par-16-328.md) — Revisão de processo disciplinar na Polícia Civil.
+- [Parecer nº 16.327](agemg-par-16-327.md) — Processo administrativo disciplinar revisional nº 70/2017.
+- [Parecer nº 16.326](agemg-par-16-326.md) — Decadência do direito à pensão por morte de servidor.
+- [Parecer nº 16.325](agemg-par-16-325.md) — Pedido de revisão em processo administrativo disciplinar.
+- [Parecer nº 16.324](agemg-par-16-324.md) — Revisão de processo administrativo disciplinar.
+- [Parecer nº 16.323](agemg-par-16-323.md) — Presunção de inocência no regime jurídico dos militares estaduais.
+- [Parecer nº 16.322](agemg-par-16-322.md) — Pagamento retroativo de promoção e progressão na carreira estadual.
+- [Parecer nº 16.321](agemg-par-16-321.md) — Limite de idade para ingresso no Quadro de Oficiais de Saúde da Polícia Militar e do Corpo de Bombeiros.
+- [Parecer nº 16.320](agemg-par-16-320.md) — Pedido de revisão em processo administrativo disciplinar.
+- [Parecer nº 16.319](agemg-par-16-319.md) — Revisão de processo disciplinar de servidor público.
+- [Parecer nº 16.318](agemg-par-16-318.md) — Substituição da Libor em contratos de empréstimo com o BID.
+- [Parecer nº 16.317](agemg-par-16-317.md) — Apuração disciplinar de servidor público.
+- [Parecer nº 16.316](agemg-par-16-316.md) — Pedido de revisão disciplinar de servidor público.
+- [Parecer nº 16.315](agemg-par-16-315.md) — Regime jurídico dos servidores públicos civis.
+- [Parecer nº 16.314](agemg-par-16-314.md) — Restrições fiscais à reposição e substituição de pessoal.
+- [Parecer nº 16.313](agemg-par-16-313.md) — Regularização funcional de servidor efetivado pela Lei Complementar Estadual nº 100/2007.
+- [Parecer nº 16.312](agemg-par-16-312.md) — Aposentadoria compulsória de empregado público.
+- [Parecer nº 16.310](agemg-par-16-310.md) — Programa de auxílio materno-infantil do IPSEMG.
+- [Parecer nº 16.308](agemg-par-16-308.md) — Limite temporal para policial civil ocupar cargo em comissão.
+- [Parecer nº 16.306](agemg-par-16-306.md) — Simetria na reforma do sistema de proteção social dos militares.
+- [Parecer nº 16.305](agemg-par-16-305.md) — Locação sob medida para construção de unidade policial e formalização da contratação.
+- [Parecer nº 16.304](agemg-par-16-304.md) — Avaliação individual de desempenho e percepção do adicional na Polícia Civil.
+- [Parecer nº 16.302](agemg-par-16-302.md) — Contrapartida estadual no regime de previdência complementar.
+- [Parecer nº 16.301](agemg-par-16-301.md) — União estável e pensão por morte no RPPS.
+- [Parecer nº 16.299](agemg-par-16-299.md) — Acordo de reparação pelo rompimento das barragens da mina Córrego do Feijão.
+- [Parecer nº 16.298](agemg-par-16-298.md) — Anualidade orçamentária e regimes de caixa e competência no auxílio financeiro federal durante a calamidade.
+- [Parecer nº 16.297](agemg-par-16-297.md) — Processo disciplinar do Iepha sobre abandono de cargo, dano ao erário e suspensão.
+- [Parecer nº 16.296](agemg-par-16-296.md) — Ação anulatória de autuação por infração administrativa ambiental.
+- [Parecer nº 16.295](agemg-par-16-295.md) — Sindicância e repreensão disciplinar na Polícia Civil.
+- [Parecer nº 16.293](agemg-par-16-293.md) — Sentido de vínculo permanente com o serviço público ou com a administração pública na Lei das Estatais.
+- [Parecer nº 16.292](agemg-par-16-292.md) — Termo inicial e extensão da licença-maternidade.
+- [Parecer nº 16.252](agemg-par-16-252.md) — Alteração por decreto de áreas reservadas a estudos para proteção ambiental.
+
+## 2020
+
+- [Parecer nº 16.291](agemg-par-16-291.md) — Admissibilidade de recurso ao governador contra suspensão disciplinar após o esgotamento da instância administrativa.
+- [Parecer nº 16.290](agemg-par-16-290.md) — Cessão de direitos na liquidação extrajudicial do plano de previdência complementar MinasCaixa RP-2.
+- [Parecer nº 16.289](agemg-par-16-289.md) — Ressarcimento de despesas de formação no desligamento de curso da Polícia Militar.
+- [Parecer nº 16.288](agemg-par-16-288.md) — Competência para representação extrajudicial de militares conforme o Código de Processo Penal Militar.
+- [Parecer nº 16.287](agemg-par-16-287.md) — Reconsideração de demissão por abandono de cargo em processo disciplinar restaurado.
+- [Parecer nº 16.286](agemg-par-16-286.md) — Recurso administrativo impróprio contra suspensão convertida em multa na Polícia Civil.
+- [Parecer nº 16.285](agemg-par-16-285.md) — Regime jurídico da permuta de bens móveis e imóveis pela Administração.
+- [Parecer nº 16.284](agemg-par-16-284.md) — Revisão de demissão disciplinar, reavaliação de provas e exigência de fato novo.
+- [Parecer nº 16.283](agemg-par-16-283.md) — Desincompatibilização eleitoral de responsável interino por serventia extrajudicial.
+- [Parecer nº 16.282](agemg-par-16-282.md) — Subsídios a usuários de baixa renda no marco legal do saneamento básico.
+- [Parecer nº 16.281](agemg-par-16-281.md) — Limites de despesa com pessoal sob a Lei de Responsabilidade Fiscal.
+- [Parecer nº 16.280](agemg-par-16-280.md) — Limites de gastos estaduais com publicidade no primeiro semestre do ano eleitoral de 2022.
+- [Parecer nº 16.279](agemg-par-16-279.md) — Ordem cronológica de pagamentos em contratos administrativos e formação da lista de credores.
+- [Parecer nº 16.278](agemg-par-16-278.md) — Sucessão da Imprensa Oficial pela Secretaria de Governo e cobrança por serviços gráficos e publicações.
+- [Parecer nº 16.277](agemg-par-16-277.md) — Conversão de tempo especial de policial civil e abono de permanência.
+- [Parecer nº 16.275](agemg-par-16-275.md) — Remição de pena por trabalho voluntário de pessoa presa.
+- [Parecer nº 16.274](agemg-par-16-274.md) — Conversão de tempo especial por atividade de risco na Polícia Civil.
+- [Parecer nº 16.273](agemg-par-16-273.md) — Adequação do estatuto da Epamig à Lei das Estatais.
+- [Parecer nº 16.272](agemg-par-16-272.md) — Apuração de dano ao erário por omissão ou irregularidade em contas de convênios e parcerias durante calamidade.
+- [Parecer nº 16.271](agemg-par-16-271.md) — Titularidade de valores funcionais deixados por servidor falecido.
+- [Parecer nº 16.270](agemg-par-16-270.md) — Despesa de pessoal e coordenação de unidade jurídica por procurador estadual.
+- [Parecer nº 16.269](agemg-par-16-269.md) — Divisor utilizado no cálculo do adicional noturno de servidores.
+- [Parecer nº 16.267](agemg-par-16-267.md) — Estorno de créditos de ICMS sobre energia elétrica na produção de gases industriais.
+- [Parecer nº 16.266](agemg-par-16-266.md) — Requisitos da Gratificação de Estímulo à Produção Individual.
+- [Parecer nº 16.265](agemg-par-16-265.md) — Recurso sobre prêmio por produtividade, progressão e adicional de valorização da educação básica.
+- [Parecer nº 16.264](agemg-par-16-264.md) — Recurso sobre antecipação indevida de quinquênios.
+- [Parecer nº 16.263-A](agemg-par-16-263.md) — Alcance da declaração de utilidade pública para intervenção ambiental.
+- [Parecer nº 16.262](agemg-par-16-262.md) — Participação de agentes políticos estaduais em inaugurações e cerimônias durante eleições municipais.
+- [Parecer nº 16.261](agemg-par-16-261.md) — Anteprojeto de criação da Autoridade de Compras Públicas do Estado.
+- [Parecer nº 16.260](agemg-par-16-260.md) — Privatização da MGS e efeitos sobre a contratação por dispensa de licitação.
+- [Parecer nº 16.259](agemg-par-16-259.md) — Quitação de créditos tributários mediante adjudicação de bens.
+- [Parecer nº 16.258](agemg-par-16-258.md) — Incidência de ISSQN no contrato de terceirização de impressão.
+- [Parecer nº 16.257](agemg-par-16-257.md) — Gratuidade de cursos técnicos de nível médio da Utramig.
+- [Parecer nº 16.255](agemg-par-16-255.md) — Regulamentação da extinção do Funfip e transferência de suas rotinas ao FFP.
+- [Parecer nº 16.253](agemg-par-16-253.md) — Ressarcimento ao erário e atualização de valores por irregularidades em bolsa Pronatec e jornada.
+- [Parecer nº 16.251](agemg-par-16-251.md) — Natureza e hipóteses de pagamento do abono de permanência a militares.
+- [Parecer nº 16.250](agemg-par-16-250.md) — Cobrança da taxa de segurança pública em atendimento a alarme falso.
+- [Parecer nº 16.249](agemg-par-16-249.md) — Alcance da Lei Complementar nº 173/2020 sobre vantagens de policiais civis.
+- [Parecer nº 16.248](agemg-par-16-248.md) — Divulgação de dados pessoais de candidatos, representantes de contratados e credores no Portal da Transparência.
+- [Parecer nº 16.247](agemg-par-16-247.md) — Aplicação das restrições do art. 8º da Lei Complementar nº 173/2020.
+- [Parecer nº 16.246](agemg-par-16-246.md) — Recurso ao governador contra o não conhecimento de reclamação pelo CAP.
+- [Parecer nº 16.245](agemg-par-16-245.md) — Responsabilização objetiva de pessoas jurídicas sob a Lei Anticorrupção.
+- [Parecer nº 16.244](agemg-par-16-244.md) — Alcance da Lei Complementar nº 173/2020 sobre vantagens de militares.
+- [Parecer nº 16.243](agemg-par-16-243.md) — Controle digital de ponto para procuradores do Estado.
+- [Parecer nº 16.242](agemg-par-16-242.md) — Viabilidade da concessão de uso da Rota de Grutas Peter Lund.
+- [Parecer nº 16.241](agemg-par-16-241.md) — Repasses da Fundação Renova para recuperação e compensação de danos da barragem de Fundão.
+- [Parecer nº 16.240](agemg-par-16-240.md) — Reflexos do afastamento para mandato eletivo sobre a gratificação de incentivo à pesquisa e à docência.
+- [Parecer nº 16.239](agemg-par-16-239.md) — Seleção pública e contrato de gestão para hospitais de campanha.
+- [Parecer nº 16.238](agemg-par-16-238.md) — Atribuições de chefia, cargos em comissão e estrutura funcional da Controladoria-Geral.
+- [Parecer nº 16.237](agemg-par-16-237.md) — Recurso contra o não conhecimento de reclamação na Deliberação CAP nº 27.509.
+- [Parecer nº 16.236](agemg-par-16-236.md) — Delegação de competência do governador para aplicação de pena de demissão.
+- [Parecer nº 16.235](agemg-par-16-235.md) — Limites e condições de aditivo ao contrato de refinanciamento da dívida estadual com a União.
+- [Parecer nº 16.234](agemg-par-16-234.md) — Recurso ao governador contra a Deliberação CAP nº 27.576/2020.
+- [Parecer nº 16.233](agemg-par-16-233.md) — Prazo para apresentação de balanço patrimonial pelo Sped na habilitação econômico-financeira.
+- [Parecer nº 16.232](agemg-par-16-232.md) — Segurança jurídica e direito adquirido de agentes públicos diante de restrições da legislação complementar.
+- [Parecer nº 16.231](agemg-par-16-231.md) — Recurso ao governador contra a Deliberação CAP nº 27.573/2020.
+- [Parecer nº 16.230](agemg-par-16-230.md) — Obrigações de alocação de pessoal em contrato de PPP para construção e gestão de presídios.
+- [Parecer nº 16.229](agemg-par-16-229.md) — Aplicabilidade a servidores estaduais de dispositivo do Projeto de Lei Complementar nº 39/2020.
+- [Parecer nº 16.228](agemg-par-16-228.md) — Indeferimento de adicional noturno a servidor da Polícia Civil por ausência de regulamentação.
+- [Parecer nº 16.227](agemg-par-16-227.md) — Nepotismo na administração pública e Súmula Vinculante nº 13 do STF.
+- [Parecer nº 16.226](agemg-par-16-226.md) — Reforma previdenciária de servidores efetivos da Polícia Civil.
+- [Parecer nº 16.225](agemg-par-16-225.md) — Depósito administrativo e reconhecimento de débito não tributário da Cemig.
+- [Parecer nº 16.224](agemg-par-16-224.md) — Efeitos da aposentadoria no contrato de trabalho de empregado público após a Emenda Constitucional nº 103/2019.
+- [Parecer nº 16.223](agemg-par-16-223.md) — Adicional noturno a servidor da Polícia Civil e ausência de regulamentação.
+- [Parecer nº 16.222](agemg-par-16-222.md) — Intempestividade de reclamação ao Conselho de Administração de Pessoal.
+- [Parecer nº 16.221](agemg-par-16-221.md) — Instrumentos jurídicos para execução de obras previstas em protocolo de intenções e limites de atuação do DER-MG.
+- [Parecer nº 16.220](agemg-par-16-220.md) — Minuta de regulamentação do Programa MG Investe Garantidor.
+- [Parecer nº 16.219](agemg-par-16-219.md) — Segundo aditivo ao acordo de cooperação entre o Estado e a Comunitas.
+- [Parecer nº 16.218](agemg-par-16-218.md) — Reclamação contra indeferimento de promoção de servidora estadual.
+- [Parecer nº 16.217](agemg-par-16-217.md) — Opção pela previdência complementar de membros do Ministério Público que ingressaram antes de sua implementação.
+- [Parecer nº 16.216](agemg-par-16-216.md) — Avaliação de desempenho, promoção e progressão durante afastamento de servidor.
+- [Parecer nº 16.215](agemg-par-16-215.md) — Adicional noturno na Polícia Civil e ausência de regulamentação.
+- [Parecer nº 16.211](agemg-par-16-211.md) — Movimentação por interesse próprio em carreiras militares estaduais.
+- [Parecer nº 16.210](agemg-par-16-210.md) — Credenciamento para serviços de apoio educacional na Escola de Saúde Pública.
+- [Parecer nº 16.209](agemg-par-16-209.md) — Fiscalização e cadastro de barragens em cursos d’água.
+- [Parecer nº 16.208](agemg-par-16-208.md) — Competência administrativa e compensação florestal minerária no licenciamento ambiental.
+- [Parecer nº 16.207](agemg-par-16-207.md) — Pedido de promoção na carreira de servidora estadual.
+- [Parecer nº 16.206](agemg-par-16-206.md) — Incidência de contribuição previdenciária sobre gratificações e adicional de desempenho.
+- [Parecer nº 16.205](agemg-par-16-205.md) — Autotutela e teoria dos motivos determinantes na revisão de ato disciplinar.
+- [Parecer nº 16.204](agemg-par-16-204.md) — Indeferimento de adicional noturno na Polícia Civil por falta de regulamentação.
+- [Parecer nº 16.203](agemg-par-16-203.md) — Reclamação de servidor da Polícia Civil sobre adicional noturno.
+- [Parecer nº 16.202](agemg-par-16-202.md) — Opção remuneratória de servidores da Secretaria de Educação sob a Lei nº 21.710.
+- [Parecer nº 16.199](agemg-par-16-199.md) — Suspensão da eficácia de normas estaduais incompatíveis com normas gerais federais supervenientes.
+- [Parecer nº 16.197](agemg-par-16-197.md) — Contagem de afastamento para estudo como efetivo exercício.
+- [Parecer nº 16.196](agemg-par-16-196.md) — Reforma do sistema de proteção social dos militares e aplicação da Lei nº 13.954/2019.
+- [Parecer nº 16.195](agemg-par-16-195.md) — Efeitos das novas normas gerais sobre a proteção social de militares estaduais.
+- [Parecer nº 16.194](agemg-par-16-194.md) — Livre exercício profissional, reserva legal e fiscalização pelo Estado.
+- [Parecer nº 16.193](agemg-par-16-193.md) — Natureza e efeitos do programa de desligamento voluntário da Cemig.
+- [Parecer nº 16.192](agemg-par-16-192.md) — Gratificação GEDAMA de servidor da Secretaria de Meio Ambiente.
+- [Parecer nº 16.191](agemg-par-16-191.md) — Revisão do décimo terceiro de procurador estadual aposentado.
+- [Parecer nº 16.190](agemg-par-16-190.md) — Incorporação da gratificação de vice-direção aos proventos de aposentadoria.
+- [Parecer nº 16.189](agemg-par-16-189.md) — Adicional noturno na Polícia Civil e ausência de regulamentação.
+- [Parecer nº 16.188](agemg-par-16-188.md) — Controle societário e análise das circunstâncias concretas.
+- [Parecer nº 16.186](agemg-par-16-186.md) — Requisitos de aposentadoria e cálculo e reajuste dos proventos de policial civil.
+- [Parecer nº 16.185](agemg-par-16-185.md) — Acumulação de cargos de médico perito na área da saúde.
+- [Parecer nº 16.184](agemg-par-16-184.md) — Recurso sobre pagamento retroativo de diferença salarial.
+- [Parecer nº 16.183](agemg-par-16-183.md) — Instrumento jurídico para serviços gráficos e publicações após a extinção da Imprensa Oficial.
+- [Parecer nº 16.182](agemg-par-16-182.md) — Anterioridade nonagesimal no aumento da contribuição para inatividade e pensão militar.
+- [Parecer nº 16.181](agemg-par-16-181.md) — Natureza remuneratória da GCP e alcance da coisa julgada sobre pagamento a inativos.
+- [Parecer nº 16.180](agemg-par-16-180.md) — Recurso da Administração contra decisão favorável a servidor no CAP.
+- [Parecer nº 16.179](agemg-par-16-179.md) — Minuta-padrão de acordo de cooperação com organizações da sociedade civil.
+- [Parecer nº 16.177](agemg-par-16-177.md) — Aproveitamento de créditos de ICMS sobre energia elétrica em face de sentença declaratória.
+- [Parecer nº 16.176](agemg-par-16-176.md) — Remoção de procurador estadual para acompanhar cônjuge.
+- [Parecer nº 16.175](agemg-par-16-175.md) — Pagamento de jetons por participação em sessões do Conselho de Contribuintes.
+- [Parecer nº 16.174](agemg-par-16-174.md) — Competência normativa sobre inatividade e reserva remunerada de militares.
+- [Parecer nº 16.173](agemg-par-16-173.md) — Contagem de tempo de contribuição durante licença para tratar de interesses particulares.
+- [Parecer nº 16.172](agemg-par-16-172.md) — Revisão de suspensão aplicada em sindicância na Polícia Civil.
+- [Parecer nº 16.171](agemg-par-16-171.md) — Pedido de revisão de processo administrativo disciplinar.
+- [Parecer nº 16.170](agemg-par-16-170.md) — Revisão disciplinar sob a legislação estadual de servidores e de processo administrativo.
+
+## 2019
+
+- [Parecer nº 15.901-A](agemg-par-15-901-a.md) — Competência municipal para autorizar supressão de vegetação vinculada a licenciamento e delegação de competência estadual.
+
+- [Parecer nº 16.169](agemg-par-16-169.md) — Acumulação ilícita de cargos públicos.
+- [Parecer nº 16.168](agemg-par-16-168.md) — Regularização de crédito tributário federal da Funed.
+- [Parecer nº 16.167](agemg-par-16-167.md) — Auxílio-natalidade nas carreiras da Polícia Civil.
+- [Parecer nº 16.166](agemg-par-16-166.md) — Recurso contra indeferimento de reclamação de servidora pelo CAP.
+- [Parecer nº 16.165](agemg-par-16-165.md) — Recurso da Administração contra decisão do CAP favorável a servidor.
+- [Parecer nº 16.164](agemg-par-16-164.md) — Exploração de atividade econômica pela Prodemge.
+- [Parecer nº 16.163](agemg-par-16-163.md) — Duração dos mandatos no Conselho Estadual de Educação.
+- [Parecer nº 16.161](agemg-par-16-161.md) — Transgressão no processo disciplinar nº 158.065/2012 da Polícia Civil.
+- [Parecer nº 16.160](agemg-par-16-160.md) — Aposentadoria compulsória de empregado público vinculado ao RGPS e efeitos no vínculo funcional.
+- [Parecer nº 16.159](agemg-par-16-159.md) — Empenho de diárias de viagem para deslocamento emergencial de militares.
+- [Parecer nº 16.158](agemg-par-16-158.md) — Natureza de diárias e honorários pagos a integrantes de banca examinadora de trânsito.
+- [Parecer nº 16.157](agemg-par-16-157.md) — Cooperação entre setores público e privado em ciência, tecnologia e inovação.
+- [Parecer nº 16.156](agemg-par-16-156.md) — Provimento de recurso da Administração contra decisão do CAP.
+- [Parecer nº 16.155](agemg-par-16-155.md) — Recurso de servidora contra decisão do CAP que indeferiu reclamação.
+- [Parecer nº 16.154](agemg-par-16-154.md) — Recurso ao governador contra decisão de inadmissibilidade do CAP.
+- [Parecer nº 16.153](agemg-par-16-153.md) — Limite de idade para ingresso no Quadro de Oficiais de Saúde das corporações militares.
+- [Parecer nº 16.152](agemg-par-16-152.md) — Compensação entre regimes previdenciários do Funfip e do IPSEMG por meio de imóvel.
+- [Parecer nº 16.151](agemg-par-16-151.md) — Parcerias com organizações da sociedade civil sob a Lei nº 13.019/2014.
+- [Parecer nº 16.150](agemg-par-16-150.md) — Modelos de termos de parceria e aditivos com OSCIPs.
+- [Parecer nº 16.149](agemg-par-16-149.md) — Admissibilidade de reclamação sobre pagamento retroativo de vencimentos e vantagens.
+- [Parecer nº 16.148](agemg-par-16-148.md) — Recurso da Administração contra decisão do CAP favorável a servidor.
+- [Parecer nº 16.147](agemg-par-16-147.md) — Inclusão de despesas com inativos e pensionistas no mínimo constitucional da educação.
+- [Parecer nº 16.144](agemg-par-16-144.md) — Medidas administrativas e judiciais sobre a GIEFS após julgamento de IRDR pelo TJMG.
+- [Parecer nº 16.143](agemg-par-16-143.md) — Reposição de dias de greve no órgão de cessão do servidor.
+- [Parecer nº 16.142](agemg-par-16-142.md) — Recurso da Administração contra decisão do CAP favorável a servidora.
+- [Parecer nº 16.141](agemg-par-16-141.md) — Limites fiscais de despesa de pessoal e quadro de cargos em comissão.
+- [Parecer nº 16.140](agemg-par-16-140.md) — Proposta de súmula sobre limite de idade para ingresso na Polícia Militar e no Corpo de Bombeiros.
+- [Parecer nº 16.139](agemg-par-16-139.md) — Perda de graduação de militar da reserva diante de condenação ainda sem trânsito em julgado.
+- [Parecer nº 16.138](agemg-par-16-138.md) — Possibilidade e limites da desaverbação de tempo de contribuição.
+- [Parecer nº 16.137](agemg-par-16-137.md) — Prescrição intercorrente e denúncia espontânea em processo de multa ambiental.
+- [Parecer nº 16.136](agemg-par-16-136.md) — Restrições fiscais a empresa estatal dependente após superação do limite de despesa com pessoal.
+- [Parecer nº 16.135](agemg-par-16-135.md) — Regulamentação da Lei Florestal e manifestações da assessoria jurídica da Semad.
+- [Parecer nº 16.134](agemg-par-16-134.md) — Vistorias, pagamentos e correção monetária no Programa Bolsa Verde.
+- [Parecer nº 16.133](agemg-par-16-133.md) — Cobrança pela outorga de uso de recursos hídricos e atualização do crédito não tributário.
+- [Parecer nº 16.132](agemg-par-16-132.md) — Admissibilidade de recurso contra indeferimento de reclamação pelo CAP.
+- [Parecer nº 16.131](agemg-par-16-131.md) — Recurso da Administração contra deferimento de reclamação de servidor pelo CAP.
+- [Parecer nº 16.130](agemg-par-16-130.md) — Recurso de servidora contra indeferimento de reclamação pelo CAP.
+- [Parecer nº 16.129](agemg-par-16-129.md) — Contagem de tempo remunerado por subsídio para fins de quinquênio.
+- [Parecer nº 16.128](agemg-par-16-128.md) — Prestação de contas de subconvênios com municípios e entidades em repasses federais.
+- [Parecer nº 16.127](agemg-par-16-127.md) — Responsabilidade pela prestação de contas em subconvênios vinculados a recursos federais.
+- [Parecer nº 16.126](agemg-par-16-126.md) — Certidões de tempo de serviço de guardas mirins baseadas em justificação judicial.
+- [Parecer nº 16.125](agemg-par-16-125.md) — Recurso ao governador contra decisão do CAP favorável a servidor.
+- [Parecer nº 16.124](agemg-par-16-124.md) — Transferência voluntária para município com inadimplência registrada no SIAFI-MG e no CAGEC.
+- [Parecer nº 16.123](agemg-par-16-123.md) — Medidas administrativas e judiciais após julgamento de IRDR pelo TJMG.
+- [Parecer nº 16.122](agemg-par-16-122.md) — Convocação para posse em concurso público após longo intervalo por publicação eletrônica ou oficial.
+- [Parecer nº 16.120](agemg-par-16-120.md) — Pagamento em dinheiro de nove meses de férias-prêmio e disponibilidade orçamentária.
+- [Parecer nº 16.119](agemg-par-16-119.md) — Admissibilidade de revisão no processo disciplinar nº 5092/96 da Polícia Civil.
+- [Parecer nº 16.118](agemg-par-16-118.md) — Natureza da transferência de pessoal prevista na Constituição mineira e distinção em relação à remoção.
+- [Parecer nº 16.117](agemg-par-16-117.md) — Reposição de cargos em comissão na reforma administrativa e limites de despesa com pessoal.
+- [Parecer nº 16.115](agemg-par-16-115.md) — Requisitos de promoção por escolaridade adicional em recurso contra decisão do CAP.
+- [Parecer nº 16.114](agemg-par-16-114.md) — Prescrição da pena de demissão em processo disciplinar após julgamento de IRDR.
+- [Parecer nº 16.112](agemg-par-16-112.md) — Competência da Prevcom-MG para gerir planos previdenciários de outros entes federativos.
+- [Parecer nº 16.111](agemg-par-16-111.md) — Concessão onerosa de uso de parte do complexo esportivo da Academia de Polícia Militar.
+- [Parecer nº 16.110](agemg-par-16-110.md) — Recurso sobre prêmio de produtividade de 2013 e 2014.
+- [Parecer nº 16.109](agemg-par-16-109.md) — Remuneração e vantagens na cessão de servidora da Secretaria de Saúde ao Ministério Público.
+- [Parecer nº 16.108](agemg-par-16-108.md) — Abono de permanência de procurador estadual que preenche requisitos de aposentadoria voluntária.
+- [Parecer nº 16.107](agemg-par-16-107.md) — Gratificação de desempenho e produtividade na carreira de especialista em políticas públicas e gestão governamental.
+- [Parecer nº 16.106](agemg-par-16-106.md) — Revisão de orientação administrativa sobre licença-maternidade.
+- [Parecer nº 16.105](agemg-par-16-105.md) — Protocolo de intenções para fomento de atividades econômicas e atuação do INDI.
+- [Parecer nº 16.104](agemg-par-16-104.md) — Restrições a vantagens e reajustes remuneratórios sob o art. 22 da Lei de Responsabilidade Fiscal.
+- [Parecer nº 16.103](agemg-par-16-103.md) — Afastamento de procuradora estadual para pós-doutorado e efeitos remuneratórios.
+- [Parecer nº 16.102](agemg-par-16-102.md) — Contagem de tempo de contribuição para aposentadoria de juiz do Tribunal de Justiça Militar.
+- [Parecer nº 16.101](agemg-par-16-101.md) — Recurso da Administração contra deferimento de reclamação de servidor pelo CAP.
+- [Parecer nº 16.098](agemg-par-16-098.md) — Acumulação de cargos, jornada e função gratificada em recurso ao governador.
+- [Parecer nº 16.097](agemg-par-16-097.md) — Inclusão por decisão judicial em concurso para oficiais de saúde da Polícia Militar.
+- [Parecer nº 16.096](agemg-par-16-096.md) — Porte de arma de agente socioeducativo e veto a projeto de lei.
+- [Parecer nº 16.095](agemg-par-16-095.md) — Aplicação temporal da legislação ambiental sobre reposição florestal.
+- [Parecer nº 16.094](agemg-par-16-094.md) — Aplicação do teto do RGPS aos regimes próprio e complementar dos servidores estaduais.
+- [Parecer nº 16.093](agemg-par-16-093.md) — Abono de permanência na base de cálculo da pensão alimentícia.
+- [Parecer nº 16.092](agemg-par-16-092.md) — Afastamento e remuneração de procurador estadual para disputar mandato eletivo.
+- [Parecer nº 16.091](agemg-par-16-091.md) — Prescrição e decadência de créditos de ICMS e proposta de parecer normativo.
+- [Parecer nº 16.090](agemg-par-16-090.md) — Direito adquirido à aposentadoria e necessidade de requerimento.
+- [Parecer nº 16.089](agemg-par-16-089.md) — Regime de transição da Lei das Estatais.
+- [Parecer nº 16.088](agemg-par-16-088.md) — Incidência de ITCD em contrato de cessão de direitos.
+- [Parecer nº 16.087](agemg-par-16-087.md) — Aposentadoria de procurador estadual, paridade, integralidade e gratificação de produtividade.
+- [Parecer nº 16.085](agemg-par-16-085.md) — Contratação emergencial e requisição administrativa na regulação médica de urgências.
+- [Parecer nº 16.084](agemg-par-16-084.md) — Aditivo ao contrato de refinanciamento da dívida estadual com a União.
+- [Parecer nº 16.083](agemg-par-16-083.md) — Possíveis efeitos do anteprojeto federal de lei anticrime.
+- [Parecer nº 16.082](agemg-par-16-082.md) — Recurso contra indeferimento de reclamação de servidor pelo CAP.
+- [Parecer nº 16.081](agemg-par-16-081.md) — Prescrição e aplicação da lei penal no processo disciplinar nº 155.522/2011.
+- [Parecer nº 16.080](agemg-par-16-080.md) — Gratificação de assessoramento jurídico de procurador cedido ao Tribunal de Justiça Militar.
+- [Parecer nº 16.079](agemg-par-16-079.md) — Multa de trânsito e crédito estadual não tributário.
+- [Parecer nº 16.077](agemg-par-16-077.md) — Competência para administrar contas pessoais do chefe do Executivo em mídias sociais.
+- [Parecer nº 16.076](agemg-par-16-076.md) — Desaverbação de tempo de contribuição e revisão de adicionais por tempo de serviço.
+- [Parecer nº 16.075](agemg-par-16-075.md) — Enquadramento disciplinar de fatos apurados em inquérito policial.
+- [Parecer nº 16.074](agemg-par-16-074.md) — Gratificação de produtividade de profissionais de engenharia e arquitetura.
+- [Parecer nº 16.073](agemg-par-16-073.md) — Limites de apreciação de recurso sobre avaliação individual de desempenho pelo CAP.
+- [Parecer nº 16.072](agemg-par-16-072.md) — Prescrição e aplicação da lei penal em processo disciplinar.
+- [Parecer nº 16.071](agemg-par-16-071.md) — Recurso sobre promoção de agente de segurança penitenciário.
+- [Parecer nº 16.070](agemg-par-16-070.md) — Aprovação de diretores de subsidiária integral pelo conselho de administração da Cemig.
+- [Parecer nº 16.069](agemg-par-16-069.md) — Reposição excepcional de cargos em comissão de assessoramento sob o limite prudencial de pessoal.
+- [Parecer nº 16.068](agemg-par-16-068.md) — Concurso público diante da superação do limite prudencial de despesa com pessoal.
+- [Parecer nº 16.067](agemg-par-16-067.md) — Fiscalização de alimentos artesanais destinados ao comércio interestadual.
+- [Parecer nº 16.066](agemg-par-16-066.md) — Cumprimento de decisão judicial sobre aposentadoria retroativa de auxiliar de cartório.
+- [Parecer nº 16.065](agemg-par-16-065.md) — Exoneração e dispensa de cargos na mudança de governo e limites fiscais.
+- [Parecer nº 16.064](agemg-par-16-064.md) — Apuração administrativa de irregularidade na fixação de proventos.
+- [Parecer nº 16.063](agemg-par-16-063.md) — Alteração da composição da remuneração de concessionária em PPP prisional.
+- [Parecer nº 16.059](agemg-par-16-059.md) — Alienação de imóveis relacionados ao Fundo de Investimentos Imobiliários de Minas Gerais.
+
+## 2018
+
+- [Parecer nº 16.057](agemg-par-16-057.md) — Recurso ao governador contra indeferimento de reclamação de servidora pelo CAP.
+- [Parecer nº 16.056](agemg-par-16-056.md) — Competência disciplinar da Controladoria-Geral e da Corregedoria da AGE em relação à advocacia pública.
+- [Parecer nº 16.055](agemg-par-16-055.md) — Cassação de aposentadoria em processo disciplinar da Controladoria-Geral.
+- [Parecer nº 16.054](agemg-par-16-054.md) — Terceirização na administração pública após as Leis nº 13.429/2017 e 13.467/2017.
+- [Parecer nº 16.053](agemg-par-16-053.md) — Apostilamento de servidor efetivado em recurso ao governador.
+- [Parecer nº 16.052](agemg-par-16-052.md) — Aplicação de institutos despenalizadores da Lei nº 9.099/1995 na Justiça Militar.
+- [Parecer nº 16.051](agemg-par-16-051.md) — Bolsas de formação e compromisso de permanência de servidores efetivados pela LC nº 100/2007.
+- [Parecer nº 16.050](agemg-par-16-050.md) — Recurso de servidor contra indeferimento de reclamação pelo CAP.
+- [Parecer nº 16.049](agemg-par-16-049.md) — Improcedência de recurso ao governador contra deliberação do CAP.
+- [Parecer nº 16.048](agemg-par-16-048.md) — Aplicação unilateral de sanções em contratos administrativos.
+- [Parecer nº 16.047](agemg-par-16-047.md) — Licenciamento de reservatório hidrelétrico e aquisição, desapropriação ou servidão.
+- [Parecer nº 16.046](agemg-par-16-046.md) — Correção monetária e juros de multa ambiental constituída em processo administrativo.
+- [Parecer nº 16.044](agemg-par-16-044.md) — Compensação ambiental e aplicação temporal da legislação a reservatório hidrelétrico.
+- [Parecer nº 16.043](agemg-par-16-043.md) — Admissibilidade de pedido de reconsideração de demissão disciplinar.
+- [Parecer nº 16.041](agemg-par-16-041.md) — Defesa intempestiva e termo inicial da prescrição de multa ambiental.
+- [Parecer nº 16.040](agemg-par-16-040.md) — Afastamento eleitoral de servidor e direito aos vencimentos integrais.
+- [Parecer nº 16.039](agemg-par-16-039.md) — Recurso da Administração contra decisão favorável a servidor no CAP.
+- [Parecer nº 16.037](agemg-par-16-037.md) — Pagamento de valores retroativos a herdeiros e alcance da Lei nº 6.858/1980.
+- [Parecer nº 16.035](agemg-par-16-035.md) — Remissão de multas administrativas sob a Lei Estadual nº 21.735/2015.
+- [Parecer nº 16.034](agemg-par-16-034.md) — Cessão onerosa de direitos creditórios a pessoas jurídicas privadas e fundos de investimento.
+- [Parecer nº 16.033](agemg-par-16-033.md) — Recurso da Administração contra decisão do CAP favorável a servidor.
+- [Parecer nº 16.032](agemg-par-16-032.md) — Celebração de novas PPPs após revogação da Lei Estadual nº 14.868/2003.
+- [Parecer nº 16.030](agemg-par-16-030.md) — Sindicância punitiva e disciplina dos militares estaduais.
+- [Parecer nº 16.029](agemg-par-16-029.md) — Vistoria veicular anterior ao registro e licenciamento e delegação do poder de polícia.
+- [Parecer nº 16.028](agemg-par-16-028.md) — Recurso ao governador contra a Deliberação CAP nº 27.223/2018.
+- [Parecer nº 16.026](agemg-par-16-026.md) — Mediação e compensação de créditos e débitos entre Estado, Fhemig e Município de Belo Horizonte.
+- [Parecer nº 16.025](agemg-par-16-025.md) — Reanálise de termo de outorga no Programa Tecnova diante de fatos novos.
+- [Parecer nº 16.024](agemg-par-16-024.md) — Acordo para implantação de plataforma de consulta de recebíveis.
+- [Parecer nº 16.023](agemg-par-16-023.md) — Exame médico-legal prévio para afastamento por motivo de saúde.
+- [Parecer nº 16.022](agemg-par-16-022.md) — Desconto linear em licitação por empreitada a preço global.
+- [Parecer nº 16.021](agemg-par-16-021.md) — Concessão de terras devolutas e indenização de benfeitorias em área destinada a estrada pública.
+- [Parecer nº 16.020](agemg-par-16-020.md) — Reajuste de 10% e vantagem pessoal de servidor oriundo da Febem.
+- [Parecer nº 16.019](agemg-par-16-019.md) — Reajuste de 10% e vantagem pessoal de servidora oriunda da Febem.
+- [Parecer nº 16.018](agemg-par-16-018.md) — Requisição de armazéns para o arquivo judicial do TJMG.
+- [Parecer nº 16.015](agemg-par-16-015.md) — Remuneração na quarentena de dirigentes do BDMG.
+- [Parecer nº 16.014](agemg-par-16-014.md) — Eleição do conselho de administração da Fundação do Vale do Sapucaí em matéria judicializada.
+- [Parecer nº 16.013](agemg-par-16-013.md) — Incorporação da GEPI por horas excedentes à aposentadoria de servidor da Imprensa Oficial.
+- [Parecer nº 16.012](agemg-par-16-012.md) — Ressarcimento de benefícios previdenciários pagos indevidamente.
+- [Parecer nº 16.011](agemg-par-16-011.md) — Competências constitucionais do Corpo de Bombeiros Militar.
+- [Parecer nº 16.010](agemg-par-16-010.md) — Cancelamento de bolsa de pós-graduação da Fundação João Pinheiro e pedido de ressarcimento.
+- [Parecer nº 16.009](agemg-par-16-009.md) — Remoção de docentes da UEMG durante estágio probatório.
+- [Parecer nº 16.008](agemg-par-16-008.md) — Apostilamento e estabilização remuneratória de empregado público.
+- [Parecer nº 16.006](agemg-par-16-006.md) — Admissibilidade de recurso contra a Deliberação CAP nº 27.170/2018.
+- [Parecer nº 16.005](agemg-par-16-005.md) — Suspensão de proventos diante de acumulação ilícita de cargos públicos.
+- [Parecer nº 16.004](agemg-par-16-004.md) — Recurso de professora contra a Deliberação CAP nº 26.969/2017.
+- [Parecer nº 16.003](agemg-par-16-003.md) — Publicação retroativa de ato de recondução a cargo em comissão.
+- [Parecer nº 16.002](agemg-par-16-002.md) — Regulamentação estadual das transferências intergovernamentais no SUS.
+- [Parecer nº 16.001](agemg-par-16-001.md) — Dispensa de licitação para aquisição pela Fapemig de café residual de pesquisa tecnológica.
+- [Parecer nº 16.000](agemg-par-16-000.md) — Prorrogação de convênio do Programa Pátio Seguro.
+- [Parecer nº 15.999](agemg-par-15-999.md) — Convênios de ciência, tecnologia e inovação da Funed com instituições de ensino superior.
+- [Parecer nº 15.998](agemg-par-15-998.md) — Prazo decadencial para invalidar atos administrativos favoráveis e restituição de valores por servidor de boa-fé.
+- [Parecer nº 15.994](agemg-par-15-994.md) — Manutenção da assistência do IPSEMG para servidores não efetivos.
+- [Parecer nº 15.993](agemg-par-15-993.md) — Parcelamento de crédito estadual pelo uso de recursos hídricos e garantias exigidas de município.
+- [Parecer nº 15.992](agemg-par-15-992.md) — Cessão onerosa de direitos creditórios pela MGI.
+- [Parecer nº 15.991](agemg-par-15-991.md) — Correção monetária de diárias e ajudas de custo pagas com atraso a policiais militares.
+- [Parecer nº 15.990](agemg-par-15-990.md) — Extinção amigável antecipada e caducidade da concessão de uso da Arena Independência.
+- [Parecer nº 15.989](agemg-par-15-989.md) — Partilha estadual de receitas de contribuições sociais e desvinculação de receitas da União.
+- [Parecer nº 15.988](agemg-par-15-988.md) — Cômputo de férias para o período mínimo de efetivo exercício na avaliação de desempenho.
+- [Parecer nº 15.987](agemg-par-15-987.md) — Limitação de despesas estaduais no plano de auxílio da Lei Complementar nº 156/2016.
+- [Parecer nº 15.986](agemg-par-15-986.md) — Cessão de servidor a órgão ou entidade estadual sob a Lei nº 16.292/2006.
+- [Parecer nº 15.985](agemg-par-15-985.md) — Quórum para propor lei sobre cisão da Codemig e criação da Codemge.
+- [Parecer nº 15.984](agemg-par-15-984.md) — Acumulação dos cargos de procurador do Estado e professor de ensino superior.
+- [Parecer nº 15.983](agemg-par-15-983.md) — Reincorporação de trechos rodoviários à malha federal.
+- [Parecer nº 15.982](agemg-par-15-982.md) — Reposicionamento e promoção por escolaridade de servidora estadual.
+- [Parecer nº 15.981](agemg-par-15-981.md) — Gratificação de desempenho de servidor do IMA durante afastamento eleitoral.
+- [Parecer nº 15.980](agemg-par-15-980.md) — Credenciamento de associações e sindicatos para consignação de mensalidades em folha.
+- [Parecer nº 15.979](agemg-par-15-979.md) — Recurso ao governador contra decisão de inadmissibilidade do CAP.
+- [Parecer nº 15.975](agemg-par-15-975.md) — Laudo técnico para adicional de insalubridade.
+- [Parecer nº 15.974](agemg-par-15-974.md) — Autorização para desconto de contribuição sindical de servidor.
+- [Parecer nº 15.972](agemg-par-15-972.md) — Admissibilidade de pedido originário em recurso ao CAP.
+- [Parecer nº 15.971](agemg-par-15-971.md) — Fundamentos da correção monetária.
+- [Parecer nº 15.970](agemg-par-15-970.md) — Dispensa de expediente por doação de sangue.
+- [Parecer nº 15.969](agemg-par-15-969.md) — Remoção a pedido durante estágio probatório.
+- [Parecer nº 15.968](agemg-par-15-968.md) — Nomeação em concurso e restrições fiscais.
+- [Parecer nº 15.967](agemg-par-15-967.md) — Duplicidade de registros e desapropriação municipal de imóvel estadual.
+- [Parecer nº 15.966](agemg-par-15-966.md) — Restituição atualizada de recursos por irregularidade em convênio.
+- [Parecer nº 15.965](agemg-par-15-965.md) — Cessão a órgão sem a carreira de origem.
+- [Parecer nº 15.964](agemg-par-15-964.md) — Responsabilização de dirigentes de estatais por irregularidades de auditoria.
+- [Parecer nº 15.963](agemg-par-15-963.md) — Aposentadoria por invalidez e exercício de mandato de vereador.
+- [Parecer nº 15.962](agemg-par-15-962.md) — Recrutamento limitado para cargos em comissão da Polícia Civil.
+- [Parecer nº 15.961](agemg-par-15-961.md) — Diárias em convênio com contrapartida estadual.
+- [Parecer nº 15.960](agemg-par-15-960.md) — Termo inicial da correção monetária de honorários dativos e periciais.
+- [Parecer nº 15.959](agemg-par-15-959.md) — Revisão de demissão em processo disciplinar.
+- [Parecer nº 15.958](agemg-par-15-958.md) — Aditivo ao refinanciamento da dívida estadual.
+- [Parecer nº 15.957](agemg-par-15-957.md) — Declaração de inidoneidade em processo sancionador de licitação.
+- [Parecer nº 15.956](agemg-par-15-956.md) — Cancelamento de bolsa de pós-graduação da Fundação João Pinheiro.
+- [Parecer nº 15.955](agemg-par-15-955.md) — Mandado de segurança sobre limite de idade em concurso dos bombeiros.
+- [Parecer nº 15.954](agemg-par-15-954.md) — Minuta de aditivo entre o Estado e o TJMG.
+- [Parecer nº 15.953](agemg-par-15-953.md) — Competência de perito criminal para perícia cível.
+- [Parecer nº 15.952](agemg-par-15-952.md) — Eleição do conselho da Fundação de Ensino Superior do Vale do Sapucaí.
+- [Parecer nº 15.951](agemg-par-15-951.md) — Igualdade de beneficiários na pensão acidentária de militares.
+- [Parecer nº 15.950](agemg-par-15-950.md) — IPTU e imunidade em locação de imóvel pelo Estado.
+- [Parecer nº 15.949](agemg-par-15-949.md) — Serviços bancários de administração de depósitos judiciais.
+- [Parecer nº 15.948](agemg-par-15-948.md) — Laudo médico oficial de outro estado para isenção por doença grave.
+- [Parecer nº 15.947](agemg-par-15-947.md) — Compatibilidade normativa do parcelamento de multas de trânsito.
+- [Parecer nº 15.942](agemg-par-15-942.md) — Base de cálculo dos adicionais por tempo de serviço após a EC nº 19/1998.
+- [Parecer nº 15.941](agemg-par-15-941.md) — Dispensa de recursos excepcionais em controvérsia sobre exclusão de candidato em concurso.
+- [Parecer nº 15.940](agemg-par-15-940.md) — Revisão de proventos de comandante de aeronave do Gabinete Militar.
+- [Parecer nº 15.939](agemg-par-15-939.md) — Contratação temporária na Administração Prisional e limite prudencial.
+- [Parecer nº 15.938](agemg-par-15-938.md) — Prorrogação excepcional de contrato decorrente de pregão para registro de preços.
+- [Parecer nº 15.937](agemg-par-15-937.md) — Alteração de registros funcionais de servidor em cumprimento de decisão judicial sobre identidade de gênero.
+- [Parecer nº 15.935](agemg-par-15-935.md) — Teto remuneratório e restituição de valores recebidos de boa-fé.
+- [Parecer nº 15.934](agemg-par-15-934.md) — Condições para aditivo de refinanciamento de dívida estadual.
+- [Parecer nº 15.930](agemg-par-15-930.md) — Aditivos ao financiamento estadual com o Banco do Brasil.
+- [Parecer nº 15.927](agemg-par-15-927.md) — Alteração subjetiva de contrato de gestão do Centro de Convivência da Cidade Administrativa.
+- [Parecer nº 15.924](agemg-par-15-924.md) — Competência para aplicar demissão em processo disciplinar.
+
+## 2017
+
+- [Parecer nº 15.932](agemg-par-15-932.md) — Aditivos ao contrato de financiamento nº 12.2.1075.1.
+- [Parecer nº 15.931](agemg-par-15-931.md) — Aditivos ao contrato de financiamento nº 10.2.0305.1.
+- [Parecer nº 15.929](agemg-par-15-929.md) — Suspensão da exigibilidade de multa ambiental por termo de compromisso ou de ajustamento de conduta.
+- [Parecer nº 15.928](agemg-par-15-928.md) — Repasse de recursos por fundação de apoio no Convênio de Cooperação nº 9.55/15.
+- [Parecer nº 15.926](agemg-par-15-926.md) — Recurso contra indeferimento de progressão por escolaridade.
+- [Parecer nº 15.923](agemg-par-15-923.md) — Multas por infrações administrativas ambientais e constituição de crédito.
+- [Parecer nº 15.922](agemg-par-15-922.md) — Exceções à desvinculação de receitas estaduais sob a Emenda Constitucional nº 93/2016.
+- [Parecer nº 15.921](agemg-par-15-921.md) — Reapreciação de pedido de revisão de demissão disciplinar.
+- [Parecer nº 15.920](agemg-par-15-920.md) — Sindicância sobre desaparecimento de bem público, acesso aos autos e ressarcimento.
+- [Parecer nº 15.919](agemg-par-15-919.md) — Transferências voluntárias no SUS para execução de emendas parlamentares por entidades parceiras.
+- [Parecer nº 15.918](agemg-par-15-918.md) — Publicação de relatório de gestão fiscal com demonstrativo de despesa de pessoal.
+- [Parecer nº 15.917](agemg-par-15-917.md) — Uniformização de entendimento sobre processo administrativo disciplinar.
+- [Parecer nº 15.916](agemg-par-15-916.md) — Concessão onerosa de uso de bem público entre entidades estaduais.
+- [Parecer nº 15.915](agemg-par-15-915.md) — Invalidação e motivação de certidão de conformidade de uso do solo no licenciamento ambiental.
+- [Parecer nº 15.914](agemg-par-15-914.md) — Aplicação do teto remuneratório por cargo em acumulação lícita.
+- [Parecer nº 15.913](agemg-par-15-913.md) — Doação por órgãos públicos a instituições filantrópicas com débitos fiscais.
+- [Parecer nº 15.912](agemg-par-15-912.md) — Decadência contratual e erro contábil em sociedade em conta de participação.
+- [Parecer nº 15.911](agemg-par-15-911.md) — Competência para fiscalização de barragens de rejeitos de mineração.
+- [Parecer nº 15.910](agemg-par-15-910.md) — Afastamento de servidor para exercer mandato de vereador.
+- [Parecer nº 15.909](agemg-par-15-909.md) — Pedido de adesão a ata de registro de preços do TCE-MG.
+- [Parecer nº 15.908](agemg-par-15-908.md) — Prestação de contas de subconvênios municipais com recursos federais da saúde.
+- [Parecer nº 15.907](agemg-par-15-907.md) — Formalização de nomeação de candidato que já havia ingressado por decisão judicial.
+- [Parecer nº 15.906](agemg-par-15-906.md) — Tomada de contas especial, dano ao erário e atualização monetária em convênio de saída.
+- [Parecer nº 15.905](agemg-par-15-905.md) — Exclusão de candidato de concurso público por tatuagem.
+- [Parecer nº 15.904](agemg-par-15-904.md) — Requisitos do adicional de periculosidade no Ipem-MG.
+- [Parecer nº 15.903](agemg-par-15-903.md) — Substituição de servidores civis da Polícia Militar e limite de despesa com pessoal.
+- [Parecer nº 15.902](agemg-par-15-902.md) — Cobrança de benefícios previdenciários pagos indevidamente e precedente do STJ.
+- [Parecer nº 15.901](agemg-par-15-901.md) — Competência para autorizar supressão vegetal em empreendimento licenciado pelo município.
+- [Parecer nº 15.900](agemg-par-15-900.md) — Aposentadoria de titular de cartório conforme parâmetros de decisão judicial.
+- [Parecer nº 15.899](agemg-par-15-899.md) — Parcelamento de débitos previdenciários do Estado com a União.
+- [Parecer nº 15.898](agemg-par-15-898.md) — Compensação de penalidades contratuais com valores devidos pela Administração.
+- [Parecer nº 15.897](agemg-par-15-897.md) — Minuta de decreto sobre proteção de cavidades naturais subterrâneas.
+- [Parecer nº 15.896](agemg-par-15-896.md) — Prova da conclusão de curso para promoção por escolaridade.
+- [Parecer nº 15.895](agemg-par-15-895.md) — Transferência de atividades materiais de licenciamento ambiental a terceiros e limites do poder de polícia.
+- [Parecer nº 15.894](agemg-par-15-894.md) — Medidas após superação do limite de despesa de pessoal do Executivo estadual.
+- [Parecer nº 15.893](agemg-par-15-893.md) — Defesa imediata da posse de imóvel estadual ocupado.
+- [Parecer nº 15.892](agemg-par-15-892.md) — Regime funcional das carreiras de gestão da saúde e de educação e pesquisa.
+- [Parecer nº 15.891](agemg-par-15-891.md) — Licença-maternidade como efetivo exercício para avaliação de desempenho.
+- [Parecer nº 15.890](agemg-par-15-890.md) — Contribuição previdenciária durante afastamento sem ônus para o Estado.
+- [Parecer nº 15.889](agemg-par-15-889.md) — Consórcios públicos e contratos de programa para gestão associada de serviços públicos.
+- [Parecer nº 15.888](agemg-par-15-888.md) — Restituição de valores acima do teto remuneratório recebidos de boa-fé.
+- [Parecer nº 15.887](agemg-par-15-887.md) — Admissibilidade de revisão de processo disciplinar na Polícia Civil.
+- [Parecer nº 15.886](agemg-par-15-886.md) — Marco temporal de atualização da compensação ambiental.
+- [Parecer nº 15.885](agemg-par-15-885.md) — Reposicionamento na carreira de gestor fazendário.
+- [Parecer nº 15.884](agemg-par-15-884.md) — Novo provimento por concurso de servidor efetivo anterior à Emenda Constitucional mineira nº 9/1993.
+- [Parecer nº 15.883](agemg-par-15-883.md) — Intempestividade de recurso sobre revisão de aposentadoria de delegatária de serviço notarial.
+- [Parecer nº 15.882](agemg-par-15-882.md) — Autonomia técnica, científica e funcional de médicos-legistas e peritos criminais.
+- [Parecer nº 15.881](agemg-par-15-881.md) — Custo de gerenciamento operacional sob a Lei Estadual nº 15.775/2005.
+- [Parecer nº 15.880](agemg-par-15-880.md) — Contagem do tempo de serviço prestado antes da idade mínima para função auxiliar em cartório.
+- [Parecer nº 15.879](agemg-par-15-879.md) — Transferência de recursos do Fhidro por convênio e contrapartida não financeira.
+- [Parecer nº 15.878](agemg-par-15-878.md) — Direitos rescisórios de empregados celetistas em cargos em comissão e indenização do FGTS.
+- [Parecer nº 15.877](agemg-par-15-877.md) — Culpabilidade e limites pessoais das sanções administrativas ambientais.
+- [Parecer nº 15.876](agemg-par-15-876.md) — Uso de nome social e reconhecimento da identidade de gênero na administração pública.
+- [Parecer nº 15.875](agemg-par-15-875.md) — Cancelamento de créditos ambientais de até duas mil Ufemgs.
+- [Parecer nº 15.874](agemg-par-15-874.md) — Licitação exclusiva para micro e pequenas empresas em serviços contínuos.
+- [Parecer nº 15.873](agemg-par-15-873.md) — Notificação de créditos não tributários por sanções pecuniárias e danos ao erário em transferências.
+- [Parecer nº 15.872](agemg-par-15-872.md) — Termo inicial de promoção por escolaridade adicional reconhecida judicialmente.
+- [Parecer nº 15.871](agemg-par-15-871.md) — Dispensa emergencial de licitação para obras de melhoria e ampliação de prisões.
+- [Parecer nº 15.870](agemg-par-15-870.md) — Retificação de ato de nomeação por erro administrativo.
+- [Parecer nº 15.869](agemg-par-15-869.md) — Reequilíbrio econômico-financeiro de contratos diante da suspensão da Medida Provisória nº 690.
+- [Parecer nº 15.868](agemg-par-15-868.md) — Restabelecimento de pensão por morte, interdição e prescrição.
+- [Parecer nº 15.867](agemg-par-15-867.md) — Interpretação da legislação estadual sobre contratação temporária.
+- [Parecer nº 15.866](agemg-par-15-866.md) — Averbação de tempo prestado fora do Estado para adicionais de militares.
+- [Parecer nº 15.865](agemg-par-15-865.md) — Proposta de criação de carreiras, transformação de cargos e responsabilidade fiscal.
+- [Parecer nº 15.864](agemg-par-15-864.md) — Cancelamento de protesto de crédito de IPVA.
+- [Parecer nº 15.862](agemg-par-15-862.md) — PDF disponível na ficha oficial, com campo de ementa em branco.
+- [Parecer nº 15.861](agemg-par-15-861.md) — Reposicionamento por escolaridade superior à exigida no edital.
+- [Parecer nº 15.860](agemg-par-15-860.md) — Intervalo entre rescisão de contratos temporários e investidura de candidatos sob a Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.859](agemg-par-15-859.md) — Cobrança pelo uso de recursos hídricos e sua classificação como receita patrimonial e crédito não tributário.
+- [Parecer nº 15.858](agemg-par-15-858.md) — Momento de atualização do valor devido a título de compensação ambiental.
+- [Parecer nº 15.857](agemg-par-15-857.md) — Requisitos para doação de imóvel da Codemig ao Idene e qualificação do título.
+- [Parecer nº 15.856](agemg-par-15-856.md) — Responsabilidade pelo pagamento de horas extras de servidor estadual cedido a município.
+- [Parecer nº 15.855](agemg-par-15-855.md) — Prorrogação de ofício de convênios de saída e dispensa de análise jurídica.
+- [Parecer nº 15.854](agemg-par-15-854.md) — Restrições a provimento, admissão e contratação diante do limite de despesa com pessoal.
+- [Parecer nº 15.853](agemg-par-15-853.md) — Medidas constitucionais de ajuste da despesa com pessoal após superação do limite fiscal.
+- [Parecer nº 15.852](agemg-par-15-852.md) — Cessão de empregado público a órgão da administração direta para exercício de cargo em comissão.
+- [Parecer nº 15.851](agemg-par-15-851.md) — Prescrição do ressarcimento ao erário por danos ligados a convênio e infrações disciplinares.
+- [Parecer nº 15.850](agemg-par-15-850.md) — Decadência administrativa, redução de multa e restituição de valores.
+- [Parecer nº 15.849](agemg-par-15-849.md) — Termo de cessão entre a Secretaria de Casa Civil e Relações Institucionais e a Prodemge após reforma administrativa.
+- [Parecer nº 15.848](agemg-par-15-848.md) — Transação para indenização ao erário por acidente de trânsito, juros e correção.
+- [Parecer nº 15.847](agemg-par-15-847.md) — Controle de frequência e flexibilidade de horários de advogados públicos.
+- [Parecer nº 15.846](agemg-par-15-846.md) — Efeitos da declaração de inconstitucionalidade da lei estadual sobre a venda de títulos.
+- [Parecer nº 15.845](agemg-par-15-845.md) — Restituição de vantagem recebida em cumprimento de decisão judicial posteriormente reformada.
+- [Parecer nº 15.844](agemg-par-15-844.md) — Restituição de remuneração acima do teto constitucional e critérios de boa-fé.
+- [Parecer nº 15.843](agemg-par-15-843.md) — Proposta de acordo judicial e correção monetária após descumprimento de termo de cooperação orçamentária.
+- [Parecer nº 15.842](agemg-par-15-842.md) — Acumulação de dois cargos efetivos com mandato de vereador.
+- [Parecer nº 15.841](agemg-par-15-841.md) — Remuneração indireta e contratação de conselheiros estaduais de saúde.
+- [Parecer nº 15.840](agemg-par-15-840.md) — Recolhimento de taxa de inscrição em concurso pela instituição organizadora.
+- [Parecer nº 15.839](agemg-par-15-839.md) — Competência para julgar recurso disciplinar contra decisão do presidente de fundação estadual.
+- [Parecer nº 15.838](agemg-par-15-838.md) — Padronização de portarias de abertura de sindicância e processo disciplinar e análise jurídica prévia.
+- [Parecer nº 15.837](agemg-par-15-837.md) — Reposição de pessoal por aposentadoria ou falecimento após atingir o limite prudencial.
+- [Parecer nº 15.836](agemg-par-15-836.md) — Aplicação das regras sobre trabalho de gestantes e lactantes em atividades insalubres no serviço público estadual.
+- [Parecer nº 15.835](agemg-par-15-835.md) — Designação de professores desligados da UEMG após o julgamento da ADI 4.876.
+- [Parecer nº 15.834](agemg-par-15-834.md) — Atuação da Polícia Civil em caso de desaparecimento de um ventilador.
+- [Parecer nº 15.833](agemg-par-15-833.md) — Limite prudencial de despesa com pessoal e reforma administrativa estadual.
+- [Parecer nº 15.832](agemg-par-15-832.md) — Laudo técnico de avaliação para locação de imóvel pela administração pública.
+- [Parecer nº 15.831](agemg-par-15-831.md) — Competências da Imprensa Oficial após sua extinção e descentralização de crédito orçamentário.
+- [Parecer nº 15.830](agemg-par-15-830.md) — Decadência e prescrição na cobrança relativa a cadastros e registros ambientais.
+- [Parecer nº 15.829](agemg-par-15-829.md) — Limite prudencial e substituição de coordenador na Procuradoria da Dívida Ativa.
+- [Parecer nº 15.828](agemg-par-15-828.md) — Instrumento para exercício das competências incorporadas após a extinção da Imprensa Oficial.
+- [Parecer nº 15.827](agemg-par-15-827.md) — Pretensão de contratação pela Fundação João Pinheiro diante do limite prudencial.
+- [Parecer nº 15.826](agemg-par-15-826.md) — Contratação por caixas escolares, controle administrativo e consequências do descumprimento contratual.
+- [Parecer nº 15.825](agemg-par-15-825.md) — Limite prudencial e substituição de coordenador da Advocacia-Geral do Estado.
+- [Parecer nº 15.824](agemg-par-15-824.md) — Desincompatibilização para eleições municipais, desligamento de vínculo precário e ação judicial.
+- [Parecer nº 15.823](agemg-par-15-823.md) — Contratação para matrícula de servidor em curso aberto de formação e revisão de parecer anterior.
+
+## 2016
+
+O Parecer nº 15.814 aparece com data de 2017 na listagem e com publicação em 2016 na ficha oficial.
+
+- [Parecer nº 15.821](agemg-par-15-821.md) — Minuta do oitavo aditivo ao contrato de refinanciamento de dívidas de 1998.
+- [Parecer nº 15.820](agemg-par-15-820.md) — Interpretação das normas sobre distribuição do ICMS ecológico.
+- [Parecer nº 15.819](agemg-par-15-819.md) — Incidência de contribuição previdenciária sobre gratificação de coordenação de área e ressarcimento.
+- [Parecer nº 15.818](agemg-par-15-818.md) — Designação de professores diante do limite prudencial de despesa com pessoal.
+- [Parecer nº 15.817](agemg-par-15-817.md) — Reposicionamento de servidores após a extinção da Imprensa Oficial e reestruturação de cargos.
+- [Parecer nº 15.816](agemg-par-15-816.md) — Trabalho voluntário como contrapartida em convênio de saída com recursos do Fhidro.
+- [Parecer nº 15.815](agemg-par-15-815.md) — Substituição provisória do diploma ou certificado para promoção por escolaridade.
+- [Parecer nº 15.814](agemg-par-15-814.md) — Celebração de novo termo de ajustamento de conduta no licenciamento ambiental.
+- [Parecer nº 15.813](agemg-par-15-813.md) — Processo disciplinar por conduta anterior à posse do servidor efetivo, praticada sob vínculo temporário ou em comissão.
+- [Parecer nº 15.812](agemg-par-15-812.md) — Aplicação de multa diária por infração ambiental.
+- [Parecer nº 15.811](agemg-par-15-811.md) — Substituição de coordenador da Advocacia-Geral do Estado diante do limite prudencial.
+- [Parecer nº 15.810](agemg-par-15-810.md) — Substituição de assistente do advogado-geral e coordenador de processos estratégicos sob o limite prudencial.
+- [Parecer nº 15.809](agemg-par-15-809.md) — Substituição de coordenador de contencioso na Procuradoria da Dívida Ativa sob o limite prudencial.
+- [Parecer nº 15.808](agemg-par-15-808.md) — Análise de concorrência para concessão administrativa de gestão de unidades de conservação.
+- [Parecer nº 15.807](agemg-par-15-807.md) — Objeção do Banco Central à aquisição de ações de instituição financeira pela Codemig Participações.
+- [Parecer nº 15.806](agemg-par-15-806.md) — Minuta estadual de regulamentação do Marco Regulatório das Organizações da Sociedade Civil.
+- [Parecer nº 15.805](agemg-par-15-805.md) — Índice de atualização de crédito não tributário por devolução de bolsa de doutorado.
+- [Parecer nº 15.804](agemg-par-15-804.md) — Nomeação por liminar, decadência e cumprimento de decisão judicial definitiva.
+- [Parecer nº 15.803](agemg-par-15-803.md) — Competência do Igam para reconsiderar indeferimento de outorga por indisponibilidade hídrica.
+- [Parecer nº 15.802](agemg-par-15-802.md) — Afastamento para estudo e regras de expediente de servidor estudante.
+- [Parecer nº 15.801](agemg-par-15-801.md) — Aposentadoria por tempo de serviço em serventias extrajudiciais e composição dos proventos.
+- [Parecer nº 15.800](agemg-par-15-800.md) — Paridade de pensão, apostilamento e instituição de subsídio.
+- [Parecer nº 15.799](agemg-par-15-799.md) — Assunção de atividades, contratos e convênios após a extinção da Imprensa Oficial.
+- [Parecer nº 15.798](agemg-par-15-798.md) — Competência legislativa estadual para disciplinar a gestão de recursos em convênios e termos de parceria.
+- [Parecer nº 15.797](agemg-par-15-797.md) — Compensação ambiental por mineração na Mata Atlântica e inclusão de áreas protegidas.
+- [Parecer nº 15.796](agemg-par-15-796.md) — Substituição de coordenador da segunda coordenação do contencioso da Procuradoria Administrativa e de Pessoal diante do limite prudencial.
+- [Parecer nº 15.795](agemg-par-15-795.md) — Substituição de coordenador da primeira coordenação do contencioso da Procuradoria Administrativa e de Pessoal diante do limite prudencial.
+- [Parecer nº 15.794](agemg-par-15-794.md) — Substituição de ocupante do cargo de assistente do advogado-geral sob o limite prudencial.
+- [Parecer nº 15.793](agemg-par-15-793.md) — Prorrogação de termo de ajustamento de conduta no licenciamento ambiental.
+- [Parecer nº 15.792](agemg-par-15-792.md) — Indicação de marca em pregão para compra de medicamento em cumprimento de ordem judicial.
+- [Parecer nº 15.790](agemg-par-15-790.md) — Aplicação imediata da dispensa de licitação prevista no Marco Legal de Ciência, Tecnologia e Inovação.
+- [Parecer nº 15.789](agemg-par-15-789.md) — Vale-alimentação em jornada de 12 por 36 horas e faturamento no contrato corporativo da MGS.
+- [Parecer nº 15.788](agemg-par-15-788.md) — Adicional de desempenho na Secretaria de Fazenda diante do limite prudencial de despesa com pessoal.
+- [Parecer nº 15.787](agemg-par-15-787.md) — Instauração de processo disciplinar por abuso do direito de greve no serviço público.
+- [Parecer nº 15.786](agemg-par-15-786.md) — Incidência do teto remuneratório sobre o abono de permanência.
+- [Parecer nº 15.785](agemg-par-15-785.md) — Abono de permanência de policiais civis em aposentadoria voluntária especial e teto remuneratório.
+- [Parecer nº 15.784](agemg-par-15-784.md) — Responsabilidade pela compensação ambiental e pelos custos do licenciamento da Cidade Administrativa.
+- [Parecer nº 15.782](agemg-par-15-782.md) — Limites das atribuições do cargo de analista de TV conforme a área prevista no concurso.
+- [Parecer nº 15.781](agemg-par-15-781.md) — Ingresso em nível superior ao inicial na carreira de especialista em políticas e gestão de saúde.
+- [Parecer nº 15.780](agemg-par-15-780.md) — Reposição de pessoal por aposentadoria ou falecimento diante do limite prudencial.
+- [Parecer nº 15.779](agemg-par-15-779.md) — Progressão e promoção funcional previstas na Lei Estadual nº 15.470/2005 diante do limite prudencial.
+- [Parecer nº 15.778](agemg-par-15-778.md) — Ampliação de jornada em cargo em comissão ou função gratificada e previsão orçamentária.
+- [Parecer nº 15.777](agemg-par-15-777.md) — Inscrição de empresa no Cadin por custas processuais, créditos por serviços prestados e recuperação judicial.
+- [Parecer nº 15.776](agemg-par-15-776.md) — Pedidos municipais de parcelamento e redução de encargos em precatórios devidos ao Estado.
+- [Parecer nº 15.775](agemg-par-15-775.md) — Revisão geral anual da remuneração do funcionalismo diante do limite prudencial.
+- [Parecer nº 15.774](agemg-par-15-774.md) — Desaverbação de tempo de serviço celetista certificado pelo INSS e efeitos sobre vantagens funcionais.
+- [Parecer nº 15.773](agemg-par-15-773.md) — Substituição de procurador estadual em função gratificada na coordenação de convênios diante do limite prudencial.
+- [Parecer nº 15.772](agemg-par-15-772.md) — Atualização de multa ambiental pela Ufemg.
+- [Parecer nº 15.771](agemg-par-15-771.md) — Revisão dos proventos de advogado autárquico após reestruturação da carreira e opção remuneratória.
+- [Parecer nº 15.770](agemg-par-15-770.md) — Cessão de servidor à Rádio Inconfidência e efeitos sobre remuneração, aposentadoria e vantagens.
+- [Parecer nº 15.769](agemg-par-15-769.md) — Substituição de servidores civis da Polícia Militar diante do limite prudencial.
+- [Parecer nº 15.768](agemg-par-15-768.md) — Desafetação da Estação Ecológica do Cercadinho e constitucionalidade da lei estadual.
+- [Parecer nº 15.767](agemg-par-15-767.md) — Competência territorial para protesto de certidão de dívida ativa de devedor domiciliado em outro estado.
+- [Parecer nº 15.766](agemg-par-15-766.md) — Responsabilidade pelo pagamento relativo a servidores efetivos em mandato eletivo, cedidos ou afastados.
+- [Parecer nº 15.765](agemg-par-15-765.md) — Pedido individual de deputado estadual por informações sobre a execução da PPP do Mineirão.
+- [Parecer nº 15.763](agemg-par-15-763.md) — Progressão e promoção na carreira diante do limite prudencial da Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.762](agemg-par-15-762.md) — Efeitos de decisão da Justiça Federal de Mato Grosso sobre matrícula no primeiro ano escolar.
+- [Parecer nº 15.761](agemg-par-15-761.md) — Repercussão da fiscalização ambiental orientadora na apuração de crime ambiental.
+- [Parecer nº 15.760](agemg-par-15-760.md) — Análise de proposta sobre a remuneração de empregados de empresa pública estadual dependente.
+- [Parecer nº 15.759](agemg-par-15-759.md) — Progressão e promoção previstas na Lei Estadual nº 15.466/2005 diante do limite prudencial.
+- [Parecer nº 15.758](agemg-par-15-758.md) — Acumulação de um cargo técnico com um cargo de professor.
+- [Parecer nº 15.757](agemg-par-15-757.md) — Competência privativa da União para legislar sobre direito civil e seguros.
+- [Parecer nº 15.756](agemg-par-15-756.md) — Proposta relativa à remuneração de empregados de empresa pública estadual dependente submetida pela Secretaria da Fazenda.
+- [Parecer nº 15.755](agemg-par-15-755.md) — Direito do servidor estudante de faltar ao expediente no dia de prova ou exame.
+- [Parecer nº 15.754](agemg-par-15-754.md) — Conversão de multas do Instituto Mineiro de Agropecuária de UFIR para Ufemg na cobrança.
+- [Parecer nº 15.753](agemg-par-15-753.md) — Acesso à informação, publicidade, liberdade de expressão, presunção de inocência e dignidade humana.
+- [Parecer nº 15.752](agemg-par-15-752.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial.
+- [Parecer nº 15.751](agemg-par-15-751.md) — Credenciamento para remoção e guarda de veículos em depósito.
+- [Parecer nº 15.750](agemg-par-15-750.md) — Revisão de certidão de tempo de serviço e incidência de decadência.
+- [Parecer nº 15.749](agemg-par-15-749.md) — Requisitos vinculados para promoção funcional diante do limite prudencial e do equilíbrio orçamentário.
+- [Parecer nº 15.748](agemg-par-15-748.md) — Criação por lei de cargo em comissão como condição para apostilamento.
+- [Parecer nº 15.747](agemg-par-15-747.md) — Nomeação de aprovados nos concursos SEPLAG/SEDS nº 08/2013 e 09/2013 diante do limite prudencial.
+- [Parecer nº 15.746](agemg-par-15-746.md) — Efeitos de sentença definitiva que declarou falsas assinaturas em documentos.
+- [Parecer nº 15.745](agemg-par-15-745.md) — Revisão de ato de redução de jornada de servidor para 20 horas semanais.
+- [Parecer nº 15.744](agemg-par-15-744.md) — Apostilamento de contrato para refletir mudança legal de competência entre órgãos públicos.
+- [Parecer nº 15.743](agemg-par-15-743.md) — Revisão de exoneração a pedido de policial civil após retratação e apresentação de documentos.
+- [Parecer nº 15.742](agemg-par-15-742.md) — Prorrogação de contratos temporários diante do limite prudencial e da existência de candidatos aprovados.
+- [Parecer nº 15.741](agemg-par-15-741.md) — Nomeação para posto de direção e agrupamento de valores de DAD e GTED diante do limite prudencial.
+- [Parecer nº 15.740](agemg-par-15-740.md) — Provimento de cargo em comissão de recrutamento amplo vago antes de setembro de 2015.
+- [Parecer nº 15.739](agemg-par-15-739.md) — Largura de área de preservação permanente no entorno de reservatório artificial.
+- [Parecer nº 15.738](agemg-par-15-738.md) — Comprovação de presença nos períodos computados para concessão do terceiro quinquênio a procuradora estadual.
+- [Parecer nº 15.737](agemg-par-15-737.md) — Substituição de diretor da Emater-MG diante do limite prudencial.
+- [Parecer nº 15.736](agemg-par-15-736.md) — Aposentadoria compulsória de policiais civis aos 75 anos.
+- [Parecer nº 15.735](agemg-par-15-735.md) — Substituição do subsecretário de acesso à terra e regularização fundiária diante do limite prudencial.
+- [Parecer nº 15.734](agemg-par-15-734.md) — Substituição de servidores civis da Polícia Militar diante do limite prudencial.
+- [Parecer nº 15.733](agemg-par-15-733.md) — Prorrogação excepcional do convênio Pátio Seguro para continuidade da remoção e guarda de veículos.
+- [Parecer nº 15.732](agemg-par-15-732.md) — Apuração administrativa da responsabilidade civil subjetiva de servidor por dano ao Estado.
+- [Parecer nº 15.731](agemg-par-15-731.md) — Nota e comunicação do resultado da avaliação individual de desempenho de procurador estadual.
+- [Parecer nº 15.730](agemg-par-15-730.md) — Limite prudencial de despesa com pessoal e equilíbrio orçamentário.
+- [Parecer nº 15.729](agemg-par-15-729.md) — Designação de servidor efetivo para função gratificada vaga diante do limite prudencial.
+- [Parecer nº 15.728](agemg-par-15-728.md) — Substituição remuneratória de servidor efetivo com atribuição de cargo em comissão vago.
+- [Parecer nº 15.727](agemg-par-15-727.md) — Alteração remuneratória de servidor efetivo por atribuição de cargo em comissão vago diante do limite prudencial.
+- [Parecer nº 15.726](agemg-par-15-726.md) — Nomeação para o cargo efetivo de técnico de cultura da FAOP diante do limite prudencial.
+- [Parecer nº 15.725](agemg-par-15-725.md) — Substituição da chefia de comunicação social da Controladoria-Geral do Estado diante do limite prudencial.
+- [Parecer nº 15.724](agemg-par-15-724.md) — Programa de voluntariado internacional e vedações no período eleitoral.
+- [Parecer nº 15.723](agemg-par-15-723.md) — Poder disciplinar da Controladoria-Geral e notificação de procurador do Estado para prestar depoimento ou esclarecimentos.
+- [Parecer nº 15.722](agemg-par-15-722.md) — Idade mínima e data de corte para matrícula no primeiro ano do ensino fundamental em face de decisão judicial.
+- [Parecer nº 15.721](agemg-par-15-721.md) — Incidência das restrições fiscais ao provimento, à admissão e à contratação de pessoal.
+- [Parecer nº 15.720](agemg-par-15-720.md) — Pedido do Senai de transferência de tecnologia e titularidade de patentes.
+- [Parecer nº 15.719](agemg-par-15-719.md) — Competência do Corpo de Bombeiros Militar em prevenção contra incêndio e pânico.
+- [Parecer nº 15.718](agemg-par-15-718.md) — Restrições orçamentárias após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.717](agemg-par-15-717.md) — Nomeação para chefia de gerência de capacitação e treinamento diante do limite prudencial.
+- [Parecer nº 15.716](agemg-par-15-716.md) — Reposição em cargo comissionado de chefia ou direção e atribuição de gratificação temporária estratégica.
+- [Parecer nº 15.715](agemg-par-15-715.md) — Despesas com pessoal e aplicação do art. 22, parágrafo único, inciso IV, da Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.714](agemg-par-15-714.md) — Limite prudencial de despesa com pessoal e equilíbrio orçamentário.
+- [Parecer nº 15.713](agemg-par-15-713.md) — Equilíbrio orçamentário e restrições do art. 22, parágrafo único, inciso IV, da Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.712](agemg-par-15-712.md) — Substituição de servidores civis da Polícia Militar diante do limite prudencial.
+- [Parecer nº 15.711](agemg-par-15-711.md) — Contratação para o Festival Nacional de Artes e Cultura da Reforma Agrária durante as eleições de 2016.
+- [Parecer nº 15.710](agemg-par-15-710.md) — Gratificação GEDAMA e promoção por escolaridade.
+- [Parecer nº 15.709](agemg-par-15-709.md) — Substituição de coordenadores de área da Advocacia-Geral do Estado sob o limite prudencial.
+- [Parecer nº 15.708](agemg-par-15-708.md) — Expedição de certidão de tempo de serviço em serventia extrajudicial de Alpinópolis após decisão judicial definitiva.
+- [Parecer nº 15.707](agemg-par-15-707.md) — Nomeação de servidor efetivo para cargo comissionado de chefia vago antes de 30 de setembro de 2015.
+- [Parecer nº 15.706](agemg-par-15-706.md) — Instituição do regime de previdência complementar dos servidores públicos de Minas Gerais.
+- [Parecer nº 15.705](agemg-par-15-705.md) — Exercício da advocacia por membros do Conselho de Contribuintes e manifestação da OAB.
+- [Parecer nº 15.704](agemg-par-15-704.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.703](agemg-par-15-703.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.702](agemg-par-15-702.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.701](agemg-par-15-701.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.700](agemg-par-15-700.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.699](agemg-par-15-699.md) — Limite prudencial de despesa com pessoal no Ipsemg.
+- [Parecer nº 15.698](agemg-par-15-698.md) — Execução do convênio Luz para Todos com recursos da Cemig D e reprogramação dos desembolsos estaduais.
+- [Parecer nº 15.696](agemg-par-15-696.md) — Reposição de pessoal por aposentadoria ou falecimento após atingir o limite prudencial.
+- [Parecer nº 15.695](agemg-par-15-695.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.694](agemg-par-15-694.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.693](agemg-par-15-693.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.692](agemg-par-15-692.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.691](agemg-par-15-691.md) — Publicação de 30 de setembro de 2015 como marco temporal do limite prudencial de despesa com pessoal.
+- [Parecer nº 15.690](agemg-par-15-690.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.689](agemg-par-15-689.md) — Competência comum e federalismo cooperativo na fiscalização agropecuária.
+- [Parecer nº 15.688](agemg-par-15-688.md) — Concessão federal de aproveitamento hidráulico ao município de Bonfim e reversão de bens e instalações.
+- [Parecer nº 15.687](agemg-par-15-687.md) — Anulação de atos administrativos para cumprimento de decisão judicial definitiva sobre servidores.
+- [Parecer nº 15.686](agemg-par-15-686.md) — Cessão de uso de imóvel particular para instalação de equipamentos de segurança pública após o vencimento contratual.
+- [Parecer nº 15.685](agemg-par-15-685.md) — Regime jurídico de pessoal de empresa estatal integrante da administração indireta.
+- [Parecer nº 15.684](agemg-par-15-684.md) — Marco temporal do limite prudencial de despesa com pessoal em fundação estadual.
+- [Parecer nº 15.683](agemg-par-15-683.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial.
+- [Parecer nº 15.682](agemg-par-15-682.md) — Reposição de pessoal por aposentadoria ou falecimento diante do limite prudencial.
+- [Parecer nº 15.681](agemg-par-15-681.md) — Retificação de erro material na data de afastamento em ato de exoneração de cargo em comissão.
+- [Parecer nº 15.680](agemg-par-15-680.md) — Avaliação de desempenho para promoção e progressão de especialistas em políticas públicas e gestão governamental.
+- [Parecer nº 15.679](agemg-par-15-679.md) — Reposição de pessoal por aposentadoria ou falecimento diante do limite prudencial.
+- [Parecer nº 15.678](agemg-par-15-678.md) — Recurso sobre designação temporária de docentes da UEMG em Frutal e classificação no processo seletivo.
+- [Parecer nº 15.677](agemg-par-15-677.md) — Destinação de carcaças de máquinas caça-níqueis periciadas pelo extinto Cetec.
+- [Parecer nº 15.676](agemg-par-15-676.md) — Restrições da Lei de Responsabilidade Fiscal após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.675](agemg-par-15-675.md) — Limite prudencial de despesa com pessoal e aplicação do art. 22, parágrafo único, inciso IV, da Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.674](agemg-par-15-674.md) — Competência recursal do IEF e do Copam após mudanças legislativas.
+- [Parecer nº 15.673](agemg-par-15-673.md) — Publicação de 30 de setembro de 2015 como marco temporal do limite prudencial.
+- [Parecer nº 15.672](agemg-par-15-672.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial.
+- [Parecer nº 15.671](agemg-par-15-671.md) — Plano de assistência social, atuação do DNOCS e aplicação do art. 194 da Constituição mineira no contexto da Política Nacional de Recursos Hídricos. Data de 2018 informada no catálogo.
+- [Parecer nº 15.670](agemg-par-15-670.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial.
+- [Parecer nº 15.669](agemg-par-15-669.md) — Vedações eleitorais aplicadas à redução de alíquota de ICMS e à prorrogação de isenção.
+- [Parecer nº 15.668](agemg-par-15-668.md) — Vedações eleitorais, concessão onerosa de benefícios e manutenção de tratamentos existentes.
+- [Parecer nº 15.667](agemg-par-15-667.md) — Demissão a bem do serviço público em processo disciplinar sobre tráfico de influência e recebimento de propina.
+- [Parecer nº 15.666](agemg-par-15-666.md) — Direitos funcionais entre a dispensa e a reintegração de servidor por decisão judicial.
+- [Parecer nº 15.665](agemg-par-15-665.md) — Incidência das restrições de despesa com pessoal após atingir o limite prudencial.
+- [Parecer nº 15.664](agemg-par-15-664.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial.
+- [Parecer nº 15.663](agemg-par-15-663.md) — Promoção funcional e limite prudencial de despesa com pessoal.
+- [Parecer nº 15.662](agemg-par-15-662.md) — Pagamento ao poder concedente de parcela da receita bruta na concessão remunerada de espaço público.
+- [Parecer nº 15.661](agemg-par-15-661.md) — Dispensa por valor, prorrogações e valor global de contratação continuada de cartão de alimentação.
+- [Parecer nº 15.660](agemg-par-15-660.md) — Reposição de pessoal por aposentadoria ou falecimento diante do limite prudencial. Data de 2018 informada no catálogo.
+- [Parecer nº 15.659](agemg-par-15-659.md) — Repactuação de prazos de entrega e documentação de obras na PPP do Complexo Penitenciário.
+- [Parecer nº 15.658](agemg-par-15-658.md) — Limite prudencial de despesa com pessoal e aplicação do art. 22, parágrafo único, inciso IV, da Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.657](agemg-par-15-657.md) — Criação de vagas de recrutamento amplo pelo conselho da Epamig e efeitos da ADI 4.844.
+- [Parecer nº 15.656](agemg-par-15-656.md) — Celebração de convênio para regularizar cessão irregular de servidor civil.
+- [Parecer nº 15.655](agemg-par-15-655.md) — Restrições fiscais ao provimento de cargos, à admissão e à contratação de pessoal.
+- [Parecer nº 15.654](agemg-par-15-654.md) — Provimento de cargos e contratação de pessoal sob as restrições do limite prudencial.
+- [Parecer nº 15.653](agemg-par-15-653.md) — Pedidos de reequilíbrio econômico-financeiro da concessão da Arena Independência e necessidade de embasamento técnico.
+- [Parecer nº 15.652](agemg-par-15-652.md) — Questionamento judicial do limite etário de 32 anos para ingresso na Polícia Civil.
+- [Parecer nº 15.651](agemg-par-15-651.md) — Transferência compulsória de militar para a reserva e requisitos de promoção.
+- [Parecer nº 15.650](agemg-par-15-650.md) — Centralização de contratos estaduais de combustíveis decorrentes de ata de registro de preços.
+- [Parecer nº 15.649](agemg-par-15-649.md) — Escolha de instrumento para parcerias com organizações da sociedade civil sob a Lei nº 13.019/2014.
+- [Parecer nº 15.648](agemg-par-15-648.md) — Limite prudencial de despesa com pessoal na Fundação Ezequiel Dias e atuação no setor de saúde.
+- [Parecer nº 15.647](agemg-par-15-647.md) — Especificação por decreto das atribuições dos cargos do Instituto Mineiro de Agropecuária.
+- [Parecer nº 15.646](agemg-par-15-646.md) — Reposição de pessoal após demissão ou exoneração sob o limite prudencial.
+- [Parecer nº 15.645](agemg-par-15-645.md) — Exoneração de docentes da UEMG após a ADI 4.876 e representação docente no Conselho Universitário.
+- [Parecer nº 15.644](agemg-par-15-644.md) — Limite prudencial de despesa com pessoal na Universidade do Estado de Minas Gerais.
+- [Parecer nº 15.643](agemg-par-15-643.md) — Direito ao reposicionamento de servidores que cumpriram os requisitos legais diante do limite prudencial.
+- [Parecer nº 15.642](agemg-par-15-642.md) — Manutenção das autonomias ampliadas por acordo de resultados na administração pública.
+- [Parecer nº 15.641](agemg-par-15-641.md) — Regulamentação estadual da reposição florestal no âmbito do Sisema.
+- [Parecer nº 15.640](agemg-par-15-640.md) — Reposição por aposentadoria ou falecimento sob o limite prudencial.
+- [Parecer nº 15.639](agemg-par-15-639.md) — Cumprimento de requisitos legais para direitos de servidores diante das restrições fiscais.
+- [Parecer nº 15.638](agemg-par-15-638.md) — Restrições ao provimento, à admissão e à contratação de pessoal diante do limite prudencial.
+- [Parecer nº 15.637](agemg-par-15-637.md) — Terceirização de atividade finalística e manutenção de entendimento da advocacia pública.
+- [Parecer nº 15.636](agemg-par-15-636.md) — Edital de concorrência por técnica e preço para contratar organização de eventos complexos.
+- [Parecer nº 15.635](agemg-par-15-635.md) — Minuta de edital estadual de seleção de projetos para patrocínio em 2016.
+- [Parecer nº 15.634](agemg-par-15-634.md) — Restrições fiscais ao provimento de cargos, admissões e contratações.
+- [Parecer nº 15.633](agemg-par-15-633.md) — Prorrogação de contratos temporários após atingir o limite prudencial.
+- [Parecer nº 15.632](agemg-par-15-632.md) — Condicionantes de licenciamento ambiental em área de preservação permanente na borda de chapada.
+- [Parecer nº 15.631](agemg-par-15-631.md) — Limite prudencial de despesa com pessoal e autonomia da Defensoria Pública estadual.
+- [Parecer nº 15.630](agemg-par-15-630.md) — Restrições fiscais ao provimento de pessoal e acórdão do TCE-MG no processo nº 872.163.
+- [Parecer nº 15.629](agemg-par-15-629.md) — Incidência das restrições fiscais após atingir o limite prudencial de despesa com pessoal.
+- [Parecer nº 15.628](agemg-par-15-628.md) — Reposição de pessoal em caso de demissão ou exoneração diante do limite prudencial.
+- [Parecer nº 15.627](agemg-par-15-627.md) — Acumulação de dois cargos de professor com mandato de vereador.
+- [Parecer nº 15.626](agemg-par-15-626.md) — Contratação direta da Prodemge para interligar sistemas do Corpo de Bombeiros Militar.
+- [Parecer nº 15.625](agemg-par-15-625.md) — Estudos espeleológicos e definição da relevância de cavidades naturais no licenciamento ambiental.
+- [Parecer nº 15.624](agemg-par-15-624.md) — Restrições ao provimento de cargos, admissões e contratações após atingir o limite prudencial.
+- [Parecer nº 15.623](agemg-par-15-623.md) — Aplicação das restrições fiscais ao provimento de cargos e à contratação de pessoal.
+- [Parecer nº 15.622](agemg-par-15-622.md) — Limite prudencial de despesa com pessoal e restrições a provimento, admissão e contratação.
+- [Parecer nº 15.621](agemg-par-15-621.md) — Convênio entre Corpo de Bombeiros e Fundação João Pinheiro, unidades do orçamento fiscal estadual.
+- [Parecer nº 15.620](agemg-par-15-620.md) — Convênio de saída entre a Secretaria de Desenvolvimento Agrário e fundação de apoio e competência para regulamentação.
+- [Parecer nº 15.619](agemg-par-15-619.md) — Quinquênio de especialistas em políticas públicas e gestão governamental investidos antes da Emenda Constitucional estadual nº 57/2003.
+- [Parecer nº 15.618](agemg-par-15-618.md) — Suspensão do direito de licitar e contratar e declaração de inidoneidade sob a Lei nº 8.666/1993.
+- [Parecer nº 15.617](agemg-par-15-617.md) — Restituição ao empreendedor dos custos de análise do licenciamento ambiental.
+- [Parecer nº 15.616](agemg-par-15-616.md) — Decadência e prescrição de sanções disciplinares aplicadas a policial civil em caso judicializado.
+- [Parecer nº 15.615](agemg-par-15-615.md) — Situação funcional de procuradora estadual cujo cônjuge assume emprego público em outra localidade.
+- [Parecer nº 15.614](agemg-par-15-614.md) — Restrições a provimento, admissão e contratação de pessoal pelo limite prudencial.
+- [Parecer nº 15.613](agemg-par-15-613.md) — Proposta de reparação de danos ambientais e socioeconômicos pelo rompimento da barragem de Fundão, em Mariana.
+- [Parecer nº 15.612](agemg-par-15-612.md) — Contratação direta emergencial de empresa para organização de eventos.
+- [Parecer nº 15.611](agemg-par-15-611.md) — Enquadramento da operação de crédito PMAE Defensorias na exceção da Resolução nº 43/2001 do Senado Federal.
+- [Parecer nº 15.610](agemg-par-15-610.md) — Pagamento por serviços ambientais para proteção de mananciais em unidades de conservação.
+- [Parecer nº 15.609](agemg-par-15-609.md) — Provimento de cargos e contratação de pessoal diante do limite prudencial.
+- [Parecer nº 15.608](agemg-par-15-608.md) — Jornada de 30 ou 40 horas do analista executivo de defesa social e aplicação da Lei Federal nº 12.317/2010.
+- [Parecer nº 15.607](agemg-par-15-607.md) — Competência para instaurar sindicância e processo disciplinar e julgar recurso administrativo.
+- [Parecer nº 15.606](agemg-par-15-606.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.605](agemg-par-15-605.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.604](agemg-par-15-604.md) — Reposição de servidores por aposentadoria ou falecimento diante do limite prudencial.
+- [Parecer nº 15.603](agemg-par-15-603.md) — Remoção a pedido de procurador do Estado para acompanhar cônjuge.
+- [Parecer nº 15.602](agemg-par-15-602.md) — Monitoramento de chuvas, níveis e vazões na outorga de direito de uso de recursos hídricos.
+- [Parecer nº 15.601](agemg-par-15-601.md) — Distinção entre termo de descentralização de crédito orçamentário e termo de cooperação técnica.
+- [Parecer nº 15.600](agemg-par-15-600.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.599](agemg-par-15-599.md) — Análise de edital de pregão para contratar serviços de organização de eventos.
+- [Parecer nº 15.598](agemg-par-15-598.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.597](agemg-par-15-597.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.596](agemg-par-15-596.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.595](agemg-par-15-595.md) — Processo administrativo para apurar pagamentos pendentes por estruturas temporárias da Copa de 2014.
+- [Parecer nº 15.594](agemg-par-15-594.md) — Reclassificação de bombeiro militar no Almanaque de 2003 em cumprimento de decisão judicial diante do limite prudencial.
+- [Parecer nº 15.593](agemg-par-15-593.md) — Progressão e promoção de servidores da Imprensa Oficial diante do limite prudencial.
+- [Parecer nº 15.592](agemg-par-15-592.md) — Autonomia dos entes federados e distribuição constitucional de competências.
+- [Parecer nº 15.591](agemg-par-15-591.md) — Restrições ao provimento de cargos, admissões e contratações de pessoal após atingir o limite prudencial.
+- [Parecer nº 15.590](agemg-par-15-590.md) — Reserva de cota para microempresas e empresas de pequeno porte em minuta de pregão eletrônico.
+- [Parecer nº 15.589](agemg-par-15-589.md) — Incidência das restrições do art. 22, parágrafo único, da Lei de Responsabilidade Fiscal após atingir o limite prudencial.
+- [Parecer nº 15.588](agemg-par-15-588.md) — Incidência das restrições do art. 22, parágrafo único, da Lei de Responsabilidade Fiscal após atingir o limite prudencial.
+- [Parecer nº 15.587](agemg-par-15-587.md) — Incidência das restrições do art. 22, parágrafo único, da Lei de Responsabilidade Fiscal após atingir o limite prudencial.
+- [Parecer nº 15.586](agemg-par-15-586.md) — Limite prudencial de despesa com pessoal. Interessado: Instituto Mineiro de Agropecuária - IMA.
+- [Parecer nº 15.585](agemg-par-15-585.md) — Limite prudencial de despesa com pessoal. Interessado: Departamento de Estradas de Rodagem de Minas Gerais – DER/MG.
+- [Parecer nº 15.584](agemg-par-15-584.md) — Limite prudencial de despesa com pessoal. Interessado: Departamento de Estradas de Rodagem de Minas Gerais – DER/MG.
+- [Parecer nº 15.583](agemg-par-15-583.md) — Limite prudencial de despesa com pessoal. Interessado: HEMOMINAS.
+- [Parecer nº 15.582](agemg-par-15-582.md) — Limite prudencial de despesa com pessoal. Interessado: HEMOMINAS.
+- [Parecer nº 15.581](agemg-par-15-581.md) — Limite prudencial de despesa com pessoal. Interessado: HEMOMINAS.
+- [Parecer nº 15.580](agemg-par-15-580.md) — Limite prudencial de despesa com pessoal. Interessado: Instituto de Geoinformação de Tecnologia - IGTEC.
+- [Parecer nº 15.579](agemg-par-15-579.md) — Limite prudencial de despesa com pessoal. Interessado: Secretaria de Estado de Ciência, Tecnologia e Ensino Superior - SECTES.
+- [Parecer nº 15.578](agemg-par-15-578.md) — Limite prudencial de despesa com pessoal. Interessado: Fundação TV Minas Cultural e Educativa.
+- [Parecer nº 15.577](agemg-par-15-577.md) — Limite prudencial de despesa com pessoal. Interessado: Universidade do Estado de Minas Gerais - UEMG.
+- [Parecer nº 15.576](agemg-par-15-576.md) — Limite prudencial de despesa com pessoal. Interessado: Universidade Estadual de Montes Claros - UNIMONTES.
+- [Parecer nº 15.575](agemg-par-15-575.md) — Limite prudencial de despesa com pessoal. Interessado: Fundação João Pinheiro.
+- [Parecer nº 15.574](agemg-par-15-574.md) — Limite prudencial de despesa com pessoal. Interessado: Advocacia-Geral do Estado.
+- [Parecer nº 15.573](agemg-par-15-573.md) — Limite prudencial de despesa com pessoal. Interessado: Secretaria de Estado de Governo.
+- [Parecer nº 15.572](agemg-par-15-572.md) — Limite prudencial de despesa com pessoal. Interessado: Secretaria de Estado de Planejamento e Gestão - SEPLAG.
+- [Parecer nº 15.571](agemg-par-15-571.md) — Limite prudencial de despesa com pessoal. Interessado: Controladoria Geral do Estado.
+- [Parecer nº 15.570](agemg-par-15-570.md) — Limite prudencial de despesa com pessoal. Interessado: RURALMINAS.
+- [Parecer nº 15.569](agemg-par-15-569.md) — Limite prudencial de despesa com pessoal. Interessado: Secretaria de Estado do Trabalho e Desenvolvimento Social - SEDESE.
+- [Parecer nº 15.568](agemg-par-15-568.md) — Limite prudencial de despesa com pessoal. Interessado: Secretaria de Desenvolvimento Econômico - SEDE.
+- [Parecer nº 15.567](agemg-par-15-567.md) — Limite prudencial de despesa com pessoal. Interessado: Instituto de Desenvolvimento do Norte e Nordeste de Minas Gerais - IDENE.
+- [Parecer nº 15.566](agemg-par-15-566.md) — Incidência das restrições da Lei de Responsabilidade Fiscal após atingir o limite prudencial de despesa com pessoal. Interessado: Secretaria de Estado de Desenvolvimento Regional, Política Urbana e Gestão Metropolitana.
+- [Parecer nº 15.565](agemg-par-15-565.md) — Incidência das restrições da Lei de Responsabilidade Fiscal após atingir o limite prudencial de despesa com pessoal. Interessado: Secretaria de Estado de Agricultura, Pecuária e Abastecimento - SEAPA.
+- [Parecer nº 15.564](agemg-par-15-564.md) — Responsabilidade civil do Estado por indiciamento equivocado e prisão indevida após falsa identificação.
+- [Parecer nº 15.563](agemg-par-15-563.md) — Renegociação da dívida de Minas Gerais com a União sob as Leis Complementares nº 148/2014 e nº 151/2015.
+- [Parecer nº 15.562](agemg-par-15-562.md) — Obrigatoriedade de cobrar taxa de gerenciamento de obra e consequências da renúncia de receita.
+- [Parecer nº 15.561](agemg-par-15-561.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Polícia Civil do Estado de Minas Gerais.
+- [Parecer nº 15.560](agemg-par-15-560.md) — Reposição de titulares de órgãos e entidades da administração estadual diante do limite prudencial.
+- [Parecer nº 15.557](agemg-par-15-557.md) — Incidência das restrições da Lei de Responsabilidade Fiscal após atingir o limite prudencial de despesa com pessoal. Interessado: Servidores do IPSEMG.
+- [Parecer nº 15.556](agemg-par-15-556.md) — Incidência das restrições da Lei de Responsabilidade Fiscal após atingir o limite prudencial de despesa com pessoal. Interessado: Servidores do IPSEMG.
+- [Parecer nº 15.555](agemg-par-15-555.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Fundação João Pinheiro e SEPLAG.
+- [Parecer nº 15.554](agemg-par-15-554.md) — Travamento de domicílio bancário de prestadores de serviços ou fornecedores em contratos estaduais.
+- [Parecer nº 15.553](agemg-par-15-553.md) — Convênio com entidade cujo sócio ou dirigente tem vínculo com o órgão concedente.
+- [Parecer nº 15.552](agemg-par-15-552.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Secretaria de Estado de Planejamento e Gestão - SEPLAG.
+- [Parecer nº 15.551](agemg-par-15-551.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Agência de Desenvolvimento da Região Metropolitana de Belo Horizonte.
+- [Parecer nº 15.550](agemg-par-15-550.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Universidade do Estado de Minas Gerais - UEMG.
+- [Parecer nº 15.549](agemg-par-15-549.md) — Comprovação de posse e cessão de servidão de passagem em convênio para implantar rede de esgoto.
+- [Parecer nº 15.548](agemg-par-15-548.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Escritório Seccional da Advocacia-Geral do Estado em Pouso Alegre.
+- [Parecer nº 15.547](agemg-par-15-547.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Ouvidoria-Geral do Estado.
+- [Parecer nº 15.546](agemg-par-15-546.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Fundação Helena Antipoff.
+- [Parecer nº 15.545](agemg-par-15-545.md) — Restrições ao provimento de cargos, admissões e contratações diante do limite prudencial. Interessado: Secretaria de Estado de Planejamento e Gestão - SEPLAG.
+- [Parecer nº 15.544](agemg-par-15-544.md) — Limite prudencial e restrições ao provimento de cargos, admissões e contratações de pessoal.
+
+## 2015
+
+- [Parecer nº 15.543](agemg-par-15-543.md) — Prorrogação de designações e contratações no processo de estadualização da UEMG.
+- [Parecer nº 15.542](agemg-par-15-542.md) — Emissão de parecer da AGE sobre convênio de saída nos termos da Resolução Conjunta SEGOV/AGE nº 004.
+- [Parecer nº 15.541](agemg-par-15-541.md) — Acumulação excepcional de cargos, empregos ou funções públicas e compatibilidade de horários.
+- [Parecer nº 15.540](agemg-par-15-540.md) — Liberação de servidores para mandato sindical e proporcionalidade do número de afastamentos.
+- [Parecer nº 15.539](agemg-par-15-539.md) — Restrições fiscais ao provimento de cargos, admissão e contratação de pessoal. O catálogo exibe 2016 e situa o registro entre pareceres de dezembro de 2015.
+- [Parecer nº 15.538](agemg-par-15-538.md) — Reposição de pessoal por aposentadoria ou falecimento diante do limite prudencial.
+- [Parecer nº 15.537](agemg-par-15-537.md) — Aplicação do limite prudencial ao provimento de cargos, admissões e contratações.
+- [Parecer nº 15.536](agemg-par-15-536.md) — Designação de pessoal sem processo seletivo na UEMG para continuidade do serviço de educação após declaração de inconstitucionalidade.
+- [Parecer nº 15.535](agemg-par-15-535.md) — Análise de edital para contratação de serviços de publicidade sob a Lei nº 12.232/2010.
+- [Parecer nº 15.534](agemg-par-15-534.md) — Promoções na Polícia Civil por antiguidade, tempo no nível e critério especial diante do limite prudencial.
+- [Parecer nº 15.533](agemg-par-15-533.md) — Aplicação da Súmula Vinculante nº 13 a casos concretos de alegado nepotismo.
+- [Parecer nº 15.532](agemg-par-15-532.md) — Fixação de multa ambiental superior a cinquenta milhões de reais e revisão parcial de entendimento anterior.
+- [Parecer nº 15.531](agemg-par-15-531.md) — Dispensa do expediente para servidor estadual que doa sangue.
+- [Parecer nº 15.530](agemg-par-15-530.md) — Promoções na Polícia Civil por antiguidade e pelo critério de aposentadoria diante do limite prudencial.
+- [Parecer nº 15.529](agemg-par-15-529.md) — Processo na comissão de ética da Secretaria da Fazenda, liberdade de expressão e lealdade institucional.
+- [Parecer nº 15.528](agemg-par-15-528.md) — Readmissão estadual, dever de decidir o processo administrativo e recurso hierárquico.
+- [Parecer nº 15.527](agemg-par-15-527.md) — Pressupostos da imprescritibilidade do ressarcimento ao erário e apuração da verdade material.
+- [Parecer nº 15.526](agemg-par-15-526.md) — Readmissão no serviço público estadual e julgamento de recurso hierárquico.
+- [Parecer nº 15.525](agemg-par-15-525.md) — Dever de decidir recurso hierárquico sobre readmissão no serviço público estadual.
+- [Parecer nº 15.524](agemg-par-15-524.md) — Incidência do limite prudencial de despesa com pessoal na Fundação Helena Antipoff e na Escola Sandoval Soares de Azevedo.
+- [Parecer nº 15.523](agemg-par-15-523.md) — Reposição de titulares de órgãos e entidades estaduais diante do limite prudencial.
+- [Parecer nº 15.522](agemg-par-15-522.md) — Dever de decidir recurso hierárquico sobre readmissão no serviço público estadual.
+- [Parecer nº 15.521](agemg-par-15-521.md) — Exercício da advocacia por conselheiros do Conselho de Contribuintes e recomendação do Ministério Público.
+- [Parecer nº 15.520](agemg-par-15-520.md) — Incidência de multa e juros de mora em contrato administrativo com os Correios.
+- [Parecer nº 15.519](agemg-par-15-519.md) — Destinação de valores de penas pecuniárias da comarca de Mariana para socorro a famílias.
+- [Parecer nº 15.518](agemg-par-15-518.md) — Acordo de cooperação entre União e Minas Gerais para integrar órgãos de inteligência de segurança pública.
+- [Parecer nº 15.517](agemg-par-15-517.md) — Tipificação de infração administrativa ambiental por descumprimento de obrigação relativa à reserva legal.
+- [Parecer nº 15.516](agemg-par-15-516.md) — Transação judicial em conflito agrário mediante concessão de terra devoluta a pessoa jurídica.
+- [Parecer nº 15.515](agemg-par-15-515.md) — Termo de ajustamento de conduta firmado durante o processo de regularização ambiental.
+- [Parecer nº 15.514](agemg-par-15-514.md) — Situação funcional e previdenciária de servidora após julgamento definitivo de ação em que a efetivação foi reconhecida por tutela antecipada.
+- [Parecer nº 15.513](agemg-par-15-513.md) — Dispensa de licitação para contrato entre a Funed e empresa de vacinas e diagnósticos.
+- [Parecer nº 15.512](agemg-par-15-512.md) — Competência legislativa e regime de proteção de cavidades naturais subterrâneas no licenciamento ambiental.
+- [Parecer nº 15.511](agemg-par-15-511.md) — Fundamento normativo para desconto de auxílio-transporte em folha na Escola de Saúde Pública.
+- [Parecer nº 15.510](agemg-par-15-510.md) — Aprovação com ressalvas de contas de convênio diante de irregularidades em licitação.
+- [Parecer nº 15.509](agemg-par-15-509.md) — Lei autorizativa para reversão de doação feita ao Estado por descumprimento de encargo.
+- [Parecer nº 15.508](agemg-par-15-508.md) — Reconsideração de indeferimento de remoção de servidor para acompanhar cônjuge.
+- [Parecer nº 15.507](agemg-par-15-507.md) — Competências da procuradoria do IEF e segregação de funções em relação às atribuições da AGE.
+- [Parecer nº 15.506](agemg-par-15-506.md) — Alcance da remissão de créditos não tributários decorrentes de multas ambientais.
+- [Parecer nº 15.505](agemg-par-15-505.md) — Apuração de suspeita de agressões a preso por funcionários de concessionária de PPP prisional.
+- [Parecer nº 15.504](agemg-par-15-504.md) — Sigilo fiscal e acesso a dados de notas fiscais eletrônicas sobre gastos estaduais com medicamentos.
+- [Parecer nº 15.503](agemg-par-15-503.md) — Redução da contrapartida do convenente por aditivo em situações excepcionais.
+- [Parecer nº 15.502](agemg-par-15-502.md) — Aditivo contratual para mudança de módulo de curso de idioma e divergência entre órgãos jurídicos.
+- [Parecer nº 15.501](agemg-par-15-501.md) — Situação funcional de professores efetivados pela Lei Complementar nº 100/2007.
+- [Parecer nº 15.500](agemg-par-15-500.md) — Apuração de infrações cometidas na ativa e cassação de aposentadoria de policiais civis.
+- [Parecer nº 15.499](agemg-par-15-499.md) — Limite de idade para investidura no cargo de investigador de polícia.
+- [Parecer nº 15.498](agemg-par-15-498.md) — Contagem dos prazos e documentos exigíveis para posse e exercício em cargo público.
+- [Parecer nº 15.497](agemg-par-15-497.md) — Legislação urbanística municipal aplicável à anuência prévia metropolitana.
+- [Parecer nº 15.496](agemg-par-15-496.md) — Atribuições de auditores fiscais e gestores fazendários e competências privativas.
+- [Parecer nº 15.495](agemg-par-15-495.md) — Continuidade de contrato administrativo após cisão parcial da contratada e alteração societária.
+- [Parecer nº 15.494](agemg-par-15-494.md) — Intervenção em área de preservação permanente urbana e definição de ocupação antrópica consolidada.
+- [Parecer nº 15.493](agemg-par-15-493.md) — Celebração de convênio com entidades sindicais e restrições relativas a entidades de servidores.
+- [Parecer nº 15.492](agemg-par-15-492.md) — Remoção a pedido de procurador do Estado para acompanhar cônjuge.
+- [Parecer nº 15.491](agemg-par-15-491.md) — Retroatividade da revisão contratual à data do fato gerador do desequilíbrio econômico-financeiro.
+- [Parecer nº 15.490](agemg-par-15-490.md) — Natureza jurídica da Escola Técnica de Saúde vinculada à Unimontes.
+- [Parecer nº 15.489](agemg-par-15-489.md) — Divisor aplicado no cálculo da SCAT para jornada de 40 horas em cumprimento de decisão judicial.
+- [Parecer nº 15.488](agemg-par-15-488.md) — Prescrição em pedido de reenquadramento funcional de procurador estadual aposentado.
+- [Parecer nº 15.487](agemg-par-15-487.md) — Abrangência dos serviços transacionais prestados pelo Centro de Serviços Compartilhados.
+- [Parecer nº 15.486](agemg-par-15-486.md) — Contagem do prazo para exercício do servidor em caso de lacuna normativa.
+- [Parecer nº 15.485](agemg-par-15-485.md) — Regime de pessoal da Escola de Arte Rodrigo Melo Franco e cargo de professor de arte e restauro.
+- [Parecer nº 15.484](agemg-par-15-484.md) — Termo inicial de prescrição e decadência e atualização de multas ambientais do Decreto nº 44.844/2008.
+- [Parecer nº 15.483](agemg-par-15-483.md) — Termo de parceria com a ADTV para produção e veiculação de conteúdo cultural, educativo e informativo.
+- [Parecer nº 15.482](agemg-par-15-482.md) — Cessão de ocupante de cargo em comissão da Assembleia Legislativa para chefia de gabinete no Executivo.
+- [Parecer nº 15.481](agemg-par-15-481.md) — Efeitos de decisões definitivas sobre nomeação provisória para o cargo de delegado.
+- [Parecer nº 15.480](agemg-par-15-480.md) — Cálculo e incorporação da Gratificação Complementar de Produtividade em folha.
+- [Parecer nº 15.479](agemg-par-15-479.md) — Pedido de pagamento da Gratificação Complementar de Produtividade a procurador estadual aposentado.
+- [Parecer nº 15.478](agemg-par-15-478.md) — Pagamento de Gratificação Complementar de Produtividade a procurador estadual aposentado.
+- [Parecer nº 15.477](agemg-par-15-477.md) — Responsabilidade da presidência da Feam por prescrição de autos de infração em caso de delegação.
+- [Parecer nº 15.476](agemg-par-15-476.md) — Desvio de função no exercício de advocacia por servidores do IMA.
+- [Parecer nº 15.475](agemg-par-15-475.md) — Remuneração e teto aplicável a procurador de Justiça cedido para cargo em comissão no Executivo.
+- [Parecer nº 15.474](agemg-par-15-474.md) — Cláusula do termo de cooperação entre a UEMG e a Fundação de Ensino Superior de Passos.
+- [Parecer nº 15.473](agemg-par-15-473.md) — Contrato de gestão do abastecimento da frota da Polícia Militar decorrente de registro de preços.
+- [Parecer nº 15.472](agemg-par-15-472.md) — Competência municipal em matéria ambiental e definição de tipologias de impacto pelo Copam.
+- [Parecer nº 15.471](agemg-par-15-471.md) — Modelagem da PPP do Contorno Metropolitano Norte com estudos recebidos em procedimento de manifestação de interesse.
+- [Parecer nº 15.470](agemg-par-15-470.md) — Remoção de procuradora estadual para acompanhar cônjuge e proteção constitucional da família.
+- [Parecer nº 15.469](agemg-par-15-469.md) — Contratação temporária de candidata gestante classificada em primeiro lugar e proteção à maternidade.
+- [Parecer nº 15.468](agemg-par-15-468.md) — Aplicação de parecer anterior a processo de anuência prévia na agência metropolitana de Belo Horizonte.
+- [Parecer nº 15.467](agemg-par-15-467.md) — Substituição da garantia de dívida de previdência complementar de empregados da Epamig por imóvel.
+- [Parecer nº 15.466](agemg-par-15-466.md) — Rescisão do termo de parceria para gerir o Circuito Cultural Praça da Liberdade e devolução de recursos da conta de reserva.
+- [Parecer nº 15.465](agemg-par-15-465.md) — Aplicação das garantias do direito administrativo sancionador à multa ambiental.
+- [Parecer nº 15.464](agemg-par-15-464.md) — Recomendação do Ministério Público sobre manejo e destinação de animais à disposição da Polícia Militar.
+- [Parecer nº 15.463](agemg-par-15-463.md) — Gestão associada de água e esgoto, delegação à Copasa e regulação pela Arsae-MG.
+- [Parecer nº 15.462](agemg-par-15-462.md) — Natureza da sindicância investigatória e aplicação da Lei de Acesso à Informação.
+- [Parecer nº 15.461](agemg-par-15-461.md) — Conversão em dinheiro de saldo de férias-prêmio após exoneração de procurador do Estado.
+- [Parecer nº 15.460](agemg-par-15-460.md) — Fruição de férias adquiridas na União por servidor cedido para exercer o cargo de controlador-geral do Estado.
+- [Parecer nº 15.459](agemg-par-15-459.md) — Base de cálculo da contribuição previdenciária após renúncia parcial ao crédito para pagamento por RPV.
+- [Parecer nº 15.458](agemg-par-15-458.md) — Ausência por falecimento de familiar na Lei Orgânica da Polícia Civil de Minas Gerais.
+- [Parecer nº 15.457](agemg-par-15-457.md) — Competência para autorizar parcelamento de crédito estadual não tributário sujeito à inscrição em dívida ativa.
+- [Parecer nº 15.456](agemg-par-15-456.md) — Imparcialidade do agente de fiscalização com competência delegada para julgar defesa administrativa ambiental.
+- [Parecer nº 15.455](agemg-par-15-455.md) — Vício de competência e convalidação de auto de infração em caso de termo de ajustamento de conduta para controle de poluição.
+- [Parecer nº 15.454](agemg-par-15-454.md) — Credenciamento de observadores hídricos pelo Igam e fundamento legal da contratação.
+- [Parecer nº 15.453](agemg-par-15-453.md) — Efeito suspensivo de recurso hierárquico contra anulação de aposentadoria após análise de mérito.
+- [Parecer nº 15.452](agemg-par-15-452.md) — Processos punitivos e ressarcimento ao erário por descumprimento de contratos com a Polícia Militar.
+- [Parecer nº 15.451](agemg-par-15-451.md) — Tempestividade de recurso hierárquico contra anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.450](agemg-par-15-450.md) — Pesquisa minerária e supressão de vegetação da Mata Atlântica em estágio inicial de regeneração.
+- [Parecer nº 15.449](agemg-par-15-449.md) — Certidão previdenciária por tempo de serviço extrajudicial anterior à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.448](agemg-par-15-448.md) — Viabilidade jurídica de recomposição do equilíbrio econômico-financeiro da PPP do Mineirão.
+- [Parecer nº 15.447](agemg-par-15-447.md) — Revisão de proventos de servidor aposentado antes da edição da Lei Estadual nº 10.233/1990.
+- [Parecer nº 15.445](agemg-par-15-445.md) — Idade mínima para ingresso no ensino fundamental e divergência entre a Secretaria e o Conselho Estadual de Educação.
+- [Parecer nº 15.444](agemg-par-15-444.md) — Processo administrativo para dispensa de empregados públicos à luz do RE 589.998/PI.
+- [Parecer nº 15.443](agemg-par-15-443.md) — Multa rescisória de 40% do FGTS para diretor de empresa estatal.
+- [Parecer nº 15.442](agemg-par-15-442.md) — Recurso administrativo contra dispensa de servidor designado por inassiduidade.
+- [Parecer nº 15.441](agemg-par-15-441.md) — Cumprimento de decisões judiciais definitivas sobre nomeação provisória para delegado de Polícia Civil.
+- [Parecer nº 15.440](agemg-par-15-440.md) — Dedução de despesas com cobertura de insuficiência financeira do RPPS no cálculo do limite de despesa com pessoal.
+- [Parecer nº 15.439](agemg-par-15-439.md) — Multa rescisória do FGTS para empregado comissionado de sociedade de economia mista e divergência jurisprudencial.
+- [Parecer nº 15.438](agemg-par-15-438.md) — Dispensa de licitação e transferência de tecnologia farmacêutica em acordo de cooperação da Funed.
+- [Parecer nº 15.437](agemg-par-15-437.md) — Recurso hierárquico sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.436](agemg-par-15-436.md) — Revista íntima de visitantes de presos e proteção da dignidade da pessoa humana.
+- [Parecer nº 15.435](agemg-par-15-435.md) — Recurso hierárquico sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.434](agemg-par-15-434.md) — Proteção remuneratória e benefícios de servidora contratada temporariamente que engravidou durante o vínculo.
+- [Parecer nº 15.433](agemg-par-15-433.md) — Proteção constitucional de gestante ocupante de cargo comissionado de chefe de gabinete do Iepha.
+- [Parecer nº 15.432](agemg-par-15-432.md) — Recurso hierárquico sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.431](agemg-par-15-431.md) — Pedido de avaliação individual de desempenho ou de nota mínima após afastamento por licença médica.
+- [Parecer nº 15.430](agemg-par-15-430.md) — Recurso hierárquico sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.429](agemg-par-15-429.md) — Disposição de professora e especialista em educação básica para exercer função de secretária municipal de Educação.
+- [Parecer nº 15.428](agemg-par-15-428.md) — Recolhimento de contribuições ao regime próprio durante afastamento de servidor estadual para mandato de prefeito.
+- [Parecer nº 15.427](agemg-par-15-427.md) — Aplicação da Emenda Constitucional nº 70/2012 a aposentadoria por invalidez discutida judicialmente.
+- [Parecer nº 15.426](agemg-par-15-426.md) — Comparecimento de servidor convocado para júri e efeitos da seleção para o conselho de sentença.
+- [Parecer nº 15.425](agemg-par-15-425.md) — Juros de mora e multa moratória em contratos da Prodemge com pessoas jurídicas de direito público.
+- [Parecer nº 15.424](agemg-par-15-424.md) — Transformação de cargos técnicos e de analista no Projeto de Lei Estadual nº 5.611/2014.
+- [Parecer nº 15.423](agemg-par-15-423.md) — Competências de auditores fiscais e gestores fazendários.
+- [Parecer nº 15.422](agemg-par-15-422.md) — Expedição de título de legitimação de terras devolutas rurais, dever administrativo e decadência.
+
+## 2014
+
+- [Parecer nº 15.421](agemg-par-15-421.md) — Pedido de ajuizamento de ação direta de inconstitucionalidade contra pena de cassação de aposentadoria na Polícia Civil.
+- [Parecer nº 15.420](agemg-par-15-420.md) — Minuta de decreto que altera o ato de criação do Parque Estadual da Serra do Rola-Moça.
+- [Parecer nº 15.419](agemg-par-15-419.md) — Competência ambiental comum e cooperação técnica para proteção da fauna silvestre.
+- [Parecer nº 15.418](agemg-par-15-418.md) — Apuração da responsabilidade de administradores de sociedade de economia mista e ressarcimento de prejuízos.
+- [Parecer nº 15.417](agemg-par-15-417.md) — Competências estaduais e municipais e classificação de atividades para aferição de impacto ambiental local.
+- [Parecer nº 15.416](agemg-par-15-416.md) — Enquadramento do cargo efetivo de auxiliar da Polícia Civil em relação às carreiras policiais. O catálogo informa 2015 e situa o registro entre pareceres de dezembro de 2014.
+- [Parecer nº 15.415](agemg-par-15-415.md) — Anulação e decadência na revisão de título de legitimação de terras devolutas concedido sem as formalidades legais.
+- [Parecer nº 15.414](agemg-par-15-414.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.413](agemg-par-15-413.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.412](agemg-par-15-412.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.411](agemg-par-15-411.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.410](agemg-par-15-410.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.409](agemg-par-15-409.md) — Defesa técnica em processo administrativo disciplinar e interpretação da Súmula Vinculante nº 5.
+- [Parecer nº 15.408](agemg-par-15-408.md) — Definição de impacto ambiental local e competências administrativas de estado e municípios.
+- [Parecer nº 15.407](agemg-par-15-407.md) — Valor máximo de multa administrativa ambiental calculada por unidade de medida.
+- [Parecer nº 15.406](agemg-par-15-406.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.405](agemg-par-15-405.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.404](agemg-par-15-404.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.403](agemg-par-15-403.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.402](agemg-par-15-402.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.401](agemg-par-15-401.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.400](agemg-par-15-400.md) — Proposta de súmula administrativa sobre limites à tutela antecipada contra a Fazenda Pública e efeitos da ADC 4.
+- [Parecer nº 15.399](agemg-par-15-399.md) — Proposta de súmula administrativa sobre o prazo prescricional para cobrar multa ambiental a partir da decisão administrativa definitiva.
+- [Parecer nº 15.398](agemg-par-15-398.md) — Proposta de súmula administrativa sobre incidência de imposto de renda no abono de permanência.
+- [Parecer nº 15.397](agemg-par-15-397.md) — Acumulação de cargo estadual e municipal, desligamento do serviço estadual e efeitos de decisão judicial.
+- [Parecer nº 15.396](agemg-par-15-396.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.395](agemg-par-15-395.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.394](agemg-par-15-394.md) — Decreto de reserva para destinar terras devolutas rurais a finalidade de interesse público.
+- [Parecer nº 15.393](agemg-par-15-393.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.392](agemg-par-15-392.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.391](agemg-par-15-391.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.390](agemg-par-15-390.md) — Tempestividade de recurso hierárquico contra anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.389](agemg-par-15-389.md) — Competência administrativa comum e cooperação técnica para proteção da fauna silvestre.
+- [Parecer nº 15.388](agemg-par-15-388.md) — Pagamento de vale-transporte a servidores sem contrato e empenho prévio.
+- [Parecer nº 15.387](agemg-par-15-387.md) — Competência legislativa e autonomia federativa nas parcerias com organizações da sociedade civil sob a Lei nº 13.019/2014.
+- [Parecer nº 15.386](agemg-par-15-386.md) — Inclusão de multa moratória no contrato do Ipsemg com a Imprensa Oficial para publicação de atos.
+- [Parecer nº 15.385](agemg-par-15-385.md) — Designação de servidores aposentados para função de examinador de trânsito no Detran.
+- [Parecer nº 15.384](agemg-par-15-384.md) — Desempate em promoção por antiguidade na Polícia Civil pela média das avaliações de desempenho.
+- [Parecer nº 15.383](agemg-par-15-383.md) — Regime de transição para parcerias anteriores à vigência da Lei nº 13.019/2014.
+- [Parecer nº 15.382](agemg-par-15-382.md) — Remoção a pedido após nomeação de cônjuge para cargo no Supremo Tribunal Federal.
+- [Parecer nº 15.381](agemg-par-15-381.md) — Minuta de regulamentação estadual do acesso à informação, credenciamento de segurança e indexação de informações classificadas.
+- [Parecer nº 15.380](agemg-par-15-380.md) — Descontos por indicadores de desempenho nos contratos entre MGS e Seplag.
+- [Parecer nº 15.379](agemg-par-15-379.md) — Instrumento de cooperação entre Minas Gerais e União para prevenção e repressão a delitos relacionados a drogas.
+- [Parecer nº 15.378](agemg-par-15-378.md) — Titularidade e delegação de competências sobre discriminação, arrecadação e gestão de terras públicas.
+- [Parecer nº 15.377](agemg-par-15-377.md) — Lavratura de autos de fiscalização e de infração ambiental quando a irregularidade é constatada em banco de dados.
+- [Parecer nº 15.376](agemg-par-15-376.md) — Alteração do limite etário no concurso da Polícia Civil, coisa julgada e pedido de reintegração.
+- [Parecer nº 15.375](agemg-par-15-375.md) — Afastamento de procuradora em estágio probatório para cursar mestrado nos Estados Unidos.
+- [Parecer nº 15.374](agemg-par-15-374.md) — Remoção de procuradora do Estado para acompanhar cônjuge e proteção constitucional à família.
+- [Parecer nº 15.373](agemg-par-15-373.md) — Aditamento do contrato de verificação independente da qualidade e do desempenho na PPP UAI.
+- [Parecer nº 15.372](agemg-par-15-372.md) — Competência para declarar utilidade pública de áreas destinadas a empreendimentos minerários e intervenção na Mata Atlântica.
+- [Parecer nº 15.371](agemg-par-15-371.md) — Edital de pregão presencial para serviços de telecomunicações de uma rede IP multisserviços.
+- [Parecer nº 15.370](agemg-par-15-370.md) — Regime de trabalho e escala de plantão de médicos-legistas e peritos criminais.
+- [Parecer nº 15.369](agemg-par-15-369.md) — Legitimidade e delegação de competência para firmar termo de ajustamento de conduta ambiental.
+- [Parecer nº 15.368](agemg-par-15-368.md) — Licença para tratar de interesses particulares sob as leis orgânicas da Polícia Civil.
+- [Parecer nº 15.367](agemg-par-15-367.md) — Competência do Corpo de Bombeiros Militar para prevenção contra incêndios.
+- [Parecer nº 15.366](agemg-par-15-366.md) — Instrumento para formalizar atividade de interesse comum entre Igam, Cemig e Copasa.
+- [Parecer nº 15.365](agemg-par-15-365.md) — Alteração qualitativa das obrigações da concessionária no primeiro aditivo da PPP UAI.
+- [Parecer nº 15.364](agemg-par-15-364.md) — Obrigação de reposição florestal e formas de cumprimento ou recolhimento.
+- [Parecer nº 15.363](agemg-par-15-363.md) — Competência para fiscalizar a disponibilização de sacolas plásticas por estabelecimentos comerciais.
+- [Parecer nº 15.362](agemg-par-15-362.md) — Edital de pregão presencial para implantação e operação de rede IP multisserviços.
+- [Parecer nº 15.361](agemg-par-15-361.md) — Enquadramento da Funed como instituição científica e tecnológica estadual.
+- [Parecer nº 15.360](agemg-par-15-360.md) — Remoção de procuradora estadual para acompanhar cônjuge e proteção da família.
+- [Parecer nº 15.359](agemg-par-15-359.md) — Política estadual de destinação de terras devolutas rurais e compatibilidade com a Constituição mineira. O catálogo exibe 2015 e situa o registro entre pareceres de agosto de 2014.
+- [Parecer nº 15.358](agemg-par-15-358.md) — Prescrição do pedido de revisão de reforma com proventos proporcionais para integrais por doença preexistente.
+- [Parecer nº 15.357](agemg-par-15-357.md) — Reabilitação disciplinar de servidor e manutenção de registros de penalidades.
+- [Parecer nº 15.356](agemg-par-15-356.md) — Apreciação de parecer jurídico da Polícia Civil em razão de recomendação do Ministério Público em Uberlândia.
+- [Parecer nº 15.355](agemg-par-15-355.md) — Recurso sobre anulação de aposentadoria em serventia extrajudicial e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.354](agemg-par-15-354.md) — Recurso hierárquico sobre requisitos de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.353](agemg-par-15-353.md) — Edital de PPP na modalidade concessão administrativa com julgamento pela menor contraprestação.
+- [Parecer nº 15.352](agemg-par-15-352.md) — Aposentadoria especial de agente penitenciário por atividade de risco e Súmula Vinculante nº 33.
+- [Parecer nº 15.351](agemg-par-15-351.md) — Edital de concessão patrocinada com qualificação técnica prévia e julgamento por menor valor.
+- [Parecer nº 15.350](agemg-par-15-350.md) — Duração do recesso de estagiário e tratamento igualitário determinado judicialmente.
+- [Parecer nº 15.349](agemg-par-15-349.md) — Direito a recesso de estagiário, duração e aplicação da Lei nº 11.788/2008.
+- [Parecer nº 15.348](agemg-par-15-348.md) — Edital de concessão patrocinada para exploração de contorno viário com julgamento por menor valor.
+- [Parecer nº 15.347](agemg-par-15-347.md) — Competência do advogado-geral para decidir pedido municipal de parcelamento de débito de convênio.
+- [Parecer nº 15.346](agemg-par-15-346.md) — Pedido de parcelamento de débito municipal de convênio e competência decisória do advogado-geral.
+- [Parecer nº 15.345](agemg-par-15-345.md) — Uso de recursos do Fhidro para estruturação física e operacional de comitês de bacias.
+- [Parecer nº 15.344](agemg-par-15-344.md) — Isenção do DER-MG quanto a reposição florestal e custos de análise ambiental.
+- [Parecer nº 15.343](agemg-par-15-343.md) — Acumulação de cargo de secretário estadual com presidência de entidade sem fins lucrativos de área afim.
+- [Parecer nº 15.342](agemg-par-15-342.md) — Efeitos financeiros retroativos do posicionamento em nova estrutura de carreira.
+- [Parecer nº 15.341](agemg-par-15-341.md) — Contratação de apresentadores de televisão por pessoa jurídica diante da previsão de cargos efetivos.
+- [Parecer nº 15.340](agemg-par-15-340.md) — Normas e prazos recursais em processos disciplinares da Polícia Civil.
+- [Parecer nº 15.339](agemg-par-15-339.md) — Remoção de procuradora estadual para acompanhar cônjuge.
+- [Parecer nº 15.338](agemg-par-15-338.md) — Minuta de edital de pregão eletrônico examinada na Nota Técnica SUGESP nº 11/2014.
+- [Parecer nº 15.337](agemg-par-15-337.md) — Distribuição de competências para exercer o poder de polícia ambiental.
+- [Parecer nº 15.336](agemg-par-15-336.md) — Comissão técnica para solução de divergências na concessão de complexo penal.
+- [Parecer nº 15.335](agemg-par-15-335.md) — Apuração de diferenças devidas ao TJMG por depósitos judiciais remunerados.
+- [Parecer nº 15.334](agemg-par-15-334.md) — Convênios do Igam com Cemig e Copasa para monitoramento de mananciais.
+- [Parecer nº 15.333](agemg-par-15-333.md) — Atualização pela Ufemg da tabela estadual de multas ambientais.
+- [Parecer nº 15.332](agemg-par-15-332.md) — Cessão de empregados da Emater-MG à Secretaria de Agricultura por termo de cooperação. O catálogo informa 2022 e situa o registro entre pareceres de 2014.
+- [Parecer nº 15.331](agemg-par-15-331.md) — Projeto específico e planejamento municipal para ampliação do perímetro urbano.
+- [Parecer nº 15.330](agemg-par-15-330.md) — Terceiro aditivo ao contrato de repasse para o Programa de Desenvolvimento de Minas Gerais.
+- [Parecer nº 15.329](agemg-par-15-329.md) — Posse em cargo público de candidatas convocadas após o parto e licença-maternidade.
+- [Parecer nº 15.328](agemg-par-15-328.md) — Primeiro aditivo à operação de crédito para infraestrutura rodoviária.
+- [Parecer nº 15.327](agemg-par-15-327.md) — Minuta de deliberação sobre carta de crédito ambiental para compensação por intervenção na Mata Atlântica.
+- [Parecer nº 15.326](agemg-par-15-326.md) — Ressarcimento ao erário por alegado descumprimento de compromisso de bolsa de estudos na Loteria estadual.
+- [Parecer nº 15.325](agemg-par-15-325.md) — Recurso contra anulação de aposentadoria em serventia extrajudicial e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.324](agemg-par-15-324.md) — Isenção de contribuição sindical para servidor inscrito na OAB que exerce atividade privativa de advogado.
+- [Parecer nº 15.323](agemg-par-15-323.md) — Restituição e compensação de custos de análise de licenciamento e autorização ambiental.
+- [Parecer nº 15.322](agemg-par-15-322.md) — Acumulação de cargo estadual com permissão municipal para explorar serviço de táxi.
+- [Parecer nº 15.321](agemg-par-15-321.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.320](agemg-par-15-320.md) — Edital de concorrência para concessão administrativa por PPP com julgamento pelo menor valor.
+- [Parecer nº 15.319](agemg-par-15-319.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.318](agemg-par-15-318.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.317](agemg-par-15-317.md) — Legitimação do domínio de terras devolutas rurais com área inferior ao módulo rural.
+- [Parecer nº 15.316](agemg-par-15-316.md) — Interrupção da prescrição e prazo para a primeira decisão de mérito recorrível no Tribunal de Contas.
+- [Parecer nº 15.315](agemg-par-15-315.md) — Irregularidade formal de notificação sobre reposição e taxa florestal na Operação Diamante Negro.
+- [Parecer nº 15.314](agemg-par-15-314.md) — Limites temporais e materiais ao pagamento de vantagens decorrentes de sentença em mandado de segurança.
+- [Parecer nº 15.313](agemg-par-15-313.md) — Conversão de até metade da multa ambiental simples em medidas de controle.
+- [Parecer nº 15.312](agemg-par-15-312.md) — Reposição e taxa florestal por comércio irregular de carvão vegetal apurado na Operação Diamante Negro.
+- [Parecer nº 15.311](agemg-par-15-311.md) — Termo de parceria do Corpo de Bombeiros para produção e veiculação da série Arcanjos no Ar.
+- [Parecer nº 15.310](agemg-par-15-310.md) — Remoção de procuradora estadual para acompanhar cônjuge e proteção constitucional da família.
+- [Parecer nº 15.309](agemg-par-15-309.md) — Título de legitimação de terras devolutas e regularização de glebas inferiores ao mínimo para parcelamento rural.
+- [Parecer nº 15.308](agemg-par-15-308.md) — Competências da Polícia Federal e da Polícia Militar em terras indígenas.
+- [Parecer nº 15.307](agemg-par-15-307.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.306](agemg-par-15-306.md) — Responsabilidade do sucessor empresarial em processo de polícia ambiental e desconsideração da personalidade jurídica.
+- [Parecer nº 15.305](agemg-par-15-305.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.304](agemg-par-15-304.md) — Recurso hierárquico sobre anulação de aposentadoria em serventia extrajudicial e requisitos anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.303](agemg-par-15-303.md) — Acumulação indevida de cargos após a nomeação e providências administrativas após declaração do servidor.
+
+## 2013
+
+- [Parecer nº 15.302](agemg-par-15-302.md) — Prescrição em pedido de pensão por morte de servidor e reexame de orientação anterior.
+- [Parecer nº 15.301](agemg-par-15-301.md) — Legitimação onerosa de terra devoluta urbana a proprietário de outro imóvel no mesmo município.
+- [Parecer nº 15.300](agemg-par-15-300.md) — Recurso sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.299](agemg-par-15-299.md) — Sigilo fiscal em pedido de acesso a informações sobre créditos de terceiros perante a Minascaixa.
+- [Parecer nº 15.298](agemg-par-15-298.md) — Concorrência para concessão administrativa por PPP com julgamento pela menor contraprestação mensal.
+- [Parecer nº 15.297](agemg-par-15-297.md) — Recurso sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.296](agemg-par-15-296.md) — Acumulação de emprego público na Emater com mandato de vice-prefeito e limites da orientação jurídica da AGE.
+- [Parecer nº 15.295](agemg-par-15-295.md) — Recurso sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.294](agemg-par-15-294.md) — Forma de intimação de decisão em processo administrativo ambiental.
+- [Parecer nº 15.293](agemg-par-15-293.md) — Adicionais por tempo de serviço e efeitos da Emenda Constitucional estadual nº 57/2003.
+- [Parecer nº 15.292](agemg-par-15-292.md) — Recepção do art. 393 do Código de Processo Penal Militar pela Constituição de 1988.
+- [Parecer nº 15.291](agemg-par-15-291.md) — Incidência de ITCD sobre doações recebidas por candidato a cargo eletivo.
+- [Parecer nº 15.290](agemg-par-15-290.md) — Aplicação do teto constitucional a proventos e remuneração.
+- [Parecer nº 15.289](agemg-par-15-289.md) — Pedido de acesso a informações sobre contrato de refeições hospitalares por empresa estranha ao contrato.
+- [Parecer nº 15.288](agemg-par-15-288.md) — Restituição e cobrança de pagamentos indevidos a servidor ativo ou aposentado que faleceu.
+- [Parecer nº 15.287](agemg-par-15-287.md) — Recurso sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.286](agemg-par-15-286.md) — Recurso sobre revisão de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.285](agemg-par-15-285.md) — Recurso sobre revisão de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.284](agemg-par-15-284.md) — Recurso sobre anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.283](agemg-par-15-283.md) — Recurso contra anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.282](agemg-par-15-282.md) — Proposta de súmula sobre vantagem pessoal na base dos adicionais por tempo de serviço.
+- [Parecer nº 15.281](agemg-par-15-281.md) — Proposta de súmula sobre devido processo na revisão de vencimentos, proventos e pensões.
+- [Parecer nº 15.280](agemg-par-15-280.md) — Recurso contra anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.279](agemg-par-15-279.md) — Idade mínima de auxiliar de cartório em recurso sobre anulação de aposentadoria.
+- [Parecer nº 15.278](agemg-par-15-278.md) — Recurso contra anulação de aposentadoria por tempo de serviço em serventia extrajudicial.
+- [Parecer nº 15.277](agemg-par-15-277.md) — Juros de mora e Selic por atraso estatal no pagamento de contrato de serviços.
+- [Parecer nº 15.276](agemg-par-15-276.md) — Limites ao pagamento de remuneração com recursos do bloco de gestão do SUS.
+- [Parecer nº 15.275](agemg-par-15-275.md) — Anuência prévia ao parcelamento de solo urbano em regiões metropolitanas.
+- [Parecer nº 15.274](agemg-par-15-274.md) — Competência do presidente do Ipsemg para demissão disciplinar.
+- [Parecer nº 15.273](agemg-par-15-273.md) — Processamento e julgamento de autos de infração ambiental da listagem G.
+- [Parecer nº 15.272](agemg-par-15-272.md) — Segundo aditivo ao contrato de repasse do Banco do Brasil para o Programa de Desenvolvimento de Minas Gerais.
+- [Parecer nº 15.271](agemg-par-15-271.md) — Primeiro aditivo ao contrato de consultoria técnica entre Seplag e Totvs.
+- [Parecer nº 15.270](agemg-par-15-270.md) — Remoção de procuradora estadual para acompanhar cônjuge.
+- [Parecer nº 15.269](agemg-par-15-269.md) — Suspensão de multa ambiental e cumprimento parcial de termo de ajustamento entre Feam e Cemig.
+- [Parecer nº 15.268](agemg-par-15-268.md) — Registro de analistas ambientais da Semad em conselho profissional.
+- [Parecer nº 15.267](agemg-par-15-267.md) — Progressão de servidor cedido à Codemig com ônus para o órgão de origem.
+- [Parecer nº 15.266](agemg-par-15-266.md) — Intervenção imediata por descumprimento de contrato de serviço contínuo essencial.
+- [Parecer nº 15.265](agemg-par-15-265.md) — Competência para declarar utilidade pública para servidão e desapropriação no setor elétrico.
+- [Parecer nº 15.264](agemg-par-15-264.md) — Concurso da MGS para formação de cadastro de reserva.
+- [Parecer nº 15.263](agemg-par-15-263.md) — Abono de permanência de policiais militares na base de cálculo de diárias e ajudas de custo.
+- [Parecer nº 15.262](agemg-par-15-262.md) — Parcelamento de débitos previdenciários de Minas Gerais com a União.
+- [Parecer nº 15.261](agemg-par-15-261.md) — Plano de carreira em empresa pública e reintegração judicial de assessor jurídico trabalhista.
+- [Parecer nº 15.260](agemg-par-15-260.md) — Uso de imóvel tombado da Fhemig por entidade sem fins lucrativos para instalação do Memorial JK.
+- [Parecer nº 15.259](agemg-par-15-259.md) — Cessão de uso de terras devolutas para fins do Plano Mineiro de Desenvolvimento Integrado.
+- [Parecer nº 15.258](agemg-par-15-258.md) — Requisitos e formalização de financiamento não reembolsável pelo Fhidro.
+- [Parecer nº 15.257](agemg-par-15-257.md) — Operação de crédito com o Banco do Brasil para financiar infraestrutura rodoviária.
+- [Parecer nº 15.256](agemg-par-15-256.md) — Financiamento não reembolsável de projetos de recuperação de bacias hidrográficas pelo Fhidro.
+- [Parecer nº 15.255](agemg-par-15-255.md) — Renovação de convênios, subvenção social e uso de recursos orçamentários para despesas de pessoal.
+- [Parecer nº 15.254](agemg-par-15-254.md) — Sujeição do abono de permanência ao teto remuneratório constitucional.
+- [Parecer nº 15.253](agemg-par-15-253.md) — Contratação emergencial de manutenção corretiva de veículos com fornecimento de peças e guincho.
+- [Parecer nº 15.252](agemg-par-15-252.md) — Cessão de uso de terreno de autarquia para exploração econômica por terceiro e desafetação prévia.
+- [Parecer nº 15.251](agemg-par-15-251.md) — Revisão do Parecer nº 15.234/2013 após suspensão de atos da Corregedoria-Geral de Justiça pelo CNJ.
+- [Parecer nº 15.250](agemg-par-15-250.md) — Prescrição da cobrança de multa aplicada em correição por cobrança irregular de emolumentos.
+- [Parecer nº 15.249](agemg-par-15-249.md) — Destinação de bens apreendidos por infração administrativa ambiental.
+- [Parecer nº 15.248](agemg-par-15-248.md) — Instâncias de recurso contra sanções disciplinares militares e cabimento de recurso ao governador.
+- [Parecer nº 15.247](agemg-par-15-247.md) — Convenção coletiva e enquadramento de jornalistas e radialistas de empresa pública.
+- [Parecer nº 15.246](agemg-par-15-246.md) — Regularização prévia de imóveis em programa de saneamento para famílias de baixa renda.
+- [Parecer nº 15.245](agemg-par-15-245.md) — Requisitos do programa estadual de qualidade e produtividade em editais de obras públicas.
+- [Parecer nº 15.244](agemg-par-15-244.md) — Gratificação por encargo de curso ou concurso pelo exercício de magistério na Acadepol.
+- [Parecer nº 15.243](agemg-par-15-243.md) — Efeitos da suspensão disciplinar sobre férias-prêmio, aposentadoria e promoção por antiguidade.
+- [Parecer nº 15.242](agemg-par-15-242.md) — Desconto de dias não trabalhados na greve de servidores do Judiciário.
+- [Parecer nº 15.241](agemg-par-15-241.md) — Manutenção do posto e da numeração militar em requerimento encaminhado ao governador pelo Hospital Militar.
+- [Parecer nº 15.240](agemg-par-15-240.md) — Posição constitucional do Ministério Público e da Defensoria Pública como funções essenciais à Justiça.
+- [Parecer nº 15.239](agemg-par-15-239.md) — Incidência de adicionais por tempo de serviço sobre parcela de vencimento de cargo em comissão.
+- [Parecer nº 15.238](agemg-par-15-238.md) — Concorrência por menor valor para concessão administrativa por PPP.
+- [Parecer nº 15.237](agemg-par-15-237.md) — Cumprimento de termo de ajustamento sobre averbação e recomposição de reserva legal.
+- [Parecer nº 15.236](agemg-par-15-236.md) — Contratos de segurança pública na desativação e conversão de cadeias públicas.
+- [Parecer nº 15.235](agemg-par-15-235.md) — Concorrência para PPP por técnica e valor da contraprestação.
+- [Parecer nº 15.234](agemg-par-15-234.md) — Exigência de averbação de reserva legal na transmissão de domínio ou posse de imóvel rural.
+- [Parecer nº 15.233](agemg-par-15-233.md) — Prescrição intercorrente em processo administrativo de multa ambiental.
+- [Parecer nº 15.232](agemg-par-15-232.md) — Operação de crédito para a ação Caminhos de Minas do Programa Minas Logística.
+- [Parecer nº 15.231](agemg-par-15-231.md) — Contratação temporária para o sistema prisional na assunção de cadeias pela administração penitenciária.
+- [Parecer nº 15.230](agemg-par-15-230.md) — Contratação temporária de pessoal no sistema prisional diante do crescimento da população carcerária.
+- [Parecer nº 15.229](agemg-par-15-229.md) — Liberdade de expressão de servidor e crítica à atuação da Polícia Civil em reportagem.
+
+## 2012
+
+- [Parecer nº 15.228](agemg-par-15-228.md) — Anteprojeto sobre estadualização de fundações educacionais associadas à UEMG.
+- [Parecer nº 15.227](agemg-par-15-227.md) — Operação de crédito com o Banco do Brasil para o Programa de Desenvolvimento de Minas Gerais.
+- [Parecer nº 15.226](agemg-par-15-226.md) — Operação de crédito com o BNDES para o Programa de Apoio ao Investimento dos Estados e do Distrito Federal.
+- [Parecer nº 15.225](agemg-par-15-225.md) — Operação de crédito com o BNDES para o Programa Integrado II.
+- [Parecer nº 15.224](agemg-par-15-224.md) — Verba indenizatória de procurador estadual em efetivo exercício fora de Minas Gerais.
+- [Parecer nº 15.223](agemg-par-15-223.md) — Implantação de banco estadual de perfis genéticos e identificação criminal de pessoas identificadas civilmente.
+- [Parecer nº 15.222](agemg-par-15-222.md) — Parcela variável da GEDAMA durante licença-maternidade.
+- [Parecer nº 15.221](agemg-par-15-221.md) — Acumulação de dois cargos de magistério com mandato de vereador.
+- [Parecer nº 15.220](agemg-par-15-220.md) — Gratificação de risco de contágio para médico-legista e perito criminal em cargo em comissão.
+- [Parecer nº 15.219](agemg-par-15-219.md) — Prazo para exercício do poder disciplinar após abertura de sindicância ou processo disciplinar.
+- [Parecer nº 15.217](agemg-par-15-217.md) — Limites constitucionais de proposta de emenda estadual sobre destinação de terras devolutas.
+- [Parecer nº 15.216](agemg-par-15-216.md) — Contragarantias à União em operações de crédito externo de Minas Gerais.
+- [Parecer nº 15.215](agemg-par-15-215.md) — Critérios objetivos e avaliação didática no credenciamento de professores pela Fundação João Pinheiro.
+- [Parecer nº 15.214](agemg-par-15-214.md) — Regulamentação estadual da promoção do desenvolvimento sustentável nas licitações.
+- [Parecer nº 15.213](agemg-par-15-213.md) — Competência para demitir servidores da Unimontes e delegação ao controlador-geral.
+- [Parecer nº 15.212](agemg-par-15-212.md) — Orientação jurídica em consultas do Itaú Unibanco à Secretaria da Fazenda.
+- [Parecer nº 15.211](agemg-par-15-211.md) — Remoção de procurador estadual para acompanhar cônjuge quando o casamento antecede o ingresso na carreira.
+- [Parecer nº 15.210](agemg-par-15-210.md) — Alcance de decisão judicial sobre mudança de lotação e função de servidor na comarca.
+- [Parecer nº 15.209](agemg-par-15-209.md) — Equiparação de diárias de viagem entre servidores de níveis distintos.
+- [Parecer nº 15.208](agemg-par-15-208.md) — Sindicância sobre nepotismo na seleção para cargos em comissão e funções de confiança.
+- [Parecer nº 15.207](agemg-par-15-207.md) — Operação de crédito com o BNDES para financiar infraestrutura rodoviária.
+- [Parecer nº 15.206](agemg-par-15-206.md) — Requisitos de participação e apuração de irregularidades no sorteio Torpedo Minas Legal.
+- [Parecer nº 15.205](agemg-par-15-205.md) — Requisitos etários e proporcionalidade dos limites de idade no concurso da Polícia Civil.
+- [Parecer nº 15.204](agemg-par-15-204.md) — Pedido judicial de identificação de manifestante perante a Ouvidoria-Geral para instruir inquérito.
+- [Parecer nº 15.203](agemg-par-15-203.md) — Alvará sanitário e exercício do poder de polícia estadual.
+- [Parecer nº 15.201](agemg-par-15-201.md) — Minuta de operação de crédito internacional com o Bird.
+- [Parecer nº 15.200](agemg-par-15-200.md) — Participação de servidores da Escola de Saúde Pública em credenciamento de docentes e tutores.
+- [Parecer nº 15.199](agemg-par-15-199.md) — Isenção de custos de reprodução de documentos públicos.
+- [Parecer nº 15.198](agemg-par-15-198.md) — Custos de cópias de documentos públicos sob a Lei de Acesso à Informação.
+- [Parecer nº 15.197](agemg-par-15-197.md) — Requisitos para absorção de unidades educacionais associadas à UEMG.
+- [Parecer nº 15.196](agemg-par-15-196.md) — Assunção estadual do pagamento de pensões de segurados facultativos da CBGC.
+- [Parecer nº 15.195](agemg-par-15-195.md) — Destinação da arrecadação de taxa e reposição florestal.
+- [Parecer nº 15.194](agemg-par-15-194.md) — Regulamentação do Fundo de Recuperação, Proteção e Desenvolvimento Sustentável das Bacias Hidrográficas.
+- [Parecer nº 15.193](agemg-par-15-193.md) — Compromisso de anuência corretiva na regulamentação da Agência Metropolitana do Vale do Aço.
+- [Parecer nº 15.192](agemg-par-15-192.md) — Licitação de consultoria internacional para o Promata II e subcontratação de empresa nacional.
+- [Parecer nº 15.191](agemg-par-15-191.md) — Concorrência para remoção, vistoria e guarda de veículos apreendidos.
+- [Parecer nº 15.190](agemg-par-15-190.md) — Progressão horizontal de servidor do Ipsemg efetivado mediante concurso.
+- [Parecer nº 15.189](agemg-par-15-189.md) — Composição dos proventos de aposentadoria de trabalhador de serventia extrajudicial.
+- [Parecer nº 15.188](agemg-par-15-188.md) — Delegação de competência para extinguir vínculo funcional e decidir pedido de revisão.
+- [Parecer nº 15.187](agemg-par-15-187.md) — Cessão de terras devolutas para rodovias e legitimidade para propor ação judicial.
+- [Parecer nº 15.186](agemg-par-15-186.md) — Minuta padrão de pregão eletrônico internacional para registro de preços de medicamentos importados.
+- [Parecer nº 15.185](agemg-par-15-185.md) — Remoção a pedido para acompanhar cônjuge.
+- [Parecer nº 15.184](agemg-par-15-184.md) — Operação de crédito de Minas Gerais com o BID por meio da Secretaria de Defesa Social.
+- [Parecer nº 15.183](agemg-par-15-183.md) — Patrocínio estadual, impessoalidade e procedimento análogo à licitação.
+- [Parecer nº 15.182](agemg-par-15-182.md) — Novo concurso para o mesmo cargo de agente penitenciário durante estágio probatório para mudança de lotação.
+- [Parecer nº 15.181](agemg-par-15-181.md) — Segurança jurídica e confiança legítima na análise da situação funcional de procurador estadual.
+- [Parecer nº 15.180](agemg-par-15-180.md) — Tomada de contas especial por irregularidades em convênio municipal e oferecimento de imóvel.
+- [Parecer nº 15.179](agemg-par-15-179.md) — Inexigibilidade de licitação para serviços técnicos especializados na Secretaria da Fazenda.
+- [Parecer nº 15.178](agemg-par-15-178.md) — Operação de crédito para infraestrutura de serviços básicos e reestruturação da dívida CRC-Cemig.
+- [Parecer nº 15.177](agemg-par-15-177.md) — Operação de crédito para reestruturar dívida CRC-Cemig no programa DPL-MG.
+- [Parecer nº 15.176](agemg-par-15-176.md) — Reestruturação da dívida CRC-Cemig com bancos privados internacionais.
+- [Parecer nº 15.175](agemg-par-15-175.md) — Autotutela administrativa do Detran diante de ações judiciais reiteradas.
+- [Parecer nº 15.174](agemg-par-15-174.md) — Ausência de retorno ao cargo em comissão celetista após licença médica do INSS.
+- [Parecer nº 15.173](agemg-par-15-173.md) — Competência para avaliar o desempenho de procurador designado para unidade jurídica de órgão ou entidade estadual.
+- [Parecer nº 15.172](agemg-par-15-172.md) — Dispensa de licitação em contratação envolvendo autarquia e fundação e análise de economicidade.
+- [Parecer nº 15.171](agemg-par-15-171.md) — Pedido de reconsideração e recurso contra multa ambiental sem efeito suspensivo.
+- [Parecer nº 15.170](agemg-par-15-170.md) — Reenquadramento na carreira de especialista em políticas e gestão de saúde conforme a escolaridade.
+- [Parecer nº 15.169](agemg-par-15-169.md) — Auxílio pecuniário de assistência social na Polícia Militar e classificação orçamentária.
+- [Parecer nº 15.168](agemg-par-15-168.md) — Licitação para manutenção preventiva e corretiva de elevadores da Polícia Civil.
+- [Parecer nº 15.167](agemg-par-15-167.md) — Operação de crédito com o BNDES para financiar projetos do Programa Integrado.
+- [Parecer nº 15.166](agemg-par-15-166.md) — Requisitos para remoção a pedido para acompanhar cônjuge.
+- [Parecer nº 15.165](agemg-par-15-165.md) — Notória especialização como requisito de contratação direta por inexigibilidade.
+- [Parecer nº 15.163](agemg-par-15-163.md) — Intimação pessoal ou por publicação oficial em processo administrativo ambiental.
+- [Parecer nº 15.162](agemg-par-15-162.md) — Credenciamento de professores por inexigibilidade de licitação.
+- [Parecer nº 15.161](agemg-par-15-161.md) — Remoção a pedido após investidura de cônjuge no magistério público federal.
+- [Parecer nº 15.160](agemg-par-15-160.md) — Prescrição após defesa intempestiva em processo de multa ambiental.
+- [Parecer nº 15.159](agemg-par-15-159.md) — Convênio para reabertura de hospital regional.
+- [Parecer nº 15.158](agemg-par-15-158.md) — Alteração da tabela de multas ambientais pelo Decreto nº 44.844/2008.
+- [Parecer nº 15.157](agemg-par-15-157.md) — Autorização precária de uso de espaço público na reforma do Mineirão.
+- [Parecer nº 15.156](agemg-par-15-156.md) — Estadualização de unidades educacionais associadas à UEMG.
+- [Parecer nº 15.155](agemg-par-15-155.md) — Antecipação de crédito de reposição florestal e requisitos de desapropriação.
+- [Parecer nº 15.154](agemg-par-15-154.md) — Conversão em dinheiro e parcelamento de obrigação de reposição florestal em termo de ajustamento.
+- [Parecer nº 15.153](agemg-par-15-153.md) — Contratação do Instituto de Geociências Aplicadas por dispensa de licitação.
+- [Parecer nº 15.152](agemg-par-15-152.md) — Cooperação entre Estado e municípios em segurança pública.
+- [Parecer nº 15.151](agemg-par-15-151.md) — Eficácia retroativa da designação do conselho curador da Hemominas.
+- [Parecer nº 15.150](agemg-par-15-150.md) — Ações executadas após o término de convênio entre Secretaria de Turismo e Sebrae.
+- [Parecer nº 15.149](agemg-par-15-149.md) — Direitos rescisórios de ocupantes de cargos em comissão sob regime celetista.
+- [Parecer nº 15.148](agemg-par-15-148.md) — Atribuição do defensor público-geral para notificar o governador.
+- [Parecer nº 15.147](agemg-par-15-147.md) — Cessão provisória à UEMG após afastamento para doutorado.
+- [Parecer nº 15.146](agemg-par-15-146.md) — Reequilíbrio econômico-financeiro da concessão do Mineirão.
+- [Parecer nº 15.145](agemg-par-15-145.md) — Interpretação do dever de defender réu pobre.
+
+## 2011
+
+- [Parecer nº 15.144](agemg-par-15-144.md) — Execução de termo de ajustamento de empresa mineradora.
+- [Parecer nº 15.143](agemg-par-15-143.md) — Vínculo de emprego e reajustes celetistas de dirigentes da Epamig.
+- [Parecer nº 15.142](agemg-par-15-142.md) — Prescrição da execução de multa ambiental e Súmula nº 467 do STJ.
+- [Parecer nº 15.141](agemg-par-15-141.md) — Critérios de incapacidade para auxílio-invalidez na Polícia Militar.
+- [Parecer nº 15.140](agemg-par-15-140.md) — Interveniência estadual em termo de ajustamento entre Ministério Público e Cutrale.
+- [Parecer nº 15.139](agemg-par-15-139.md) — Inexigibilidade para contratar serviços técnicos e artísticos de cenografia no Palácio da Liberdade.
+- [Parecer nº 15.138](agemg-par-15-138.md) — Retroatividade de norma mais benéfica em multa ambiental e aplicação de regra de transição.
+- [Parecer nº 15.137](agemg-par-15-137.md) — Indenização por patrocínio estadual ao centenário da Academia Mineira de Letras e vedação ao enriquecimento sem causa.
+- [Parecer nº 15.136](agemg-par-15-136.md) — Aditivo retroativo de prorrogação de convênio vencido com Belo Horizonte.
+- [Parecer nº 15.135](agemg-par-15-135.md) — Edital para consultoria, planejamento estratégico, assessoria de imprensa e relações públicas.
+- [Parecer nº 15.134](agemg-par-15-134.md) — Processamento e julgamento de autos de infração ambiental relativos a atividades agrossilvopastoris.
+- [Parecer nº 15.133](agemg-par-15-133.md) — Retenção de pagamento contratual por falta de comprovação de regularidade fiscal.
+- [Parecer nº 15.132](agemg-par-15-132.md) — Distrato de contrato administrativo diante de fatos supervenientes que afetam seu equilíbrio.
+- [Parecer nº 15.131](agemg-par-15-131.md) — Inclusão de cláusula ausente da minuta do edital depois do encerramento do pregão.
+- [Parecer nº 15.130](agemg-par-15-130.md) — Remoção de procuradora estadual para acompanhar cônjuge servidor federal.
+- [Parecer nº 15.129](agemg-par-15-129.md) — Cessão de uso de salas em prédios estaduais a entidades privadas e exigência de licitação.
+- [Parecer nº 15.128](agemg-par-15-128.md) — Extinção de execução fiscal de multa penal e cancelamento do débito após morte do executado.
+- [Parecer nº 15.127](agemg-par-15-127.md) — Limite temporal e redução de multa cominatória por descumprimento de obrigação de compensação ambiental.
+- [Parecer nº 15.126](agemg-par-15-126.md) — Retorno de serventuários extrajudiciais ao regime próprio de previdência.
+- [Parecer nº 15.125](agemg-par-15-125.md) — Aplicação de multa por inadimplemento de contrato administrativo sob normas federais e estaduais.
+- [Parecer nº 15.124](agemg-par-15-124.md) — Terceiro aditivo ao convênio para construção do Museu da Cachaça em Salinas.
+- [Parecer nº 15.123](agemg-par-15-123.md) — Indenização e retenção por benfeitorias necessárias na devolução de imóvel usado como posto fiscal.
+- [Parecer nº 15.122](agemg-par-15-122.md) — Registro de fianças bancárias, garantias contratuais e cobertura de seguros no Siafi-MG.
+- [Parecer nº 15.121](agemg-par-15-121.md) — Dispensa de licitação para contratar a Fumarc para concurso de procurador do Estado.
+- [Parecer nº 15.120](agemg-par-15-120.md) — Descumprimento de termo de compromisso de ex-aluno do curso de Administração Pública da Fundação João Pinheiro.
+- [Parecer nº 15.119](agemg-par-15-119.md) — Prescrição do pedido de revisão de aposentadoria para integralização dos proventos e inclusão da GEPI.
+- [Parecer nº 15.118](agemg-par-15-118.md) — Venda direta à Cemig de ações da Gasmig detidas pela MGI Participações.
+- [Parecer nº 15.117](agemg-par-15-117.md) — Prazo constitucional da licença-maternidade de servidora e prorrogação prevista em lei estadual.
+- [Parecer nº 15.116](agemg-par-15-116.md) — Regulamentação do Cartão Aliança pela Vida para atenção a usuários de álcool e outras drogas.
+- [Parecer nº 15.115](agemg-par-15-115.md) — Remoção de procurador estadual para acompanhar cônjuge.
+- [Parecer nº 15.114](agemg-par-15-114.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.113](agemg-par-15-113.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.112](agemg-par-15-112.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.111](agemg-par-15-111.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.110](agemg-par-15-110.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.109](agemg-par-15-109.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.108](agemg-par-15-108.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.107](agemg-par-15-107.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.106](agemg-par-15-106.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.105](agemg-par-15-105.md) — Aposentadoria em serventia extrajudicial, composição dos proventos e marco da Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.104](agemg-par-15-104.md) — Contagem recíproca e conversão de tempo especial por atividade insalubre anterior à Emenda Constitucional nº 20/1998.
+- [Parecer nº 15.103](agemg-par-15-103.md) — Descarte de extratos bancários da Minascaixa e prescrição de ações sobre expurgos inflacionários.
+- [Parecer nº 15.102](agemg-par-15-102.md) — Pedido de exoneração durante sindicância administrativa e alcance da restrição regulamentar.
+- [Parecer nº 15.101](agemg-par-15-101.md) — Multa mensal por descumprimento de termo de ajustamento para revegetar área de preservação permanente.
+- [Parecer nº 15.100](agemg-par-15-100.md) — Férias-prêmio e conversão em dinheiro na exoneração de comissionados de fundação estadual.
+- [Parecer nº 15.099](agemg-par-15-099.md) — Concessão de uso de muros de escolas estaduais para publicidade.
+- [Parecer nº 15.098](agemg-par-15-098.md) — Singularidade do objeto e notória especialização na contratação direta de serviços técnicos.
+- [Parecer nº 15.097](agemg-par-15-097.md) — Requisitos da contratação direta de serviços técnicos especializados.
+- [Parecer nº 15.096](agemg-par-15-096.md) — Reserva de vagas para contratação de sentenciados em contratos administrativos.
+- [Parecer nº 15.095](agemg-par-15-095.md) — Consulta da Fhemig sobre autorização para deixar de recorrer diante de jurisprudência contrária.
+- [Parecer nº 15.094](agemg-par-15-094.md) — Minuta de edital para contratação de serviços de publicidade.
+- [Parecer nº 15.093](agemg-par-15-093.md) — Inclusão de licença-saúde no cálculo do biênio de incentivo à docência.
+- [Parecer nº 15.092](agemg-par-15-092.md) — Remuneração de ouvidores e utilização de veículos oficiais de representação.
+- [Parecer nº 15.091](agemg-par-15-091.md) — Contagem de mandato sindical de policial civil para aposentadoria especial.
+- [Parecer nº 15.090](agemg-par-15-090.md) — Prazo para o exercício do controle administrativo pelo Tribunal de Contas da União.
+- [Parecer nº 15.089](agemg-par-15-089.md) — Convênio para repasse de recursos federais destinados a ações estaduais do Sindec.
+- [Parecer nº 15.088](agemg-par-15-088.md) — Procedimento contábil do Tesouro estadual e aplicação da Lei de Responsabilidade Fiscal.
+- [Parecer nº 15.087](agemg-par-15-087.md) — Ato de aposentadoria de conselheiro do Tribunal de Contas.
+- [Parecer nº 15.086](agemg-par-15-086.md) — Competência para inscrever em dívida ativa multa administrativa do Instituto Mineiro de Agropecuária.
+- [Parecer nº 15.085](agemg-par-15-085.md) — Comprovação do histórico funcional em pedido de reposicionamento de servidora da Jucemg.
+- [Parecer nº 15.084](agemg-par-15-084.md) — Repercussões de auditoria da Controladoria-Geral em proposta de termo de parceria com OSCIP.
+- [Parecer nº 15.083](agemg-par-15-083.md) — Acréscimo em convênio com Três Marias para reforma de centro de saúde.
+- [Parecer nº 15.082](agemg-par-15-082.md) — Requerimento da Fapemig e ratificação de itens de nota técnica da Controladoria-Geral.
+- [Parecer nº 15.081](agemg-par-15-081.md) — Comprovação de propriedade em programa de módulos sanitários para famílias de baixa renda.
+- [Parecer nº 15.080](agemg-par-15-080.md) — Prescrição de pedido de pensão por morte após cinco anos do falecimento.
+- [Parecer nº 15.078](agemg-par-15-078.md) — Aplicação da legislação de carreira ao professor de educação básica da Polícia Militar.
+- [Parecer nº 15.077](agemg-par-15-077.md) — Indenização pela constituição de área de preservação permanente no entorno de reservatório artificial.
+- [Parecer nº 15.076](agemg-par-15-076.md) — Decadência e duração razoável do processo administrativo de multa ambiental.
+- [Parecer nº 15.075](agemg-par-15-075.md) — Recurso ao governador sobre promoções de oficiais do Corpo de Bombeiros e supressão de instância.
+- [Parecer nº 15.074](agemg-par-15-074.md) — Decadência e remuneração indevida em pedido de apostilamento.
+- [Parecer nº 15.073](agemg-par-15-073.md) — Revisão de ato relativo a pensão acidentária e reconhecimento de união estável homoafetiva.
+- [Parecer normativo de 02/06/2011, nº 15.073 na listagem](../par-norm/agemg-par-norm-15-073.md) — Reconhecimento da união estável homoafetiva após a ADI nº 4.277.
+- [Parecer nº 15.072](agemg-par-15-072.md) — Seguro obrigatório DPVAT, natureza contratual e inexigibilidade de licitação.
+- [Parecer nº 15.071](agemg-par-15-071.md) — Competência federal e constitucionalidade da Resolução Conanda nº 137/2010.
+- [Parecer nº 15.070](agemg-par-15-070.md) — Possibilidade jurídica de cessão de contrato de concessão.
+- [Parecer nº 15.069](agemg-par-15-069.md) — Competência do Detran para vistoria e inspeção antes do registro e licenciamento de veículos.
+- [Parecer nº 15.068](agemg-par-15-068.md) — Delegação de competência a gerentes de contas na Subsecretaria de Comunicação Social.
+- [Parecer nº 15.067](agemg-par-15-067.md) — Contratação para produção nacional de tenofovir com transferência de tecnologia.
+- [Parecer nº 15.066](agemg-par-15-066.md) — Primeiro aditivo ao convênio para disponibilização de dados da Secretaria da Fazenda ao Tribunal de Contas.
+- [Parecer nº 15.065](agemg-par-15-065.md) — Recurso contra alteração de gabarito no concurso de agente de polícia e ações judiciais relacionadas.
+- [Parecer nº 15.064](agemg-par-15-064.md) — Cálculo da atualização monetária e dos juros em condenações judiciais contra a Fazenda Pública.
+
+## 2010
+
+- [Parecer nº 15.063](agemg-par-15-063.md) — Recurso contra inabilitação por falta de qualificação técnica apesar de proposta de menor preço.
+- [Parecer nº 15.062](agemg-par-15-062.md) — Alcance do termo inelegíveis e aplicação da Emenda Constitucional estadual nº 85/2010.
+- [Parecer nº 15.061](agemg-par-15-061.md) — Correção monetária e juros na devolução de recursos por irregularidades em despesas de convênio.
+- [Parecer nº 15.060](agemg-par-15-060.md) — Limite de reconduções no procedimento de seleção para cargos de ouvidor.
+- [Parecer nº 15.059](agemg-par-15-059.md) — Consulta do Itaú Unibanco sobre adesão a transação tributária proposta por Belo Horizonte.
+- [Parecer nº 15.058](agemg-par-15-058.md) — Procedimento administrativo para perda de mandato de conselheira por faltas no Conselho Estadual de Educação.
+- [Parecer nº 15.057](agemg-par-15-057.md) — Viabilidade de contratação da Andrade Gutierrez pela Cemig e suas controladas ou coligadas.
+- [Parecer nº 15.056](agemg-par-15-056.md) — Eliminação de documentos da Secretaria da Fazenda na pendência de pedidos de acesso ou preservação.
+- [Parecer nº 15.055](agemg-par-15-055.md) — Poder do Ministério Público Federal de intimar o comandante-geral do Corpo de Bombeiros em inquérito civil.
+- [Parecer nº 15.054](agemg-par-15-054.md) — Prescrição de indenização por desapropriação indireta após caducidade do decreto expropriatório.
+- [Parecer nº 15.053](agemg-par-15-053.md) — Integração dos comandos operacionais do Corpo de Bombeiros e alterações normativas necessárias.
+- [Parecer nº 15.052](agemg-par-15-052.md) — Efeitos de gratificação de comissionamento reconhecida judicialmente na conversão de férias-prêmio em dinheiro.
+- [Parecer nº 15.051](agemg-par-15-051.md) — Vedação de promoção de oficial bombeiro militar preso ou processado e presunção de inocência.
+- [Parecer nº 15.050](agemg-par-15-050.md) — Regime de direito privado na gestão de áreas comuns de condomínio com bem público.
+- [Parecer nº 15.049](agemg-par-15-049.md) — Condutas vedadas no segundo turno federal após encerramento das eleições estaduais de 2010.
+- [Parecer nº 15.048](agemg-par-15-048.md) — Revogação ou anulação de pregão eletrônico para cursos de informática diante de vícios no edital.
+- [Parecer nº 15.047](agemg-par-15-047.md) — Prescrição intercorrente, fundamentação e garantias processuais em processo de multa ambiental.
+- [Parecer nº 15.045](agemg-par-15-045.md) — Competência para julgar recurso administrativo em matéria ambiental.
+- [Parecer nº 15.044](agemg-par-15-044.md) — Compensação ambiental na licença corretiva e na revalidação de licença.
+- [Parecer nº 15.043](agemg-par-15-043.md) — Permanência de servidor da Escola de Saúde Pública de Minas Gerais no Espírito Santo em razão de contrato.
+- [Parecer nº 15.042](agemg-par-15-042.md) — Curso superior em Administração Pública da Fundação João Pinheiro e carreira de especialista em políticas públicas e gestão governamental.
+- [Parecer nº 15.041](agemg-par-15-041.md) — Seleção para cargos em comissão e funções de confiança e aplicação da Súmula Vinculante nº 13 sobre nepotismo.
+- [Parecer nº 15.040](agemg-par-15-040.md) — Prazo do estágio probatório e início da contagem para progressão funcional.
+- [Parecer nº 15.039](agemg-par-15-039.md) — Bolsa de pós-graduação em tecnologia da informação para auditor lotado na Imprensa Oficial.
+- [Parecer nº 15.038](agemg-par-15-038.md) — Licença-maternidade em caso de gestação por substituição.
+- [Parecer nº 15.037](agemg-par-15-037.md) — Preenchimento cumulativo dos requisitos para promoção de escrivão de polícia.
+- [Parecer nº 15.036](agemg-par-15-036.md) — Vale-transporte para agentes públicos contratados temporariamente.
+- [Parecer nº 15.035](agemg-par-15-035.md) — Transporte intermunicipal não habitual por táxi e fiscalização estadual.
+- [Parecer nº 15.034](agemg-par-15-034.md) — Isenção de contribuição sindical de assessor jurídico comissionado que exerce atividade privativa de advogado.
+- [Parecer nº 15.033](agemg-par-15-033.md) — Isenção de contribuição sindical de ocupante de cargo comissionado de assessor jurídico DAD 4.
+- [Parecer nº 15.032](agemg-par-15-032.md) — Revisão de aposentadoria e quinquênios de procurador por tempo de serviço contado em duplicidade.
+- [Parecer nº 15.031](agemg-par-15-031.md) — Acumulação de cargos e proventos estaduais e municipais e estabilização do ato de aposentadoria.
+- [Parecer nº 15.030](agemg-par-15-030.md) — Reserva de vaga a defensor público federal no Conselho Penitenciário de Minas Gerais.
+- [Parecer nº 15.029](agemg-par-15-029.md) — Efeitos de decisão transitada em julgado sobre ingresso no curso de formação de oficiais bombeiros militares.
+- [Parecer nº 15.028](agemg-par-15-028.md) — Reserva legal para requisitos pessoais de ingresso em cargos e carreiras públicas.
+- [Parecer nº 15.027](agemg-par-15-027.md) — Legitimidade para executar multas e débitos de ressarcimento imputados pelo Tribunal de Contas a agentes municipais.
+- [Parecer nº 15.026](agemg-par-15-026.md) — Segunda fase de operação de crédito com o BNDES para recuperação de estradas e infraestrutura rodoviária.
+- [Parecer nº 15.025](agemg-par-15-025.md) — Concorrência para concessão por PPP com julgamento pela menor contraprestação pública.
+- [Parecer nº 15.024](agemg-par-15-024.md) — Natureza jurídica do jeton pago a conselheiros do CAP e incidência tributária.
+- [Parecer nº 15.023](agemg-par-15-023.md) — Acumulação de cargo em comissão e contrato temporário privativos de profissional de saúde.
+- [Parecer nº 15.022](agemg-par-15-022.md) — Delegação para assinatura, aditamento e rescisão de contratos e convênios na Secretaria da Fazenda.
+- [Parecer nº 15.021](agemg-par-15-021.md) — Acumulação de cargo de professor com cargo administrativo.
+- [Parecer nº 15.020](agemg-par-15-020.md) — Financiamento de projetos do Plano Mineiro de Desenvolvimento Integrado pelo programa emergencial do BNDES.
+- [Parecer nº 15.019](agemg-par-15-019.md) — Execução do programa de ampliação do sistema Apac durante as eleições de 2010.
+- [Parecer nº 15.018](agemg-par-15-018.md) — Abono de permanência e contagem em dobro ou conversão de férias-prêmio.
+- [Parecer nº 15.017](agemg-par-15-017.md) — Minuta de acordo judicial entre a Ruralminas e Limeira do Oeste.
+- [Parecer nº 15.016](agemg-par-15-016.md) — Gradação de impactos e fixação da compensação ambiental.
+- [Parecer nº 15.015](agemg-par-15-015.md) — Suspensão de atividades sem licença pela Polícia Militar Ambiental.
+- [Parecer nº 15.014](agemg-par-15-014.md) — Competência para arrecadar taxas de coleta de lixo e limpeza pública de Barbacena.
+- [Parecer nº 15.013](agemg-par-15-013.md) — Prescrição do ressarcimento ao erário por ato ilícito de agente público.
+- [Parecer nº 15.012](agemg-par-15-012.md) — Revisão de preço e reequilíbrio de contrato de informática para aquisição de equipamento.
+- [Parecer nº 15.011](agemg-par-15-011.md) — Prova alternativa de propriedade em convênio para obras e benfeitorias.
+- [Parecer nº 15.010](agemg-par-15-010.md) — Afastamento de servidora para exercer mandato de dirigente de associação de fiscais.
+- [Parecer nº 15.009](agemg-par-15-009.md) — Reconhecimento de especialização ou MBA no exterior para promoção por escolaridade.
+- [Parecer nº 15.008](agemg-par-15-008.md) — Contagem recíproca de tempo de aluno-aprendiz na Febem ou no Senai.
+- [Parecer nº 15.007](agemg-par-15-007.md) — Redução da jornada de servidor para acompanhar dependente com deficiência.
+- [Parecer nº 15.006](agemg-par-15-006.md) — Quórum para eleição da mesa diretora do Conselho Estadual dos Direitos da Criança e do Adolescente.
+- [Parecer nº 15.005](agemg-par-15-005.md) — Diferença remuneratória e incorporação de verba de representação de ex-procurador estadual.
+- [Parecer nº 15.004](agemg-par-15-004.md) — Operação de crédito do Programa Emergencial de Financiamento aos Estados e ao Distrito Federal.
+- [Parecer nº 15.003](agemg-par-15-003.md) — Extinção do Conselho de Participação e Integração da Comunidade Negra e política estadual de igualdade racial.
+- [Parecer nº 15.002](agemg-par-15-002.md) — Minuta de acordo judicial sobre dívida não tributária do Estado.
+- [Parecer nº 15.001](agemg-par-15-001.md) — Natureza tributária das contribuições ao Fundo de Previdência Supletiva do Ipsemg e devolução de valores indevidos.
+- [Parecer nº 15.000](agemg-par-15-000.md) — Vedações eleitorais ao repasse estadual de bens, valores e serviços a municípios e entidades sem fins lucrativos.
+- [Parecer nº 14.999](agemg-par-14-999.md) — Segunda fase de operação de crédito com o BNDES para recuperação de estradas e infraestrutura rodoviária.
+- [Parecer nº 14.998](agemg-par-14-998.md) — Prazo recursal e prescrição em pedido de diferenças remuneratórias perante o Conselho de Administração de Pessoal.
+- [Parecer nº 14.997](agemg-par-14-997.md) — Alteração bilateral de obrigações da concessionária na PPP para construção e administração de complexo penal.
+- [Parecer nº 14.996](agemg-par-14-996.md) — Validade formal de operação de crédito para modernização da gestão fiscal estadual.
+- [Parecer nº 14.995](agemg-par-14-995.md) — Exame jurídico-formal de operação de crédito para fortalecimento institucional da gestão fiscal.
+- [Parecer nº 14.994](agemg-par-14-994.md) — Admissibilidade de pedido de revisão de suspensão em processo disciplinar.
+- [Parecer nº 14.993](agemg-par-14-993.md) — Aposentadoria de oficial designada de registro civil com tempo de serviço anterior à Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.992](agemg-par-14-992.md) — Nomeação judicial de policiais militares como peritos do juízo em demandas contra o Estado.
+- [Parecer nº 14.991](agemg-par-14-991.md) — Regulamentação da atividade de despachante documentalista e liberdade profissional.
+- [Parecer nº 14.990](agemg-par-14-990.md) — Contraditório e ampla defesa na revisão administrativa de aposentadoria.
+
+## 2009
+
+- [Parecer nº 14.989](agemg-par-14-989.md) — Contratação direta de instituição financeira oficial por dispensa de licitação.
+- [Parecer nº 14.988](agemg-par-14-988.md) — Férias proporcionais de servidores designados da Secretaria de Educação.
+- [Parecer nº 14.987](agemg-par-14-987.md) — Minutas de operação de crédito para a segunda fase do programa Proacesso.
+- [Parecer nº 14.986](agemg-par-14-986.md) — Minuta de acordo judicial entre a Ruralminas e Coração de Jesus.
+- [Parecer nº 14.985](agemg-par-14-985.md) — Minuta de acordo judicial entre a Ruralminas e São José da Safira.
+- [Parecer nº 14.984](agemg-par-14-984.md) — Minuta de acordo judicial entre a Ruralminas e Santa Rosa da Serra.
+- [Parecer nº 14.983](agemg-par-14-983.md) — Minuta de acordo judicial entre a Ruralminas e Carmo da Mata.
+- [Parecer nº 14.982](agemg-par-14-982.md) — Ampla defesa em revisão disciplinar e efeitos de absolvição criminal fundada em prescrição.
+- [Parecer nº 14.981](agemg-par-14-981.md) — Financiamento do Estado de Minas Gerais pelo Banco do Brasil.
+- [Parecer nº 14.980](agemg-par-14-980.md) — Incidente de sanidade mental em processo disciplinar de policial civil e aposentadoria por invalidez.
+- [Parecer nº 14.979](agemg-par-14-979.md) — Exame jurídico-formal de contrato de financiamento com o Banco do Brasil.
+- [Parecer nº 14.978](agemg-par-14-978.md) — Avaliação individual de desempenho e desenvolvimento na carreira da advocacia pública estadual.
+- [Parecer nº 14.977](agemg-par-14-977.md) — Aditamento e repactuação de contrato de serviços continuados.
+- [Parecer nº 14.976](agemg-par-14-976.md) — Empréstimo do BID para o programa de consolidação das cadeias produtivas.
+- [Parecer nº 14.975](agemg-par-14-975.md) — Progressão na Imprensa Oficial reconhecida judicialmente e reestruturação de carreira.
+- [Parecer nº 14.974](agemg-par-14-974.md) — Remoção de procuradora estadual para acompanhar cônjuge.
+- [Parecer nº 14.973](agemg-par-14-973.md) — Minutas de operação de crédito com o BID para eletrificação rural no Pronoroeste.
+- [Parecer nº 14.972](agemg-par-14-972.md) — Aquisição de mobiliário especial para servidores em tratamento de saúde.
+- [Parecer nº 14.971](agemg-par-14-971.md) — Minuta de acordo judicial entre a Ruralminas e a associação de municípios do Vale do Rio Grande.
+- [Parecer nº 14.970](agemg-par-14-970.md) — Minuta de acordo judicial entre a Ruralminas e Cambuquira.
+- [Parecer nº 14.969](agemg-par-14-969.md) — Operação de crédito com o BID para modernização da gestão fiscal estadual.
+- [Parecer nº 14.968](agemg-par-14-968.md) — Natureza da contribuição previdenciária em convênio entre Ipsemg e município.
+- [Parecer nº 14.967](agemg-par-14-967.md) — Repartição de competências federativas e limites do poder regulamentar do Conama.
+- [Parecer nº 14.965](agemg-par-14-965.md) — Reembolso pelo Ipsemg de despesas médicas realizadas fora do Estado.
+- [Parecer nº 14.964](agemg-par-14-964.md) — Minuta de acordo judicial entre Minas Gerais e Laticínios Brasília.
+- [Parecer nº 14.963](agemg-par-14-963.md) — Vigência do art. 27 da Lei nº 8.987/1995 sobre transferência de concessão.
+- [Parecer nº 14.962](agemg-par-14-962.md) — Cessão gratuita de veículo a município para uso pelo conselho tutelar sem certidão negativa do INSS.
+- [Parecer nº 14.961](agemg-par-14-961.md) — Atualização monetária e juros em condenações contra a Fazenda Pública após a Lei nº 11.960/2009.
+- [Parecer nº 14.960](agemg-par-14-960.md) — Incorporação e extinção da verba de representação e aplicação aos procuradores-consultores.
+- [Parecer nº 14.959](agemg-par-14-959.md) — Acordo judicial entre Ruralminas e Januária.
+- [Parecer nº 14.958](agemg-par-14-958.md) — Acordo judicial entre Ruralminas e Itaipé.
+- [Parecer nº 14.957](agemg-par-14-957.md) — Financiamento do programa Minas Comunica pelo Fundomic.
+- [Parecer nº 14.956](agemg-par-14-956.md) — Prazo prescricional para cobrança de multa de trânsito.
+- [Parecer nº 14.955](agemg-par-14-955.md) — Acordo judicial entre Ruralminas e Nova Serrana.
+- [Parecer nº 14.954](agemg-par-14-954.md) — Acordo judicial entre Ruralminas e Icaraí de Minas.
+- [Parecer nº 14.953](agemg-par-14-953.md) — Acordo judicial entre Ruralminas e Córrego Danta.
+- [Parecer nº 14.952](agemg-par-14-952.md) — Prestação de contas de convênio entre IEF e Unimontes.
+- [Parecer nº 14.951](agemg-par-14-951.md) — Remoção de procurador estadual após casamento realizado depois do ingresso na carreira.
+- [Parecer nº 14.950](agemg-par-14-950.md) — Prescrição disciplinar por abandono de cargo.
+- [Parecer nº 14.949](agemg-par-14-949.md) — Fiscalização de prevenção contra incêndios em penitenciárias e competência sancionatória.
+- [Parecer nº 14.948](agemg-par-14-948.md) — Acordo judicial entre Ruralminas e Catuji.
+- [Parecer nº 14.947](agemg-par-14-947.md) — Acordo judicial entre Ruralminas e Morro do Pilar.
+- [Parecer nº 14.946](agemg-par-14-946.md) — Prorrogação judicial da licença-maternidade e sobreposição com férias regulamentares.
+- [Parecer nº 14.945](agemg-par-14-945.md) — Acordo judicial entre Ruralminas e São Lourenço.
+- [Parecer nº 14.944](agemg-par-14-944.md) — Acordo judicial entre Ruralminas e Itamarandiba.
+- [Parecer nº 14.943](agemg-par-14-943.md) — Minuta de alteração do Decreto Estadual nº 44.917/2008.
+- [Parecer nº 14.942](agemg-par-14-942.md) — Isenção de averbações em contratos do Sistema Financeiro da Habitação de interesse estadual.
+- [Parecer nº 14.941](agemg-par-14-941.md) — Atualização monetária e juros em condenações judiciais contra a Fazenda Pública após a Lei nº 11.960/2009.
+- [Parecer nº 14.940](agemg-par-14-940.md) — Pagamento direto ou por precatório de parcelas reconhecidas a servidor em mandado de segurança.
+- [Parecer nº 14.939](agemg-par-14-939.md) — Minuta de licitação internacional para concessão da implantação e operação de jogos em tempo real.
+- [Parecer nº 14.938](agemg-par-14-938.md) — Regime previdenciário e aposentadoria de serventuários extrajudiciais após a reforma previdenciária.
+- [Parecer nº 14.937](agemg-par-14-937.md) — Planejamento de obras de reforma e caracterização de emergência para dispensa de licitação.
+- [Parecer nº 14.936](agemg-par-14-936.md) — Alíquota previdenciária aplicável a militares ativos, inativos e pensionistas.
+- [Parecer nº 14.935](agemg-par-14-935.md) — Reversão ao patrimônio estadual de imóvel doado para municipalização do ensino após cessar a finalidade.
+- [Parecer nº 14.934](agemg-par-14-934.md) — Minutas de acordo de cooperação técnica com o Serviço Voluntário de Assistência Social.
+- [Parecer nº 14.933](agemg-par-14-933.md) — Aposentadoria de escrevente substituta com tempo de serviço anterior à Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.932](agemg-par-14-932.md) — Prescrição de pensão vinculada ao extinto Fundo de Beneficência da Imprensa Oficial.
+- [Parecer nº 14.931](agemg-par-14-931.md) — Minuta de acordo judicial para execução de multa aplicada pelo Tribunal de Contas de Minas Gerais.
+- [Parecer nº 14.930](agemg-par-14-930.md) — Extinção de débito por adjudicação do bem dado em garantia em execução hipotecária.
+- [Parecer nº 14.929](agemg-par-14-929.md) — Enquadramento previdenciário de oficiala designada de serventia extrajudicial após a Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.928](agemg-par-14-928.md) — Doação de ambulâncias e outros bens do SUS a municípios e entidades inadimplentes.
+- [Parecer nº 14.927](agemg-par-14-927.md) — Minuta de deliberação do Copam sobre valoração de impactos e compensação ambiental.
+- [Parecer nº 14.926](agemg-par-14-926.md) — Limites a emenda parlamentar em projeto de iniciativa privativa e inconstitucionalidade formal.
+- [Parecer nº 14.925](agemg-par-14-925.md) — Ratificação de nomeações na pendência de mandados de segurança.
+- [Parecer nº 14.924](agemg-par-14-924.md) — Requisito temporal para aposentadoria de oficial de serventia extrajudicial sob as regras anteriores à Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.923](agemg-par-14-923.md) — Averbação de período como bolsista de mestrado para aposentadoria.
+- [Parecer nº 14.922](agemg-par-14-922.md) — Minuta de termo de cooperação técnica e recomendações de retificação. A listagem exibe nº 14.992.
+- [Parecer nº 14.921](agemg-par-14-921.md) — Alteração de objeto contratual após constatação de sua imprestabilidade.
+- [Parecer nº 14.920](agemg-par-14-920.md) — Cessão de empregado de sociedade de economia mista a autarquia e ressarcimento da remuneração.
+- [Parecer nº 14.919](agemg-par-14-919.md) — Vínculo entre a titulação e as atribuições do cargo para promoção por escolaridade adicional.
+- [Parecer nº 14.918](agemg-par-14-918.md) — Autonomia federativa e aplicação de regulamento estadual.
+- [Parecer nº 14.917](agemg-par-14-917.md) — Recepção constitucional das regras estaduais sobre afastamento da docência.
+- [Parecer nº 14.916](agemg-par-14-916.md) — Contagem de tempo para promoção de policial revertido de aposentadoria por invalidez.
+- [Parecer nº 14.915](agemg-par-14-915.md) — Autorização de acordo judicial sob o Decreto nº 43.814/2004.
+- [Parecer nº 14.914](agemg-par-14-914.md) — Revisão de parecer após o julgamento da ADI 3.772 pelo STF.
+- [Parecer nº 14.913](agemg-par-14-913.md) — Minuta de acordo de cooperação entre Minas Gerais e o Ministério das Comunicações.
+- [Parecer nº 14.912](agemg-par-14-912.md) — Contratação direta de locação de imóveis para unidades do Ipsemg.
+- [Parecer nº 14.911](agemg-par-14-911.md) — Primeiro aditivo e alteração de prazo em termo de compromisso do Programa Luz para Todos.
+- [Parecer nº 14.910](agemg-par-14-910.md) — Decadência e restituição de valores em aposentadoria ou pensão concedida indevidamente.
+- [Parecer nº 14.909](agemg-par-14-909.md) — Eficácia retroativa de nova opção remuneratória de servidor efetivo em cargo em comissão.
+- [Parecer nº 14.908](agemg-par-14-908.md) — Representação de empresa na Concorrência Pública nº 01/2008 da Secretaria de Defesa Social.
+- [Parecer nº 14.907](agemg-par-14-907.md) — Minutas de acordo judicial para execução de multa do Tribunal de Contas.
+- [Parecer nº 14.907-A](agemg-par-14-907-a.md) — Compulsoriedade da contribuição de servidores estaduais para assistência à saúde.
+- [Parecer nº 14.906](agemg-par-14-906.md) — Demissão de servidor em cumprimento de sentença penal condenatória e recursos de segunda instância.
+- [Parecer nº 14.905](agemg-par-14-905.md) — Escolaridade exigida para ingresso no curso de formação de soldados da Polícia Militar.
+- [Parecer nº 14.904](agemg-par-14-904.md) — Contagem recíproca de tempo extraestatal para quinquênios e trintenário.
+- [Parecer nº 14.903](agemg-par-14-903.md) — Minuta de resolução sobre transações com partes relacionadas no BDMG.
+- [Parecer nº 14.902](agemg-par-14-902.md) — Pedido de pensão acidentária por morte de militar no trajeto ao trabalho.
+- [Parecer nº 14.901](agemg-par-14-901.md) — Exame de minuta de acordo de cooperação.
+- [Parecer nº 14.900](agemg-par-14-900.md) — Acerto da gratificação especial de 160% para servidores do DER e isonomia.
+- [Parecer nº 14.899](agemg-par-14-899.md) — Repartição de competências legislativas ambientais e posição dos municípios.
+- [Parecer nº 14.898](agemg-par-14-898.md) — Horário especial de trabalho para servidora estadual estudante e revisão de parecer anterior.
+- [Parecer nº 14.897](agemg-par-14-897.md) — Apuração de infração ambiental e cobrança de multa no exercício do poder de polícia.
+- [Parecer nº 14.896](agemg-par-14-896.md) — Base de cálculo de quinquênios adquiridos antes da Emenda Constitucional nº 19/1998.
+- [Parecer nº 14.895](agemg-par-14-895.md) — Questionamento da contratada sobre obras de urbanização da Avenida Cristiano Machado na Linha Verde.
+- [Parecer nº 14.894](agemg-par-14-894.md) — Convalidação e decadência na efetivação de servidora por ato com vício de competência.
+- [Parecer nº 14.893](agemg-par-14-893.md) — Acordo judicial para execução de multa aplicada pelo Tribunal de Contas.
+- [Parecer nº 14.892](agemg-par-14-892.md) — Execução de multa do Tribunal de Contas por acordo judicial.
+- [Parecer nº 14.891](agemg-par-14-891.md) — Minuta de cooperação técnica entre o Ministério da Ciência e Tecnologia e a UEMG.
+- [Parecer Normativo nº 14.890](../par-norm/agemg-par-norm-14-890.md) — Imunidade na importação de equipamentos médicos pelo Ipsemg e pelo IPSM.
+- [Parecer nº 14.890](agemg-par-14-890.md) — Minutas de operação de crédito com o BID para consolidação das cadeias produtivas.
+- [Parecer nº 14.889](agemg-par-14-889.md) — Acréscimo quantitativo em contrato de construção de presídio por empreitada a preços unitários.
+- [Parecer nº 14.888](agemg-par-14-888.md) — Efeitos remuneratórios da ocupação de função gratificada após decisão sobre vantagem pessoal.
+
+## 2008
+
+- [Parecer nº 14.887](agemg-par-14-887.md) — Operação de crédito para universalização de telecomunicações no programa Minas Comunica.
+- [Parecer nº 14.886](agemg-par-14-886.md) — Registro de aposentadoria pelo Tribunal de Contas, decadência e garantias processuais.
+- [Parecer nº 14.885](agemg-par-14-885.md) — Aposentadoria por invalidez de notários e registradores e ausência de cargo efetivo.
+- [Parecer nº 14.884](agemg-par-14-884.md) — Revisão de demissão disciplinar e requisito de fato novo.
+- [Parecer nº 14.883](agemg-par-14-883.md) — Impedimento do art. 9º, III, da Lei nº 8.666/1993 em contratação direta.
+- [Parecer nº 14.882](agemg-par-14-882.md) — Terceiro aditivo a contrato de confissão e composição de dívidas.
+- [Parecer nº 14.881](agemg-par-14-881.md) — Vigência da indenização securitária do pessoal policial e carcerário.
+- [Parecer nº 14.880](agemg-par-14-880.md) — Efetivação de substituto de tabelião de protesto após vacância na vigência da Constituição de 1988.
+- [Parecer nº 14.878](agemg-par-14-878.md) — Adicional de desempenho de policial militar da reserva remunerada que retorna à ativa.
+- [Parecer nº 14.877](agemg-par-14-877.md) — Ligação predial à rede pública de água sob as diretrizes nacionais de saneamento.
+- [Parecer nº 14.876](agemg-par-14-876.md) — Indenização por benfeitorias e plantações na ocupação precária de imóvel público.
+- [Parecer nº 14.875](agemg-par-14-875.md) — Alegação de discriminação em demissões de empregados da Cohab discutida em ação coletiva.
+- [Parecer nº 14.874](agemg-par-14-874.md) — Certificado de gestão de qualidade em editais do Programa Mineiro da Qualidade e Produtividade no Habitat.
+- [Parecer nº 14.873](agemg-par-14-873.md) — Coisa julgada e inclusão de gratificação especial nos proventos de aposentadoria.
+- [Parecer nº 14.871](agemg-par-14-871.md) — Interpretação de cláusula do contrato estadual de pagamento da folha com o Banco do Brasil.
+- [Parecer nº 14.870](agemg-par-14-870.md) — Subsídio e vantagens pessoais de procuradores estaduais inativos.
+- [Parecer Normativo nº 14.869](../par-norm/agemg-par-norm-14-869.md) — Interpretação das regras de promoção nas carreiras militares.
+- [Parecer nº 14.868](agemg-par-14-868.md) — Concessão remunerada de uso de imóvel público a ente da administração e exigibilidade de licitação.
+- [Parecer nº 14.867](agemg-par-14-867.md) — Promoção por antiguidade de procurador estadual aposentado.
+- [Parecer nº 14.866](agemg-par-14-866.md) — Horário especial de trabalho para servidora estadual estudante.
+- [Parecer nº 14.865](agemg-par-14-865.md) — Pedido de reconsideração em processo disciplinar.
+- [Parecer nº 14.864](agemg-par-14-864.md) — Revisão de demissão por abandono de cargo.
+- [Parecer nº 14.863](agemg-par-14-863.md) — Pagamento de diárias de viagem a servidores estaduais.
+- [Parecer nº 14.862](agemg-par-14-862.md) — Recurso hierárquico contra repreensão e pedido de reconsideração pendente.
+- [Parecer nº 14.861](agemg-par-14-861.md) — Reembolso de transporte aéreo especial diante de grave risco à saúde.
+- [Parecer nº 14.860](agemg-par-14-860.md) — Revisão administrativa como requisito para pedido de reintegração de agente da Polícia Civil.
+- [Parecer nº 14.859](agemg-par-14-859.md) — Edital de concessão administrativa para construção e gestão de complexo penal.
+- [Parecer nº 14.858](agemg-par-14-858.md) — Inscrição de municípios no Siafi-MG por dívida com sociedade de economia mista.
+- [Parecer nº 14.857](agemg-par-14-857.md) — Vinculação de receitas, cessão de créditos e assunção de dívida em aditivo ao contrato com a União.
+- [Parecer nº 14.856](agemg-par-14-856.md) — Tempestividade de representação de major reformado da Polícia Militar.
+- [Parecer nº 14.855](agemg-par-14-855.md) — Operação de crédito para universalização de telecomunicações no programa Minas Comunica.
+- [Parecer nº 14.854](agemg-par-14-854.md) — Dupla promoção de delegado à classe superior e aposentadoria.
+- [Parecer nº 14.853 de 2005](agemg-par-14-853-2005.md) — Autonomia deliberativa do Copam no licenciamento ambiental da usina hidrelétrica de Irapé.
+- [Parecer nº 14.853](agemg-par-14-853.md) — Legislação aplicável à substituição de servidores titulares da Jucemg.
+- [Parecer nº 14.852](agemg-par-14-852.md) — Averbação e recomposição da reserva legal florestal.
+- [Parecer nº 14.851](agemg-par-14-851.md) — Pedido de nulidade de opção de remanejamento de servidor do Idene para quadro da Seplag.
+- [Parecer nº 14.850](agemg-par-14-850.md) — Revisão de processo por abandono de cargo e nulidade da citação.
+- [Parecer nº 14.849](agemg-par-14-849.md) — Revisão de demissão por abandono de cargo e intenção de abandonar.
+- [Parecer nº 14.848](agemg-par-14-848.md) — Admissibilidade de pedido de revisão de processo disciplinar.
+- [Parecer nº 14.847](agemg-par-14-847.md) — Aplicação financeira e devolução de saldo remanescente ao Iphan na rescisão de convênio.
+- [Parecer nº 14.846](agemg-par-14-846.md) — Termo de parceria entre o poder público e entidade qualificada como OSCIP.
+- [Parecer nº 14.845](agemg-par-14-845.md) — Nulidades alegadas em pedido de reconsideração e recurso hierárquico disciplinar.
+- [Parecer nº 14.844](agemg-par-14-844.md) — Descarte de processos do Conselho de Administração de Pessoal e tabela de temporalidade.
+- [Parecer nº 14.843](agemg-par-14-843.md) — Sujeição de caixas escolares de direito privado a licitação pública.
+- [Parecer nº 14.842](agemg-par-14-842.md) — Caracterização da emergência e formalidades para dispensa de licitação.
+- [Parecer nº 14.841](agemg-par-14-841.md) — Competência estadual para anuência prévia a loteamentos e desmembramentos urbanos.
+- [Parecer nº 14.840](agemg-par-14-840.md) — Natureza previdenciária e recepção constitucional de pensão de viúva de ex-deputado estadual.
+- [Parecer nº 14.839](agemg-par-14-839.md) — Coisa julgada judicial sobre exclusão disciplinar de militar estadual.
+- [Parecer nº 14.838](agemg-par-14-838.md) — Coisa julgada administrativa em pedido de invalidação de ato que tornou nomeação sem efeito.
+- [Parecer nº 14.837](agemg-par-14-837.md) — Nulidades em processo por abandono de função pública e revisão da dispensa.
+- [Parecer nº 14.836](agemg-par-14-836.md) — Admissibilidade de pedido de revisão da demissão disciplinar de escrivão de polícia.
+- [Parecer nº 14.835](agemg-par-14-835.md) — Pedido de primeira designação de policial civil para município de residência do cônjuge.
+- [Parecer nº 14.834](agemg-par-14-834.md) — Requisitos para remoção de procuradora estadual para acompanhar cônjuge.
+- [Parecer nº 14.833](agemg-par-14-833.md) — Processo disciplinar de servidores em cargo em comissão.
+- [Parecer nº 14.832](agemg-par-14-832.md) — Anistia em casos de infrações qualificadas à legislação tributária.
+- [Parecer nº 14.831](agemg-par-14-831.md) — Aposentadoria de notários e registradores pelo Tesouro estadual e ausência de cargo efetivo.
+- [Parecer nº 14.830](agemg-par-14-830.md) — Requisitos de admissibilidade de revisão disciplinar.
+- [Parecer nº 14.829](agemg-par-14-829.md) — Recurso hierárquico e alegações de nulidade diante de pedido de reconsideração pendente.
+- [Parecer nº 14.828](agemg-par-14-828.md) — Base de cálculo de férias-prêmio convertidas em dinheiro.
+- [Parecer nº 14.827](agemg-par-14-827.md) — Transferência voluntária de recursos e distribuição gratuita de bens em eleições municipais.
+- [Parecer nº 14.826](agemg-par-14-826.md) — Cabimento de revisão administrativa de demissão a bem do serviço público.
+- [Parecer nº 14.825](agemg-par-14-825.md) — Pedido de revisão de demissão a bem do serviço público em processo disciplinar.
+- [Parecer nº 14.824](agemg-par-14-824.md) — Descontos por retenção em proventos e princípio da isonomia.
+- [Parecer nº 14.823](agemg-par-14-823.md) — Convênio e termo de parceria para construção de abatedouro municipal em Medina.
+- [Parecer nº 14.822](agemg-par-14-822.md) — Extinção da Gratificação Especial S, incorporação e preservação do valor global dos proventos.
+- [Parecer nº 14.821](agemg-par-14-821.md) — Retenção de pagamento contratual por falta de regularidade perante o INSS.
+- [Parecer nº 14.820](agemg-par-14-820.md) — Período de férias de analista educacional em função de inspetor escolar.
+- [Parecer nº 14.819](agemg-par-14-819.md) — Licença remunerada de procurador estadual para mestrado na Universidade de Chicago.
+
+## 2007
+
+- [Parecer nº 14.818](agemg-par-14-818.md) — Acumulação de cargo municipal de professor com cargo de técnico operacional de saúde na Fhemig.
+- [Parecer nº 14.817](agemg-par-14-817.md) — Inclusão de menor sob guarda judicial entre dependentes para pensão por morte.
+- [Parecer nº 14.816](agemg-par-14-816.md) — Aplicação das regras penais de participação a infrações administrativo-disciplinares.
+- [Parecer nº 14.815](agemg-par-14-815.md) — Transferências constitucionais de ICMS e multa de revalidação.
+- [Parecer nº 14.814](agemg-par-14-814.md) — Comprovação de dependência econômica para benefício previdenciário do Ipsem.
+- [Parecer nº 14.813](agemg-par-14-813.md) — Remoção de procurador estadual para acompanhar cônjuge.
+- [Parecer nº 14.812](agemg-par-14-812.md) — Aposentadoria de notários e registradores pelo Tesouro estadual e exigência de cargo efetivo.
+- [Parecer nº 14.811](agemg-par-14-811.md) — Interpretação dos arts. 136 e 204 do Estatuto do Pessoal da Polícia Militar.
+- [Parecer nº 14.810](agemg-par-14-810.md) — Quinquênio de magistério pleiteado por militar com base no ADCT estadual.
+- [Parecer nº 14.809](agemg-par-14-809.md) — Proteção e possível aquisição estadual de imagens sacras atribuídas a Aleijadinho.
+- [Parecer nº 14.808](agemg-par-14-808.md) — Compatibilidade de resolução do Conama e legislação estadual com o Código Florestal.
+- [Parecer nº 14.807](agemg-par-14-807.md) — Contratação de instituição financeira oficial por dispensa de licitação.
+- [Parecer nº 14.806](agemg-par-14-806.md) — Alcance da reforma do Judiciário sobre os atos disciplinares militares.
+- [Parecer nº 14.805](agemg-par-14-805.md) — Revisão e prorrogação de contrato estadual com o Banco Itaú.
+- [Parecer nº 14.804](agemg-par-14-804.md) — Efeitos da suspensão preventiva de servidor sobre nomeação em novo cargo por concurso.
+- [Parecer nº 14.803](agemg-par-14-803.md) — Discricionariedade na decisão administrativo-disciplinar e deveres profissionais do servidor.
+- [Parecer nº 14.802](agemg-par-14-802.md) — Requisito de dois anos de exercício no mesmo grau para progressão na carreira.
+- [Parecer nº 14.801](agemg-par-14-801.md) — Inclusão de filha inválida como beneficiária de pensão da Caixa Beneficente da Guarda Civil.
+- [Parecer nº 14.800](agemg-par-14-800.md) — Meios de prova para avaliação de servidor em estágio probatório.
+- [Parecer nº 14.799](agemg-par-14-799.md) — Infrações disciplinares no exercício de função pública em cartório de registro civil.
+- [Parecer nº 14.798](agemg-par-14-798.md) — Acumulação tríplice de vínculos públicos e efeitos da Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.797](agemg-par-14-797.md) — Poder de reconsideração implícito na competência administrativa delegada.
+- [Parecer nº 14.796](agemg-par-14-796.md) — Prescrição de infração disciplinar permanente e admissibilidade da revisão.
+- [Parecer nº 14.795](agemg-par-14-795.md) — Opção de advogado autárquico pela jornada semanal de 40 horas.
+- [Parecer nº 14.794](agemg-par-14-794.md) — Acumulação de vencimentos de função pública civil e proventos de militar da reserva.
+- [Parecer nº 14.793](agemg-par-14-793.md) — Requisitos para inclusão de dependente em benefício previdenciário.
+- [Parecer nº 14.792](agemg-par-14-792.md) — Promoção de servidor durante afastamento preliminar à aposentadoria por invalidez.
+- [Parecer Normativo nº 14.791](../par-norm/agemg-par-norm-14-791.md) — Limites da imunidade tributária recíproca.
+- [Parecer nº 14.790](agemg-par-14-790.md) — Revisão de demissão por abandono após indeferimento de licença para interesse particular.
+- [Parecer nº 14.789](agemg-par-14-789.md) — Efeitos da Súmula Vinculante nº 2 sobre o funcionamento da Loteria estadual.
+- [Parecer nº 14.788](agemg-par-14-788.md) — Recurso ao governador contra deliberação do Conselho de Administração de Pessoal.
+- [Parecer nº 14.787](agemg-par-14-787.md) — Recurso hierárquico contra deliberação do Conselho de Administração de Pessoal.
+- [Parecer nº 14.786](agemg-par-14-786.md) — Recurso administrativo ao governador em matéria de pessoal.
+- [Parecer nº 14.785](agemg-par-14-785.md) — Reembolso de despesa médico-hospitalar de dependente por procedimento fora da tabela do Ipsemg.
+- [Parecer nº 14.784](agemg-par-14-784.md) — Revisão disciplinar por afastamento antes da concessão de licença para interesse particular.
+- [Parecer nº 14.783](agemg-par-14-783.md) — Decadência e parcelamento de débitos previdenciários sobre contribuições devidas por terceiros.
+- [Parecer nº 14.782](agemg-par-14-782.md) — Pedido de reconsideração disciplinar pendente na chefia da Polícia Civil.
+- [Parecer nº 14.781](agemg-par-14-781.md) — Independência da ação penal em relação à decisão disciplinar de demissão.
+- [Parecer nº 14.780](agemg-par-14-780.md) — Minuta de convênio com entidades de classe sem remuneração dos participantes privados.
+- [Parecer nº 14.779](agemg-par-14-779.md) — Cumulação de sanções por inadimplemento de contrato administrativo.
+- [Parecer nº 14.778](agemg-par-14-778.md) — Acumulação de aposentadoria de professor estadual com exercício de função registral.
+- [Parecer nº 14.777](agemg-par-14-777.md) — Revisão administrativa e relação entre decisões jurisdicionais e administrativas.
+- [Parecer nº 14.776](agemg-par-14-776.md) — Condições para reembolso de despesas médico-hospitalares de dependente.
+- [Parecer Normativo nº 14.775](../par-norm/agemg-par-norm-14-775.md) — Inconstitucionalidade do depósito recursal no processo tributário administrativo.
+- [Parecer nº 14.774](agemg-par-14-774.md) — Revisão disciplinar por apresentação de certificado escolar falso em concurso para agente penitenciário.
+- [Parecer nº 14.773](agemg-par-14-773.md) — Fato novo e nova versão do fato principal como fundamentos de revisão disciplinar.
+- [Parecer nº 14.772](agemg-par-14-772.md) — Pedido de reconsideração em processo administrativo.
+- [Parecer nº 14.771](agemg-par-14-771.md) — Oportunidade de defesa em sindicância de servidor exonerado durante estágio probatório.
+- [Parecer nº 14.770](agemg-par-14-770.md) — Requisitos para revisão de advertência aplicada em sindicância disciplinar.
+- [Parecer nº 14.769](agemg-par-14-769.md) — Ausência de denúncia criminal como fato novo em pedido de revisão disciplinar.
+- [Parecer nº 14.768](agemg-par-14-768.md) — Revisão de processo por abandono de cargo e alegação de excesso de prazo.
+- [Parecer nº 14.767](agemg-par-14-767.md) — Revisão do cancelamento de pensão à filha solteira e apuração da suficiência de benefício do INSS.
+- [Parecer nº 14.766](agemg-par-14-766.md) — Efeitos de absolvição penal sobre revisão de demissão disciplinar.
+- [Parecer nº 14.765](agemg-par-14-765.md) — Aumento da Cofins e equilíbrio econômico-financeiro de contrato do TJMG.
+- [Parecer nº 14.764](agemg-par-14-764.md) — Dependência econômica de filha maior para pensão do Ipsemg.
+- [Parecer nº 14.763](agemg-par-14-763.md) — Requisitos fiscais e resoluções do Senado aplicáveis a empréstimo internacional.
+- [Parecer nº 14.762](agemg-par-14-762.md) — Requisitos do atendimento médico-hospitalar de urgência a dependente de segurado.
+- [Parecer nº 14.761](agemg-par-14-761.md) — Requisitos para inclusão de menor sob guarda legal como dependente previdenciário.
+- [Parecer nº 14.760](agemg-par-14-760.md) — Suspensão de processo disciplinar por acumulação de vínculos públicos após decisão judicial definitiva.
+- [Parecer nº 14.759](agemg-par-14-759.md) — Suspensão de processo disciplinar por acumulação de vínculos públicos após decisão judicial definitiva.
+- [Parecer nº 14.758](agemg-par-14-758.md) — Suspensão de processo disciplinar por acumulação de vínculos públicos após decisão judicial definitiva.
+- [Parecer nº 14.757](agemg-par-14-757.md) — Suspensão de processo disciplinar por acumulação de vínculos públicos após decisão judicial definitiva.
+- [Parecer nº 14.756](agemg-par-14-756.md) — Proteção e uso da Mata Seca após a Lei nº 11.428/2006.
+- [Parecer nº 14.755](agemg-par-14-755.md) — Execuções contra a Tora Transportes Industriais e análise de agravo interno do contribuinte.
+- [Parecer nº 14.754](agemg-par-14-754.md) — Enquadramento do inspetor escolar na carreira de analista educacional.
+- [Parecer nº 14.753](agemg-par-14-753.md) — Pagamentos sem cobertura contratual e aditamento de contrato administrativo vencido.
+- [Parecer nº 14.752](agemg-par-14-752.md) — Ensino a distância em cursos de especialização em magistério e oposição do Conselho Estadual de Educação.
+- [Parecer nº 14.751](agemg-par-14-751.md) — Pedido de pensão após dissolução judicial da união estável antes do óbito.
+- [Parecer nº 14.750](agemg-par-14-750.md) — Aplicação estadual da Lei nº 11.301/2006 e alcance das funções de magistério.
+- [Parecer nº 14.749](agemg-par-14-749.md) — Inclusão de netas sob guarda da ex-segurada e exigência de termo judicial.
+- [Parecer nº 14.748](agemg-par-14-748.md) — Condições para inclusão de dependente em benefício previdenciário.
+- [Parecer nº 14.747](agemg-par-14-747.md) — Comprovação de união estável na data do óbito e casamento religioso sem efeitos civis.
+- [Parecer nº 14.746](agemg-par-14-746.md) — Admissibilidade de revisão de demissão por abandono de cargo.
+- [Parecer nº 14.745](agemg-par-14-745.md) — Ausência de fato novo em revisão de processo disciplinar.
+- [Parecer nº 14.744](agemg-par-14-744.md) — Propostas de alteração da regulamentação estadual de convênios.
+- [Parecer nº 14.743](agemg-par-14-743.md) — Revisão de suspensão disciplinar de servidora submetida a interdição judicial.
+- [Parecer nº 14.742](agemg-par-14-742.md) — Competências da guarda municipal em policiamento ostensivo e fiscalização de trânsito.
+- [Parecer nº 14.741](agemg-par-14-741.md) — Reconhecimento de união estável para inclusão de beneficiário de pensão por morte.
+- [Parecer nº 14.740](agemg-par-14-740.md) — Paridade, integralidade e reajuste de proventos após reformas constitucionais.
+- [Parecer nº 14.739](agemg-par-14-739.md) — Contraditório e ampla defesa em processo disciplinar sobre desaparecimento de vales-transporte na Funed.
+- [Parecer nº 14.738](agemg-par-14-738.md) — Fato novo como requisito de abertura de revisão disciplinar.
+- [Parecer nº 14.737](agemg-par-14-737.md) — Pensão de ex-segurado do Ipsemg após cancelamento de convênio com Jequitinhonha.
+- [Parecer nº 14.736](agemg-par-14-736.md) — Anistia política e rescisão trabalhista atribuída a participação em greve.
+- [Parecer nº 14.735](agemg-par-14-735.md) — Natureza da demissão disciplinar como ato administrativo complexo.
+- [Parecer nº 14.734](agemg-par-14-734.md) — Prova, contraditório e ampla defesa em revisão disciplinar por abandono de cargo.
+
+## 2006
+
+- [Parecer nº 14.733](agemg-par-14-733.md) — Natureza jurídica e regime de exploração do serviço móvel pessoal.
+- [Parecer nº 14.732](agemg-par-14-732.md) — Promoção e prescrição em aposentadoria por invalidez de policial civil acidentado em serviço.
+- [Parecer nº 14.731](agemg-par-14-731.md) — Responsabilidade disciplinar por irregularidades na distribuição de vales-transporte.
+- [Parecer nº 14.730](agemg-par-14-730.md) — Repasse de recursos a policiais militares em convênio de prevenção às drogas e à violência.
+- [Parecer nº 14.729](agemg-par-14-729.md) — Estrutura tarifária e equilíbrio econômico-financeiro em contrato de concessão.
+- [Parecer nº 14.728](agemg-par-14-728.md) — Vedação à contagem de tempo fictício em aposentadoria proporcional e decadência.
+- [Parecer nº 14.727](agemg-par-14-727.md) — Requisitos para restabelecimento de benefício previdenciário de dependente.
+- [Parecer nº 14.726](agemg-par-14-726.md) — Inépcia de revisão disciplinar sem apresentação de nova versão do fato.
+- [Parecer nº 14.725](agemg-par-14-725.md) — Fato novo e nova versão do fato principal em revisão disciplinar.
+- [Parecer nº 14.724](agemg-par-14-724.md) — Independência das instâncias penal e administrativa em revisão disciplinar.
+- [Parecer nº 14.723](agemg-par-14-723.md) — Edital de concorrência por técnica e preço para implantação de posto PSIU.
+- [Parecer nº 14.722](agemg-par-14-722.md) — Exclusão de beneficiária maior após cessação da invalidez.
+- [Parecer nº 14.721](agemg-par-14-721.md) — Adulteração do registro de ponto em benefício de servidores ausentes.
+- [Parecer nº 14.720](agemg-par-14-720.md) — Arquivamento preliminar de convênios anteriores à Lei nº 8.666/1993 ou de baixa relevância econômica.
+- [Parecer nº 14.719](agemg-par-14-719.md) — Discricionariedade, motivação e limites da remoção diante de requisitos fixados em edital.
+- [Parecer nº 14.718](agemg-par-14-718.md) — Pedido do INDI de indicação de procurador estadual para assessoria contenciosa.
+- [Parecer nº 14.717](agemg-par-14-717.md) — Distinção entre taxa e tarifa na aplicação de lei municipal de Teófilo Otoni.
+- [Parecer nº 14.716](agemg-par-14-716.md) — Acumulação tríplice de cargos, empregos ou funções públicas e revisão de pareceres anteriores.
+- [Parecer nº 14.715](agemg-par-14-715.md) — Interpretação do art. 42 da Lei de Responsabilidade Fiscal à luz de princípios constitucionais.
+- [Parecer nº 14.714](agemg-par-14-714.md) — Revisão disciplinar por infração grave e uso do cargo para obter proveito.
+- [Parecer nº 14.713](agemg-par-14-713.md) — Competência para apurar falta de servidor efetivo do Ipsemg.
+- [Parecer nº 14.712](agemg-par-14-712.md) — Rescisão e sanções administrativas pela entrega de livros falsificados em contrato público.
+- [Parecer nº 14.711](agemg-par-14-711.md) — Cancelamento de assistência médica de filha maior incapaz.
+- [Parecer nº 14.710](agemg-par-14-710.md) — Ampla defesa em processo disciplinar e responsabilidade civil do servidor por dano ao erário.
+- [Parecer nº 14.709](agemg-par-14-709.md) — Fundamentação de pedido de revisão de processo disciplinar concluído.
+- [Parecer nº 14.708](agemg-par-14-708.md) — Inépcia de pedido de revisão disciplinar da demissão de servidora sem estabilidade.
+- [Parecer nº 14.707](agemg-par-14-707.md) — Requisitos para revisão de demissão por abandono de cargo.
+- [Parecer nº 14.706](agemg-par-14-706.md) — Legalidade, hierarquia normativa e competências dos órgãos de trânsito.
+- [Parecer nº 14.705](agemg-par-14-705.md) — Férias adquiridas e ainda não usufruídas antes da exoneração e posse em novo cargo.
+- [Parecer nº 14.704](agemg-par-14-704.md) — Perda do cargo de servidor da Polícia Civil após condenação penal e processo disciplinar.
+- [Parecer nº 14.703](agemg-par-14-703.md) — Coisa julgada na acumulação de cargos públicos, proventos e vencimentos.
+- [Parecer nº 14.702](agemg-par-14-702.md) — Nova versão dos fatos ou justificativa legal como fundamento da revisão disciplinar.
+- [Parecer nº 14.701](agemg-par-14-701.md) — Distinção entre deveres funcionais de militares e civis.
+- [Parecer nº 14.700](agemg-par-14-700.md) — Coerência da nova versão dos fatos em pedido de revisão disciplinar.
+- [Parecer nº 14.699](agemg-par-14-699.md) — Justificativa e novidade em pedido de reconsideração disciplinar.
+- [Parecer nº 14.698](agemg-par-14-698.md) — Inépcia de pedido de revisão da demissão de servidora sem estabilidade.
+- [Parecer nº 14.697](agemg-par-14-697.md) — Exoneração antes do fim das férias e posse em novo cargo.
+- [Parecer nº 14.696](agemg-par-14-696.md) — Revisão de demissão por abandono de cargo de auxiliar da educação.
+- [Parecer nº 14.695](agemg-par-14-695.md) — Reembolso pelo Ipsemg de procedimento realizado em instituição particular.
+- [Parecer nº 14.694](agemg-par-14-694.md) — Requisitos estaduais para reconhecimento de união estável em recurso hierárquico.
+- [Parecer nº 14.693](agemg-par-14-693.md) — Prescrição disciplinar entre a ocorrência do fato e a instauração do processo.
+- [Parecer nº 14.692](agemg-par-14-692.md) — Individualização de infrações na portaria de instauração de processo disciplinar com vários indiciados.
+- [Parecer nº 14.691](agemg-par-14-691.md) — Cessação da invalidez de filho incluído como beneficiário.
+- [Parecer nº 14.690](agemg-par-14-690.md) — Comprovação de invalidez e dependência econômica para inclusão de pensionista maior.
+- [Parecer nº 14.689](agemg-par-14-689.md) — Prescrição disciplinar entre a instauração e a conclusão do processo.
+- [Parecer nº 14.688](agemg-par-14-688.md) — Revisão disciplinar após reconhecimento de abandono intencional do cargo.
+- [Parecer nº 14.687](agemg-par-14-687.md) — Efeitos de decisão judicial definitiva de inocência em caso de malversação de bens ou recursos públicos.
+- [Parecer nº 14.686](agemg-par-14-686.md) — Valor probatório de documento que diverge das demais provas em revisão disciplinar.
+- [Parecer nº 14.685](agemg-par-14-685.md) — Legitimidade excepcional para pedir revisão disciplinar após a morte do servidor.
+- [Parecer nº 14.684](agemg-par-14-684.md) — Perdão e comutação de pena na Constituição estadual.
+- [Parecer nº 14.683](agemg-par-14-683.md) — Natureza da demissão como ato administrativo complexo.
+- [Parecer nº 14.682](agemg-par-14-682.md) — Pedido de informações para instruir ação popular e comprovação da condição de cidadão.
+- [Parecer nº 14.681](agemg-par-14-681.md) — Licença para interesses particulares e passagem de militar à reserva ao assumir cargo público civil temporário.
+- [Parecer nº 14.680](agemg-par-14-680.md) — Competências estadual e federal no ensino superior e cláusulas de edital de processo seletivo.
+- [Parecer nº 14.679](agemg-par-14-679.md) — Teto remuneratório e pró-labore por serviços médicos e odontológicos adicionais no Ipsemg.
+- [Parecer nº 14.678](agemg-par-14-678.md) — Motivação de contratações e designações para assegurar serviços públicos essenciais e inadiáveis.
+- [Parecer nº 14.677](agemg-par-14-677.md) — Intenção de abandonar o cargo e requisitos de revisão disciplinar.
+- [Parecer nº 14.676](agemg-par-14-676.md) — Iniciativa legislativa e emenda parlamentar sobre gratificação de servidores da Unimontes.
+- [Parecer nº 14.675](agemg-par-14-675.md) — Gratificação de função de diretores da Prodemge e isonomia na interrupção do pagamento.
+- [Parecer nº 14.674](agemg-par-14-674.md) — Obrigatoriedade de fundamentação das decisões do Conselho Estadual de Política Ambiental.
+- [Parecer nº 14.673](agemg-par-14-673.md) — Avaliação prévia e licitação para alienação de ações detidas pelo Detel-MG.
+- [Parecer nº 14.672](agemg-par-14-672.md) — Vantagem pessoal transitória de servidor de autarquia em cargo comissionado na Assembleia Legislativa.
+- [Parecer nº 14.671](agemg-par-14-671.md) — Credenciamento na Fundação João Pinheiro e avaliação individual das contratações.
+- [Parecer nº 14.670](agemg-par-14-670.md) — Requisitos fiscais de empréstimo internacional e incidência do art. 42 da Lei de Responsabilidade Fiscal.
+- [Parecer nº 14.669](agemg-par-14-669.md) — Prescrição administrativa em pedido de revisão de demissão de professora por abandono de cargo.
+- [Parecer nº 14.668](agemg-par-14-668.md) — Reclamação administrativa sobre alegado abuso de autoridade na pendência de demanda judicial.
+- [Parecer nº 14.667](agemg-par-14-667.md) — Efeitos de decisão judicial expressa sobre pretensão apresentada à administração.
+- [Parecer nº 14.666](agemg-par-14-666.md) — Competências constitucionais de segurança pública, policiamento ostensivo e vigilância privada em via pública.
+- [Parecer nº 14.665](agemg-par-14-665.md) — Revisão de demissão de professor por abandono de cargo.
+- [Parecer nº 14.664](agemg-par-14-664.md) — Jeton por comparecimento de conselheiro a sessões do Conselho de Administração de Pessoal.
+- [Parecer nº 14.663](agemg-par-14-663.md) — Poderes do governador para representar o Estado em contrato de empréstimo internacional com o Bird.
+- [Parecer nº 14.662](agemg-par-14-662.md) — Acumulação de aposentadoria de servente escolar com exercício de função de oficial de registro civil.
+- [Parecer nº 14.661](agemg-par-14-661.md) — Promoção, progressão e escolaridade adicional nos planos de carreira diante das vedações eleitorais.
+- [Parecer nº 14.660](agemg-par-14-660.md) — Perdão e comutação de pena na Constituição estadual.
+- [Parecer nº 14.659](agemg-par-14-659.md) — Regularidade perante o INSS como requisito para contratação por autarquia.
+- [Parecer nº 14.658](agemg-par-14-658.md) — Admissibilidade do pedido de revisão de demissão de policial civil.
+- [Parecer nº 14.657](agemg-par-14-657.md) — Minuta final de contrato de empréstimo internacional com o Bird.
+- [Parecer nº 14.656](agemg-par-14-656.md) — Prazo para requerer auxílio-natalidade.
+- [Parecer nº 14.655](agemg-par-14-655.md) — Requisitos para manutenção de beneficiários de pensão por morte de servidora pública.
+- [Parecer nº 14.654](agemg-par-14-654.md) — Nova penalidade por infração ambiental continuada durante a tramitação de processo anterior.
+- [Parecer nº 14.653](agemg-par-14-653.md) — Prescrição e causas interruptivas na execução de multa penal pela Fazenda Pública.
+- [Parecer nº 14.652](agemg-par-14-652.md) — Afastamento de ex-oficial de registro civil após provimento da serventia por concurso.
+- [Parecer nº 14.651](agemg-par-14-651.md) — Revisão de dispensa de função pública por abandono e efeitos de decisão judicial definitiva.
+- [Parecer nº 14.650](agemg-par-14-650.md) — Requisitos de revisão de demissão a bem do serviço público diante de decisão judicial.
+- [Parecer nº 14.649](agemg-par-14-649.md) — Requisitos de revisão administrativa de demissão a bem do serviço público.
+- [Parecer nº 14.648](agemg-par-14-648.md) — Contagem de tempo de serviço anterior para férias após nomeação em outro cargo.
+- [Parecer nº 14.647](agemg-par-14-647.md) — Poderes do governador para vincular o Estado em empréstimo com o Bird.
+- [Parecer nº 14.646](agemg-par-14-646.md) — Contragarantias à União em empréstimo externo para programa de ajuste estrutural e desenvolvimento.
+- [Parecer nº 14.645](agemg-par-14-645.md) — Nulidade de contratação por inexigibilidade sem singularidade e pagamento por serviços já prestados.
+- [Parecer nº 14.644](agemg-par-14-644.md) — Contagem de tempo na iniciativa privada ou em outros entes para quinquênios.
+- [Parecer nº 14.643](agemg-par-14-643.md) — Aplicabilidade da Emenda Constitucional estadual nº 72/2005 em consulta da Secretaria de Ciência, Tecnologia e Ensino Superior.
+- [Parecer nº 14.642](agemg-par-14-642.md) — Recurso sobre reembolso de despesas com medicamentos pelo Ipsemg.
+- [Parecer nº 14.641](agemg-par-14-641.md) — Pedido de reconsideração sobre inclusão de beneficiários em pensão por morte.
+- [Parecer nº 14.640](agemg-par-14-640.md) — Requisitos para inclusão de beneficiários de pensão por morte.
+- [Parecer nº 14.639](agemg-par-14-639.md) — Suspensão de auxílio-reclusão após demissão do serviço público.
+- [Parecer nº 14.638](agemg-par-14-638.md) — Dúvida sobre documentos ou identidade do requerente na expedição de cédula de identidade.
+- [Parecer nº 14.637](agemg-par-14-637.md) — Exoneração de policial civil em estágio probatório por conduta apurada em sindicância.
+- [Parecer nº 14.636](agemg-par-14-636.md) — Reexame de elementos que embasaram demissão por inassiduidade.
+- [Parecer nº 14.635](agemg-par-14-635.md) — Natureza indenizatória e requisitos da ajuda de custo de servidor público.
+- [Parecer nº 14.634](agemg-par-14-634.md) — Competência do tribunal de contas diante de inadimplemento municipal em subconvênios com recursos federais.
+- [Parecer nº 14.633](agemg-par-14-633.md) — Revisão ou anulação de passagem de militar à reserva por determinação constitucional.
+- [Parecer nº 14.632](agemg-par-14-632.md) — Responsabilidade do condutor por colisão com veículo oficial sem vítimas.
+- [Parecer nº 14.631](agemg-par-14-631.md) — Reintegração após perda de cargo por sentença penal condenatória e discussão de retroatividade.
+- [Parecer nº 14.630](agemg-par-14-630.md) — Requisitos para revisão de suspensão em processo disciplinar.
+- [Parecer nº 14.629](agemg-par-14-629.md) — Revisão disciplinar por apresentação de diploma adulterado para acesso a nível superior da carreira docente.
+- [Parecer nº 14.628](agemg-par-14-628.md) — Efetivação de empregados celetistas do DER e ponderação entre segurança jurídica e juridicidade.
+- [Parecer nº 14.627](agemg-par-14-627.md) — Minuta de concessão patrocinada da rodovia MG-050 sob o regime de PPP.
+- [Parecer nº 14.626](agemg-par-14-626.md) — Natureza da função de delegatário de serviço notarial e vínculo com o Executivo.
+- [Parecer nº 14.625](agemg-par-14-625.md) — Conversão remuneratória em URV e constitucionalidade da Lei Estadual nº 11.510/1994.
+- [Parecer nº 14.624](agemg-par-14-624.md) — Limites de gastos com publicidade institucional nas eleições estaduais de 2006.
+- [Parecer nº 14.623](agemg-par-14-623.md) — Aptidão física e mental em curso de admissão à carreira militar.
+- [Parecer nº 14.622](agemg-par-14-622.md) — Reexame da justiça da decisão como fundamento de pedido de revisão disciplinar.
+- [Parecer nº 14.621](agemg-par-14-621.md) — Processo sumário por insuficiência de notas em curso de admissão à carreira militar.
+- [Parecer nº 14.620](agemg-par-14-620.md) — Situação funcional de servidor condenado criminalmente sem perda do cargo.
+- [Parecer nº 14.619](agemg-par-14-619.md) — Processo sumário por insuficiência de notas em curso de admissão à carreira militar.
+- [Parecer nº 14.618](agemg-par-14-618.md) — Valor indiciário de prova oral emprestada em reconsideração de demissão disciplinar.
+- [Parecer nº 14.617](agemg-par-14-617.md) — Valor indiciário de prova oral emprestada em reconsideração de suspensão disciplinar.
+- [Parecer nº 14.616](agemg-par-14-616.md) — Garantias constitucionais da prova oral emprestada em processo de suspensão disciplinar.
+- [Parecer nº 14.615](agemg-par-14-615.md) — Regularidade de processo disciplinar de policial civil, julgamento e ampla defesa.
+- [Parecer nº 14.614](agemg-par-14-614.md) — Revisão de sindicância reservada na Polícia Militar, fato novo e prescrição.
+- [Parecer nº 14.613](agemg-par-14-613.md) — Revisão de demissão por abandono de cargo sem pedido prévio de exoneração.
+- [Parecer nº 14.612](agemg-par-14-612.md) — Demissão disciplinar por acumulação inconstitucional de vínculos e ausência de opção.
+- [Parecer nº 14.611](agemg-par-14-611.md) — Fato novo ou motivo relevante em pedido de reconsideração de demissão.
+- [Parecer nº 14.610](agemg-par-14-610.md) — Cumprimento de sentença em mandado de segurança pendente de reexame oficial.
+- [Parecer nº 14.609](agemg-par-14-609.md) — Segundo pedido de reconsideração na Polícia Civil sobre temas já examinados.
+- [Parecer nº 14.608](agemg-par-14-608.md) — Acumulação de proventos e vencimentos, direito adquirido e teto remuneratório.
+- [Parecer nº 14.607](agemg-par-14-607.md) — Requisitos para revisão de demissão por abandono de cargo.
+- [Parecer nº 14.606](agemg-par-14-606.md) — Revisão de demissão administrativa após absolvição penal por falta de provas.
+- [Parecer nº 14.605](agemg-par-14-605.md) — Efeito da suspensão condicional e do arquivamento do processo penal sobre decisão disciplinar.
+- [Parecer nº 14.604](agemg-par-14-604.md) — Enquadramento de analista de Justiça como defensora pública após exercício de direção de casa de albergado.
+- [Parecer nº 14.603](agemg-par-14-603.md) — Poderes do governador para representar o Estado em empréstimo com o Bird.
+- [Parecer nº 14.602](agemg-par-14-602.md) — Aptidão física e mental em curso de admissão à carreira militar.
+- [Parecer nº 14.601](agemg-par-14-601.md) — Independência das instâncias administrativa, civil e penal quanto à existência e autoria do fato.
+- [Parecer nº 14.600](agemg-par-14-600.md) — Independência das instâncias administrativa, civil e penal.
+- [Parecer nº 14.599](agemg-par-14-599.md) — Efeitos do processo penal sobre a responsabilização administrativa e civil.
+- [Parecer nº 14.598](agemg-par-14-598.md) — Existência de cargo criado por lei como requisito para promoção no Corpo de Bombeiros.
+- [Parecer nº 14.597](agemg-par-14-597.md) — Limites dos efeitos retroativos da anulação judicial de questão de concurso sobre candidato nomeado.
+- [Parecer nº 14.596](agemg-par-14-596.md) — Competência do Executivo para reorganizar funções gratificadas na Secretaria de Saúde.
+- [Parecer nº 14.595](agemg-par-14-595.md) — Exigência de pré-certificado para registro de cooperativas na Jucemg.
+- [Parecer nº 14.594](agemg-par-14-594.md) — Motivação técnica e limites à alteração de contrato diante de omissão no projeto básico.
+- [Parecer nº 14.593](agemg-par-14-593.md) — Exame jurídico-formal de empréstimo internacional com o Bird.
+- [Parecer nº 14.592](agemg-par-14-592.md) — Contratação de terceiro para ampliar a distribuição estadual de gás natural.
+- [Parecer nº 14.591](agemg-par-14-591.md) — Disponibilidade orçamentária e requisitos de bolsa parcial para mestrado de procurador do Estado.
+- [Parecer nº 14.590](agemg-par-14-590.md) — Critérios de indenização da cobertura vegetal em desapropriação de imóvel rural.
+- [Parecer nº 14.589](agemg-par-14-589.md) — Incidência da contribuição previdenciária de aposentados e pensionistas com doença incapacitante após a Emenda Constitucional nº 47/2005.
+- [Parecer nº 14.588](agemg-par-14-588.md) — Recurso contra cancelamento de matrícula e demissão por reprovação em curso de formação militar.
+- [Parecer nº 14.587](agemg-par-14-587.md) — Nomeação de aprovados além das vagas do edital após ampliação do número de cargos.
+
+## 2005
+
+- [Parecer nº 14.586](agemg-par-14-586.md) — Empréstimo do BID para eletrificação rural no Pronoroeste.
+- [Parecer nº 14.585](agemg-par-14-585.md) — Contragarantias da União em empréstimo do Bird para combate à pobreza rural no Nordeste mineiro.
+- [Parecer Normativo nº 14.584](../par-norm/agemg-par-norm-14-584.md) — Prescrição do fundo de direito sobre reajuste de 10%.
+- [Parecer nº 14.582](agemg-par-14-582.md) — Fundamentação, fatos novos e circunstâncias relevantes em revisão de sindicância reservada na Polícia Militar.
+- [Parecer nº 14.581](agemg-par-14-581.md) — Regularidade das fases e ampla defesa em processo disciplinar de policial civil.
+- [Parecer nº 14.580](agemg-par-14-580.md) — Inclusão de menor sob guarda legal como dependente previdenciário.
+- [Parecer nº 14.579](agemg-par-14-579.md) — Cancelamento de pensão de filha solteira que também recebe benefício do INSS.
+- [Parecer nº 14.578](agemg-par-14-578.md) — Efeitos de absolvição penal por insuficiência de provas sobre revisão disciplinar.
+- [Parecer nº 14.577](agemg-par-14-577.md) — Rescisão de contrato temporário e pedido de readmissão em função pública.
+- [Parecer nº 14.576](agemg-par-14-576.md) — Manutenção de pensão por morte após a maioridade da filha e dependência econômica.
+- [Parecer nº 14.575](agemg-par-14-575.md) — Revisão de demissão por abandono de cargo sem pedido de licença.
+- [Parecer nº 14.574](agemg-par-14-574.md) — Citação por edital e revelia em processo disciplinar de policial civil.
+- [Parecer nº 14.573](agemg-par-14-573.md) — Regularidade das fases e ampla defesa em processo disciplinar de policial civil.
+- [Parecer nº 14.572](agemg-par-14-572.md) — Concessão de direito real de uso após ação reivindicatória julgada em favor do Estado.
+- [Parecer nº 14.571](agemg-par-14-571.md) — Requisitos de apostilamento e direito adquirido a regime jurídico.
+- [Parecer nº 14.570](agemg-par-14-570.md) — Desapropriação de imóveis para alojamento temporário de agentes de segurança ameaçados.
+- [Parecer nº 14.569](agemg-par-14-569.md) — Despesas com contrapartida estadual e aplicação das regras de contratação do Bird.
+- [Parecer nº 14.568](agemg-par-14-568.md) — Reestruturação de carreiras, exigência de concurso público e autotutela administrativa.
+- [Parecer nº 14.567](agemg-par-14-567.md) — Doença preexistente, cobertura de seguro de vida e prescrição contra beneficiários menores.
+- [Parecer nº 14.566](agemg-par-14-566.md) — Demissão de carcereiro da Polícia Civil por ausência injustificada ao serviço.
+- [Parecer nº 14.565](agemg-par-14-565.md) — Prazo decadencial para exercício do poder de polícia ambiental estadual.
+- [Parecer nº 14.564](agemg-par-14-564.md) — Custeio estadual de cursos de formação e aplicação dos princípios de juridicidade e eficiência.
+- [Parecer nº 14.563](agemg-par-14-563.md) — Incidência ou isenção de ICMS sobre medicamentos destinados à administração direta estadual.
+- [Parecer nº 14.562](agemg-par-14-562.md) — Minuta de aditivo a compromisso de incentivos entre Minas Gerais e o Grupo Fiat.
+- [Parecer nº 14.561](agemg-par-14-561.md) — Prescrição e requisitos para revisão de demissão por abandono de cargo.
+- [Parecer nº 14.560](agemg-par-14-560.md) — Revisão de demissão por abandono de cargo após assumir cargo comissionado municipal sem formalização da cessão.
+- [Parecer nº 14.559](agemg-par-14-559.md) — Regularidade dos atos e fases de processo disciplinar de policial civil.
+- [Parecer nº 14.558](agemg-par-14-558.md) — Cabimento de recurso hierárquico contra julgamento correcional na Polícia Civil.
+- [Parecer Normativo nº 14.557](../par-norm/agemg-par-norm-14-557.md) — Promoção por antiguidade de procurador afastado para cargo em comissão.
+- [Parecer nº 14.556](agemg-par-14-556.md) — Prazo decadencial para exercício do poder de polícia ambiental estadual.
+- [Parecer nº 14.555](agemg-par-14-555.md) — Exame jurídico-formal de empréstimo internacional com o Bird.
+- [Parecer nº 14.554](agemg-par-14-554.md) — Pagamento de honorários de tradução juramentada em carta rogatória de ação proposta pelo Ministério Público.
+- [Parecer nº 14.553](agemg-par-14-553.md) — Admissibilidade da revisão disciplinar quando os mesmos fundamentos são discutidos judicialmente.
+- [Parecer nº 14.552](agemg-par-14-552.md) — Reconsideração de ato que manteve punição após revisão disciplinar.
+- [Parecer nº 14.551](agemg-par-14-551.md) — Lei Complementar estadual nº 84/2005.
+- [Parecer Normativo nº 14.550](../par-norm/agemg-par-norm-14-550.md) — Aposentadoria especial sob a Lei Complementar Federal nº 51/1985 após a Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.549](agemg-par-14-549.md) — Pedido de revisão disciplinar na pendência de demanda judicial com fundamentos idênticos.
+- [Parecer nº 14.548](agemg-par-14-548.md) — Reiteração de pedido de reconsideração de demissão após absolvição penal por insuficiência de provas.
+- [Parecer nº 14.547](agemg-par-14-547.md) — Reconsideração de sanção disciplinar por facilitar aprovação de candidato em exame de trânsito.
+- [Parecer nº 14.546](agemg-par-14-546.md) — Discricionariedade disciplinar e revisão de ato de demissão.
+- [Parecer nº 14.545](agemg-par-14-545.md) — Regularidade processual e ampla defesa em processo disciplinar de policial civil.
+- [Parecer nº 14.544](agemg-par-14-544.md) — Exame das fases de processo disciplinar de policial civil e da ampla defesa.
+- [Parecer nº 14.543](agemg-par-14-543.md) — Contagem proporcional de tempo de serviço e direito adquirido após a Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.542](agemg-par-14-542.md) — Fracionamento de precatório entre dívida principal, honorários e custas.
+- [Parecer nº 14.541](agemg-par-14-541.md) — Convênio com a União no Programa Nacional de Crédito Fundiário.
+- [Parecer nº 14.540](agemg-par-14-540.md) — Enquadramento previdenciário e aposentadoria de servidor do foro extrajudicial.
+- [Parecer nº 14.539](agemg-par-14-539.md) — Ampla defesa na exoneração durante estágio probatório e Súmula nº 21 do STF.
+- [Parecer nº 14.538](agemg-par-14-538.md) — Participação de fundações de ensino superior agregadas à UEMG em programa de capacitação da Fapemig.
+- [Parecer nº 14.537](agemg-par-14-537.md) — Argumentos novos como requisito de reconsideração na Polícia Civil.
+- [Parecer nº 14.536](agemg-par-14-536.md) — Acumulação de proventos de professor e escrevente juramentado substituto.
+- [Parecer nº 14.535](agemg-par-14-535.md) — Natureza do cargo de escrevente juramentado substituto para acumulação de proventos com os de professor.
+- [Parecer nº 14.534](agemg-par-14-534.md) — Registro da logomarca do Circuito Cultural Praça da Liberdade.
+- [Parecer nº 14.533](agemg-par-14-533.md) — Reconsideração disciplinar por uso de linha de telefonia móvel habilitada fraudulentamente.
+- [Parecer nº 14.532](agemg-par-14-532.md) — Crédito tributário remanescente após pagamento da parcela incontroversa no processo tributário administrativo.
+- [Parecer nº 14.531](agemg-par-14-531.md) — Regime jurídico, controle estatal e contratação de empresa pública por dispensa de licitação.
+- [Parecer nº 14.530](agemg-par-14-530.md) — Reembolso de despesas médicas de servidora aposentada por atendimento fora do Estado.
+- [Parecer Normativo nº 14.529](../par-norm/agemg-par-norm-14-529.md) — Extensão do prêmio de produtividade aos servidores inativos.
+- [Parecer nº 14.528](agemg-par-14-528.md) — Incorporação de gratificação de vice-direção escolar criada após aposentadoria da professora.
+- [Parecer nº 14.527](agemg-par-14-527.md) — Contagem proporcional de tempo de serviço para aposentadoria e vedação ao tempo fictício.
+- [Parecer nº 14.526](agemg-par-14-526.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.525](agemg-par-14-525.md) — Fatos novos e circunstâncias relevantes para revisão de processo disciplinar de policial civil.
+- [Parecer nº 14.524](agemg-par-14-524.md) — Aposentadoria de notários e registradores pelo Tesouro estadual.
+- [Parecer nº 14.523](agemg-par-14-523.md) — Isenção de tributos estaduais para a Epamig.
+- [Parecer nº 14.522](agemg-par-14-522.md) — Abono conversível como parcela remuneratória complementar e eventual prejuízo patrimonial ao servidor.
+- [Parecer nº 14.521](agemg-par-14-521.md) — Contagem do afastamento preliminar à aposentadoria como tempo de efetivo serviço.
+- [Parecer nº 14.520](agemg-par-14-520.md) — Conversão de saldo de férias-prêmio em dinheiro antes e depois da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.519](agemg-par-14-519.md) — Cabimento de revisão administrativa de demissão simples.
+- [Parecer nº 14.518](agemg-par-14-518.md) — Fato novo ou motivo relevante para revisão de sanção disciplinar.
+- [Parecer nº 14.517](agemg-par-14-517.md) — Demissão disciplinar como ato administrativo complexo.
+- [Parecer nº 14.516](agemg-par-14-516.md) — Licença para interesses particulares e passagem de militar à reserva após assumir cargo civil temporário.
+- [Parecer nº 14.515](agemg-par-14-515.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.514](agemg-par-14-514.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.513](agemg-par-14-513.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.512](agemg-par-14-512.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.511](agemg-par-14-511.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.510](agemg-par-14-510.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.509](agemg-par-14-509.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.508](agemg-par-14-508.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.507](agemg-par-14-507.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.506](agemg-par-14-506.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.505](agemg-par-14-505.md) — Publicação das demonstrações financeiras de empresa pública constituída como sociedade limitada.
+- [Parecer nº 14.504](agemg-par-14-504.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.503](agemg-par-14-503.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.502](agemg-par-14-502.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.501](agemg-par-14-501.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.500](agemg-par-14-500.md) — Conversão de saldo de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.499](agemg-par-14-499.md) — Conversão de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.498](agemg-par-14-498.md) — Conversão de férias-prêmio em dinheiro e efeitos da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.497](agemg-par-14-497.md) — Conversão de saldo de férias-prêmio em dinheiro requerida após a Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.496](agemg-par-14-496.md) — Prorrogação de contrato administrativo de serviços contínuos.
+- [Parecer nº 14.495](agemg-par-14-495.md) — Incidência ou isenção de ICMS sobre medicamentos destinados à administração direta estadual.
+- [Parecer nº 14.494](agemg-par-14-494.md) — Efeitos retroativos da nomeação após correção da ordem de classificação em concurso.
+- [Parecer nº 14.493](agemg-par-14-493.md) — Dependência econômica de ascendente para pensão por morte de segurado solteiro do Ipsemg.
+- [Parecer nº 14.492](agemg-par-14-492.md) — Exame de legalidade de processo disciplinar a pedido da chefia da Polícia Civil.
+- [Parecer nº 14.491](agemg-par-14-491.md) — Alegação de ausência de intenção de abandonar o cargo em revisão disciplinar.
+- [Parecer nº 14.490](agemg-par-14-490.md) — Aposentadoria e enquadramento de servidor de serventia extrajudicial no regime próprio.
+- [Parecer nº 14.489](agemg-par-14-489.md) — Aposentadoria especial sob a Lei Complementar nº 51/1985 após a Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.488](agemg-par-14-488.md) — Revisão de cancelamento de benefício de filha solteira que recebe pensão mínima do INSS.
+- [Parecer nº 14.487](agemg-par-14-487.md) — Prescrição da pretensão punitiva da administração estadual.
+- [Parecer nº 14.486](agemg-par-14-486.md) — Exigência de certidão negativa do INSS para pagamento de contrato administrativo.
+- [Parecer nº 14.485](agemg-par-14-485.md) — Efeitos do julgamento de inconstitucionalidade do art. 28 do ADCT da Constituição mineira.
+- [Parecer nº 14.484](agemg-par-14-484.md) — Filiação ao Ipsemg e requisitos para pensão ou pecúlio de segurado com mais de 60 anos.
+- [Parecer nº 14.483](agemg-par-14-483.md) — Requisitos de renda familiar para dependência de irmão inválido perante o Ipsemg.
+- [Parecer nº 14.482](agemg-par-14-482.md) — Aplicação de norma posterior em processo de multa por infração ambiental.
+- [Parecer nº 14.481](agemg-par-14-481.md) — Competência das entidades do Sisema para exercer o poder de polícia ambiental.
+- [Parecer nº 14.480](agemg-par-14-480.md) — Autorização de acordo judicial.
+- [Parecer nº 14.479](agemg-par-14-479.md) — Autorização de acordo judicial.
+- [Parecer nº 14.478](agemg-par-14-478.md) — Averbação de tempo de serviço na iniciativa privada anterior à Emenda Constitucional estadual nº 9/1993.
+- [Parecer nº 14.477](agemg-par-14-477.md) — Tempestividade de reclamação ao Conselho de Administração de Pessoal.
+- [Parecer nº 14.476](agemg-par-14-476.md) — Efeitos de mandado de segurança sobre recurso administrativo contra demissão disciplinar.
+- [Parecer nº 14.474](agemg-par-14-474.md) — Conversão de férias-prêmio em dinheiro requerida após a Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.473](agemg-par-14-473.md) — Paridade remuneratória e revisão de proventos após transformação de órgão autônomo em autarquia.
+- [Parecer nº 14.472](agemg-par-14-472.md) — Renda própria de dependente inválido e cancelamento de pensão do Ipsemg.
+- [Parecer nº 14.471](agemg-par-14-471.md) — Constitucionalidade da divisão de multas em convênios municipais de fiscalização de trânsito.
+- [Parecer nº 14.470](agemg-par-14-470.md) — Regime previdenciário de designados para função pública e ocupantes exclusivos de cargo em comissão antes da Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.469](agemg-par-14-469.md) — Incorporação de gratificação de saúde transformada em vantagem pessoal temporária.
+- [Parecer nº 14.468](agemg-par-14-468.md) — Prescrição de pedido de quinquênio por tempo de serviço na Caixa Econômica estadual.
+- [Parecer nº 14.467](agemg-par-14-467.md) — Infração disciplinar de detetive por uso de linha de telefonia habilitada fraudulentamente.
+- [Parecer nº 14.466](agemg-par-14-466.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.465](agemg-par-14-465.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.464](agemg-par-14-464.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.463](agemg-par-14-463.md) — Responsabilidade do Estado pelo recolhimento de ISSQN e cobrança de taxa de emissão da guia.
+- [Parecer nº 14.462](agemg-par-14-462.md) — Dependência econômica de menor sob guarda e competência para julgar recurso sobre pensão do Ipsemg.
+- [Parecer nº 14.461](agemg-par-14-461.md) — Revisão disciplinar fundada em alegada contrariedade à prova dos autos ou à lei.
+- [Parecer nº 14.460](agemg-par-14-460.md) — Exame de legalidade de processo disciplinar a pedido da chefia da Polícia Civil.
+- [Parecer nº 14.459](agemg-par-14-459.md) — Aplicação da legislação estadual à pensão de viúva de ex-deputado.
+- [Parecer nº 14.458](agemg-par-14-458.md) — Ampla defesa e juntada de documentos em reconsideração disciplinar.
+- [Parecer nº 14.457](agemg-par-14-457.md) — Enquadramento de servidores administrativos que exercem função policial na carreira policial.
+- [Parecer nº 14.456](agemg-par-14-456.md) — Reversão de cotas de pensão de companheiras de ex-servidor contribuinte da CBGC.
+- [Parecer nº 14.455](agemg-par-14-455.md) — Revisão de demissão disciplinar de policial civil em caso de concussão.
+- [Parecer nº 14.454](agemg-par-14-454.md) — Desclassificação de pena de demissão em processo disciplinar da Polícia Civil.
+- [Parecer nº 14.453](agemg-par-14-453.md) — Revisão de proventos e incorporação de gratificação.
+- [Parecer nº 14.452](agemg-par-14-452.md) — Apostilamento proporcional após alteração do sistema remuneratório de cargos em comissão.
+- [Parecer nº 14.451](agemg-par-14-451.md) — Pedido de reajuste de ex-servidor por período de lotação no Departamento de Obras Públicas.
+- [Parecer nº 14.450](agemg-par-14-450.md) — Revisão do valor de parcela remuneratória complementar.
+- [Parecer nº 14.449](agemg-par-14-449.md) — Averbação de tempo de serviço na iniciativa privada anterior à Emenda Constitucional estadual nº 9/1993.
+- [Parecer nº 14.448](agemg-par-14-448.md) — Conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.447](agemg-par-14-447.md) — Contagem em dobro de férias-prêmio adquiridas antes da Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.446](agemg-par-14-446.md) — Dependência de filha pensionista do Ipsemg em caso de convivência sem casamento.
+- [Parecer nº 14.445](agemg-par-14-445.md) — Incorporação da GEPI a proventos integrais de aposentadoria por invalidez.
+- [Parecer nº 14.444](agemg-par-14-444.md) — Legalidade de processo disciplinar que concluiu pela demissão de servidor da Polícia Civil.
+- [Parecer nº 14.443](agemg-par-14-443.md) — Demissão disciplinar por infração grave também prevista como ilícito penal.
+- [Parecer nº 14.442](agemg-par-14-442.md) — Anulação de promoção no magistério por provimento derivado e necessidade de notificação.
+- [Parecer nº 14.441](agemg-par-14-441.md) — Direito de militares agregados ao adicional trintenário.
+- [Parecer nº 14.440](agemg-par-14-440.md) — Pensão acidentária por acidente entre a transferência de militar à reserva e o decreto de formalização.
+- [Parecer nº 14.439](agemg-par-14-439.md) — Sujeição de crédito judicial alimentar à ordem de pagamento por precatório.
+- [Parecer nº 14.438](agemg-par-14-438.md) — Malversação de recursos públicos por infração administrativa formal ou omissiva.
+- [Parecer nº 14.437](agemg-par-14-437.md) — Revisão de proventos, exclusão de tempo não trabalhado e comprovação por certidão e averbação.
+- [Parecer nº 14.436](agemg-par-14-436.md) — Paridade remuneratória entre ativos e inativos diante de aumento de jornada.
+- [Parecer nº 14.435](agemg-par-14-435.md) — Conversão de férias-prêmio em dinheiro requerida após a Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.434](agemg-par-14-434.md) — Licitação para concessão de transporte coletivo rodoviário em redes integradas.
+- [Parecer nº 14.433](agemg-par-14-433.md) — Licitação para concessão de transporte coletivo rodoviário intermunicipal.
+- [Parecer nº 14.432](agemg-par-14-432.md) — Falta de recolhimento de ICMS no processo tributário administrativo nº 01.119553-58.
+- [Parecer nº 14.431](agemg-par-14-431.md) — Cabimento de ação direta de inconstitucionalidade contra normas de ICMS do Rio de Janeiro.
+- [Parecer nº 14.430](agemg-par-14-430.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.429](agemg-par-14-429.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.427](agemg-par-14-427.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.426](agemg-par-14-426.md) — Vínculo do delegatário de serviço notarial com o Poder Executivo.
+- [Parecer nº 14.425](agemg-par-14-425.md) — Contratação para administrar contratos habitacionais da extinta Minascaixa e liquidação antecipada de créditos.
+- [Parecer nº 14.424](agemg-par-14-424.md) — Prorrogação do prazo para posse de candidata nomeada em razão de licença gestante.
+- [Parecer nº 14.423](agemg-par-14-423.md) — Revisão disciplinar por abandono de cargo e alegação de decisão contrária às provas.
+- [Parecer nº 14.422](agemg-par-14-422.md) — Regularidade dos atos e fases de processo disciplinar de policial civil.
+- [Parecer nº 14.421](agemg-par-14-421.md) — Exame da regularidade processual em procedimento disciplinar de policial civil.
+- [Parecer nº 14.420](agemg-par-14-420.md) — Infração disciplinar de detetive por facilitar aprovação de candidato em exame de trânsito.
+- [Parecer nº 14.419](agemg-par-14-419.md) — Infração disciplinar grave de escrivã de polícia relativa a veículos automotores.
+- [Parecer nº 14.418](agemg-par-14-418.md) — Processo disciplinar de detetive de polícia por conduta tipificada como estelionato.
+
+## 2004
+
+- [Parecer nº 14.417](agemg-par-14-417.md) — Permissão de uso de bem público à Federação Mineira de Futebol.
+- [Parecer nº 14.416](agemg-par-14-416.md) — Revisão de proventos após reenquadramento de aposentado da Imprensa Oficial.
+- [Parecer nº 14.415](agemg-par-14-415.md) — Reserva legal e regulamentação da proteção do patrimônio histórico e cultural.
+- [Parecer nº 14.414](agemg-par-14-414.md) — Contagem de períodos concomitantes para aposentadoria e adicionais.
+- [Parecer nº 14.413](agemg-par-14-413.md) — Reembolso de cirurgia urgente em unidade sem credenciamento pelo Ipsemg.
+- [Parecer nº 14.412](agemg-par-14-412.md) — Incidência da contribuição para saúde do Ipsemg sobre a gratificação natalina.
+- [Parecer nº 14.411](agemg-par-14-411.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.410](agemg-par-14-410.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.409](agemg-par-14-409.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.408](agemg-par-14-408.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.407](agemg-par-14-407.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.406](agemg-par-14-406.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.405](agemg-par-14-405.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.404](agemg-par-14-404.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.403](agemg-par-14-403.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.402](agemg-par-14-402.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.401](agemg-par-14-401.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.400](agemg-par-14-400.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.399](agemg-par-14-399.md) — Direito adquirido à conversão em dinheiro de férias-prêmio requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.398](agemg-par-14-398.md) — Revisão disciplinar fundada em absolvição penal de primeira instância ainda sem trânsito em julgado.
+- [Parecer nº 14.397](agemg-par-14-397.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.396](agemg-par-14-396.md) — Direito adquirido à conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.394](agemg-par-14-394.md) — Contagem do estágio probatório durante exercício de cargo em comissão com atribuições semelhantes.
+- [Parecer nº 14.393](agemg-par-14-393.md) — Classes excludentes de dependentes para pensão por morte de segurado do Ipsemg.
+- [Parecer nº 14.392](agemg-par-14-392.md) — Promoção póstuma, pensão especial e prescrição em caso de policial morto em serviço.
+- [Parecer nº 14.391](agemg-par-14-391.md) — Prova da opção anterior à Emenda Constitucional estadual nº 18/1995 para conversão de férias-prêmio.
+- [Parecer nº 14.390](agemg-par-14-390.md) — Inexigibilidade para contratar serviços de organização de reuniões do Mercosul por notória especialização.
+- [Parecer nº 14.389](agemg-par-14-389.md) — Parceria entre Ipsemg e sindicato de servidores para gestão do Hotel da Previdência em Araxá.
+- [Parecer nº 14.388](agemg-par-14-388.md) — Reembolso de despesas médico-hospitalares após indeferimento de inclusão como dependente.
+- [Parecer nº 14.387](agemg-par-14-387.md) — Cancelamento de pensão de filha maior após união estável e ausência de fato novo.
+- [Parecer nº 14.386](agemg-par-14-386.md) — Dependência econômica de filha maior em união estável e cancelamento de pensão.
+- [Parecer nº 14.385](agemg-par-14-385.md) — Pensão ao marido por óbito anterior à Lei Estadual nº 13.455/2000.
+- [Parecer nº 14.383](agemg-par-14-383.md) — Contagem recíproca de tempo de serviço privado para quinquênio.
+- [Parecer nº 14.382](agemg-par-14-382.md) — Certidão de tempo de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 para adicionais.
+- [Parecer nº 14.381](agemg-par-14-381.md) — Requisitos de revisão de aposentadoria de servidor da Imprensa Oficial.
+- [Parecer nº 14.380](agemg-par-14-380.md) — Contagem de serviço privado para adicionais e aposentadoria proporcional de professor.
+- [Parecer nº 14.379](agemg-par-14-379.md) — Revisão de processo administrativo de policial civil.
+- [Parecer nº 14.378](agemg-par-14-378.md) — Requisitos de revisão de demissão de policial civil.
+- [Parecer nº 14.377](agemg-par-14-377.md) — Revisão disciplinar por facilitação de fuga e efeitos da extinção da punibilidade penal.
+- [Parecer nº 14.376](agemg-par-14-376.md) — Reconsideração de demissão disciplinar por conduta tipificada como concussão.
+- [Parecer nº 14.375](agemg-par-14-375.md) — Reversão da conversão de férias-prêmio em dinheiro e proteção do ato jurídico perfeito.
+- [Parecer Normativo nº 14.374](../par-norm/agemg-par-norm-14-374.md) — Inscrição e cobrança de multas ambientais em dívida ativa.
+- [Parecer nº 14.373](agemg-par-14-373.md) — Reembolso de cirurgia sem urgência e sem indicação da equipe médica do Ipsemg.
+- [Parecer nº 14.372](agemg-par-14-372.md) — Restabelecimento de pensão de filha maior após perda da dependência econômica.
+- [Parecer nº 14.371](agemg-par-14-371.md) — Perda da dependência econômica e restabelecimento de pensão de filha maior.
+- [Parecer nº 14.370](agemg-par-14-370.md) — Ausência de fato novo em recurso sobre pensão previdenciária.
+- [Parecer nº 14.369](agemg-par-14-369.md) — Reintegração após exoneração a pedido e alegação de perseguição política.
+- [Parecer nº 14.368](agemg-par-14-368.md) — Revisão de demissão disciplinar após condenação por estelionato.
+- [Parecer nº 14.367](agemg-par-14-367.md) — Contagem de tempo de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 para adicionais.
+- [Parecer nº 14.366](agemg-par-14-366.md) — Citação por edital de servidor cedido à Epamig com endereço conhecido.
+- [Parecer nº 14.364](agemg-par-14-364.md) — Multa de revalidação e multa isolada relativas ao ICMS.
+- [Parecer nº 14.363](agemg-par-14-363.md) — Incorporação de gratificação de pós-graduação aos proventos de orientadora educacional apostilada.
+- [Parecer nº 14.362](agemg-par-14-362.md) — Demissão disciplinar por infração grave também tipificada como ilícito penal.
+- [Parecer nº 14.361](agemg-par-14-361.md) — Direito adquirido e retificação de aposentadoria concedida antes da Emenda Constitucional nº 20/1998.
+- [Parecer nº 14.360](agemg-par-14-360.md) — Contagem de serviço na iniciativa privada para adicionais após rompimento do vínculo e reingresso.
+- [Parecer nº 14.359](agemg-par-14-359.md) — Retificação de tempo de contribuição à iniciativa privada em nova certidão do INSS.
+- [Parecer nº 14.358](agemg-par-14-358.md) — Contagem de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 para adicionais por tempo de serviço.
+- [Parecer nº 14.357](agemg-par-14-357.md) — Acumulação de proventos de dois cargos de professor com vencimentos de um terceiro cargo docente.
+- [Parecer nº 14.356](agemg-par-14-356.md) — Recurso sobre pensão e requisito de fato novo.
+- [Parecer nº 14.355](agemg-par-14-355.md) — Requisitos para revisão de exoneração de policial civil em estágio probatório.
+- [Parecer nº 14.354](agemg-par-14-354.md) — Termo inicial do posicionamento de servidor em plano de carreira.
+- [Parecer nº 14.353](agemg-par-14-353.md) — Percentual do adicional trintenário de servidores do Ipsemg.
+- [Parecer nº 14.352](agemg-par-14-352.md) — Contraditório em processo disciplinar por venda de licenças de trânsito.
+- [Parecer nº 14.351](agemg-par-14-351.md) — Cancelamento de pensão de filha maior após perda da dependência econômica.
+- [Parecer nº 14.350](agemg-par-14-350.md) — Revisão de aposentadoria por invalidez para concessão de proventos integrais.
+- [Parecer nº 14.349](agemg-par-14-349.md) — Responsabilização disciplinar após cumprimento de sentença penal.
+- [Parecer nº 14.348](agemg-par-14-348.md) — Dispensa de licitação e natureza jurídica de entidades da administração indireta.
+- [Parecer nº 14.347](agemg-par-14-347.md) — Uso de recursos da alienação de lotes para manutenção no Projeto Jaíba II.
+- [Parecer nº 14.346](agemg-par-14-346.md) — Alteração de parecer normativo sobre certidões de débitos estaduais.
+- [Parecer nº 14.345](agemg-par-14-345.md) — Revisão da orientação sobre certidões de débitos estaduais.
+- [Parecer nº 14.344](agemg-par-14-344.md) — Competência legislativa concorrente em matéria florestal.
+- [Parecer nº 14.343](agemg-par-14-343.md) — Pensão de filha solteira maior e ausência de fato novo.
+- [Parecer nº 14.342](agemg-par-14-342.md) — Coisa julgada penal em revisão especial requerida por ex-policial civil.
+- [Parecer nº 14.341](agemg-par-14-341.md) — Nulidade, prescrição e tipificação em reconsideração disciplinar.
+- [Parecer nº 14.340](agemg-par-14-340.md) — Revisão de demissão disciplinar após absolvição penal em caso de peculato.
+- [Parecer nº 14.339](agemg-par-14-339.md) — Admissibilidade de petição ao governador em processo disciplinar.
+- [Parecer nº 14.338](agemg-par-14-338.md) — Contagem de tempo averbado no INSS para adicionais de servidor estadual.
+- [Parecer nº 14.337](agemg-par-14-337.md) — Revisão de proventos de supervisor pedagógico aposentado e acesso a outro cargo.
+- [Parecer nº 14.336](agemg-par-14-336.md) — Pedido de reajuste salarial relativo ao aumento de tarifas públicas em 2001.
+- [Parecer nº 14.335](agemg-par-14-335.md) — Acumulação de cargo de técnico de laboratório com cargo de professor em Conselheiro Lafaiete.
+- [Parecer nº 14.333](agemg-par-14-333.md) — Retificação de título de apostilamento após aprovação de período de exercício.
+- [Parecer nº 14.332](agemg-par-14-332.md) — Contagem recíproca de tempo de serviço em vínculos sucessivos de professor designado.
+- [Parecer nº 14.331](agemg-par-14-331.md) — Conversão de férias-prêmio em dinheiro requerida após a Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.330](agemg-par-14-330.md) — Averbação de serviço na Câmara Municipal de Santo André para férias-prêmio.
+- [Parecer nº 14.329](agemg-par-14-329.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.328](agemg-par-14-328.md) — Reclamação ao Conselho de Administração de Pessoal por atraso no pagamento de remuneração.
+- [Parecer nº 14.327](agemg-par-14-327.md) — Inclusão de menor sob guarda judicial como dependente para pensão por morte.
+- [Parecer nº 14.326](agemg-par-14-326.md) — Contagem de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 após ingresso como delegado.
+- [Parecer nº 14.325](agemg-par-14-325.md) — Conversão em dinheiro de férias-prêmio e data de apresentação do requerimento.
+- [Parecer nº 14.324](agemg-par-14-324.md) — Acolhimento de pedido de revisão e remessa de documentação à Correição Administrativa.
+- [Parecer nº 14.323](agemg-par-14-323.md) — Revisão de demissão por abandono de cargo, prova de pedido de exoneração e prescrição.
+- [Parecer nº 14.322](agemg-par-14-322.md) — Contraditório e ampla defesa em revisão de demissão disciplinar.
+- [Parecer nº 14.321](agemg-par-14-321.md) — Revisão disciplinar por homicídio com processo criminal em curso.
+- [Parecer nº 14.320](agemg-par-14-320.md) — Revisão de suspensão disciplinar por alegado excesso e ausência de fato novo.
+- [Parecer nº 14.319](agemg-par-14-319.md) — Revisão de demissão de professora por abandono de cargo sem pedido de licença.
+- [Parecer nº 14.318](agemg-par-14-318.md) — Revisão de rescisão de contrato administrativo por abandono do serviço e aplicação do estatuto estadual.
+- [Parecer nº 14.317](agemg-par-14-317.md) — Acumulação de proventos de dois cargos e vencimentos de cargo em comissão.
+- [Parecer nº 14.316](agemg-par-14-316.md) — Reconsideração de decisão que reverteu desclassificação de licitante em concorrência.
+- [Parecer nº 14.315](agemg-par-14-315.md) — Obrigações e responsabilidades do Estado relativas ao ISSQN municipal.
+- [Parecer nº 14.314](agemg-par-14-314.md) — Dispensa de licitação para reformas no Mineirão destinadas a evento internacional.
+- [Parecer nº 14.313](agemg-par-14-313.md) — Requisitos e competência para conceder licença e vencimentos a procurador estadual.
+- [Parecer nº 14.312](agemg-par-14-312.md) — Contraditório, ampla defesa e acompanhamento por defensor público em revisão disciplinar.
+- [Parecer nº 14.311](agemg-par-14-311.md) — Revisão disciplinar por retirada não autorizada de computador de escola estadual.
+- [Parecer nº 14.310](agemg-par-14-310.md) — Admissibilidade de revisão imotivada de demissão por abandono de cargo.
+- [Parecer nº 14.309](agemg-par-14-309.md) — Vantagem pessoal e irredutibilidade remuneratória em mudança de regime.
+- [Parecer nº 14.308](agemg-par-14-308.md) — Acumulação de proventos de um cargo de professor com vencimentos de dois cargos docentes.
+- [Parecer nº 14.307](agemg-par-14-307.md) — Restituição de adicionais pagos por erro administrativo na averbação de tempo de aluno-aprendiz.
+- [Parecer nº 14.306](agemg-par-14-306.md) — Revisão por abandono de função após afastamento antes da concessão de licença para interesses particulares.
+- [Parecer nº 14.305](agemg-par-14-305.md) — Revisão de demissão por conduta também tipificada na legislação penal sobre drogas.
+- [Parecer nº 14.304](agemg-par-14-304.md) — Discricionariedade das decisões disciplinares à luz dos deveres profissionais do servidor.
+- [Parecer nº 14.303](agemg-par-14-303.md) — Conduta e deveres profissionais do servidor na decisão administrativo-disciplinar.
+- [Parecer nº 14.302](agemg-par-14-302.md) — Prova do fato alegado em pedido de revisão de demissão.
+- [Parecer nº 14.301](agemg-par-14-301.md) — Momento constitucionalmente previsto para requerer conversão de férias-prêmio em dinheiro.
+- [Parecer nº 14.300](agemg-par-14-300.md) — Prova de unicidade sindical para cobrança de contribuição de servidor público.
+- [Parecer nº 14.299](agemg-par-14-299.md) — Extensão a ex-servidores da Imprensa Oficial de despacho concedido em situação funcional distinta.
+- [Parecer nº 14.298](agemg-par-14-298.md) — Readmissão, ausência de vínculo de emprego e coisa julgada trabalhista.
+- [Parecer nº 14.297](agemg-par-14-297.md) — Contratação direta para fornecimento e instalação de cadeiras no Mineirão.
+- [Parecer nº 14.296](agemg-par-14-296.md) — Conversão de férias-prêmio em dinheiro após exoneração e irretroatividade da Constituição estadual.
+- [Parecer nº 14.295](agemg-par-14-295.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.294](agemg-par-14-294.md) — Efeitos de requerimento de conversão de férias-prêmio anterior à Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.293](agemg-par-14-293.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.292](agemg-par-14-292.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.291](agemg-par-14-291.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.290](agemg-par-14-290.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.289](agemg-par-14-289.md) — Conversão de férias-prêmio em dinheiro requerida antes da Emenda Constitucional estadual nº 18/1995.
+- [Parecer nº 14.288](agemg-par-14-288.md) — Renda per capita e ausência de fato novo em pedido de pensão.
+- [Parecer nº 14.287](agemg-par-14-287.md) — Auxílio-moradia a diretores da Copasa e vínculo de emprego prévio.
+- [Parecer nº 14.286](agemg-par-14-286.md) — Efetivação de substituto como oficial de registro civil na comarca de Andradas.
+- [Parecer nº 14.285](agemg-par-14-285.md) — Efetivação de escrevente substituta como oficial de registro de imóveis em Congonhas.
+- [Parecer nº 14.284](agemg-par-14-284.md) — Férias e terço constitucional de secretários de Estado e secretários adjuntos.
+- [Parecer nº 14.283](agemg-par-14-283.md) — Dependência econômica e fato novo em pedido de pensão.
+- [Parecer nº 14.282](agemg-par-14-282.md) — Efeitos jurídicos da readmissão e da reintegração.
+- [Parecer nº 14.281](agemg-par-14-281.md) — Distinção entre readmissão e reintegração no serviço público.
+- [Parecer nº 14.280](agemg-par-14-280.md) — Cancelamento por desuso de servidão administrativa para linhas de transmissão da Cemig.
+- [Parecer nº 14.279](agemg-par-14-279.md) — Pedido administrativo de indenização por ato já discutido judicialmente.
+- [Parecer nº 14.278](agemg-par-14-278.md) — Reclassificação remuneratória de servidor da Funed e requisitos de progressão.
+- [Parecer nº 14.277](agemg-par-14-277.md) — Acumulação de proventos de aposentadoria docente com vencimentos de dois cargos de professor.
+- [Parecer nº 14.276](agemg-par-14-276.md) — Acumulação de proventos de aposentadoria docente com vencimentos de dois cargos de professor.
+- [Parecer nº 14.275](agemg-par-14-275.md) — Acumulação de proventos de aposentadoria docente com vencimentos de dois cargos de professor.
+- [Parecer nº 14.274](agemg-par-14-274.md) — Tempestividade de reclamação sobre incorporação de honorários por vistoria de veículos aos proventos.
+- [Parecer nº 14.273](agemg-par-14-273.md) — Acumulação de proventos e vencimentos em vínculos de ajudante de serviços gerais.
+- [Parecer nº 14.272](agemg-par-14-272.md) — Acumulação de proventos e vencimentos após ingresso em cargo efetivo de ajudante de serviços gerais.
+- [Parecer nº 14.271](agemg-par-14-271.md) — Alcance da finalidade disciplinar da demissão de servidor.
+- [Parecer nº 14.270](agemg-par-14-270.md) — Revisão de demissão a bem do serviço público.
+- [Parecer nº 14.269](agemg-par-14-269.md) — Abandono de cargo de professora por faltas consecutivas após período de licença.
+
+## 2003
+
+- [Parecer nº 14.268](agemg-par-14-268.md) — Adequação jurídica ou encerramento de atividade explorada pela Polícia Civil em cumprimento de decisão judicial.
+- [Parecer nº 14.267](agemg-par-14-267.md) — Pagamento por fornecimento de alimentos a adolescentes recolhidos em delegacia.
+- [Parecer nº 14.266](agemg-par-14-266.md) — Incentivo de desempenho para servidores da Vigilância Sanitária em termo de ajuste e metas.
+- [Parecer nº 14.265](agemg-par-14-265.md) — Inclusão de multa moratória em contrato de serviços e produtos postais com os Correios.
+- [Parecer nº 14.264](agemg-par-14-264.md) — Acumulação de vencimentos de cargo docente e proventos de professor e inspetor municipal.
+- [Parecer nº 14.263](agemg-par-14-263.md) — Alienação de ações estaduais sem transferência de controle acionário.
+- [Parecer nº 14.262](agemg-par-14-262.md) — Acumulação de vencimentos de cargo docente e proventos de dois cargos de professor.
+- [Parecer nº 14.261](agemg-par-14-261.md) — Acumulação de vencimentos de orientadora educacional e proventos de analista de educação.
+- [Parecer nº 14.260](agemg-par-14-260.md) — Reintegração e aposentadoria após abandono de cargo ao fim de licença para interesses particulares.
+- [Parecer nº 14.259](agemg-par-14-259.md) — Cumulação de pensões pelo mesmo fato gerador.
+- [Parecer nº 14.258](agemg-par-14-258.md) — Isenção da taxa de segurança pública para laudo pericial e gratuidade da justiça.
+- [Parecer nº 14.257](agemg-par-14-257.md) — Submissão de autoridade policial à legalidade civil, penal e administrativa e à ética da corporação.
+- [Parecer nº 14.256](agemg-par-14-256.md) — Proposta de parcelamento de dívida de Berilo perante a Ruralminas.
+- [Parecer nº 14.255](agemg-par-14-255.md) — Contagem de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 após ingresso na carreira de carcereiro.
+- [Parecer nº 14.254](agemg-par-14-254.md) — Contagem recíproca de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 para adicionais.
+- [Parecer nº 14.253](agemg-par-14-253.md) — Contagem recíproca de serviço privado para adicionais de servidora designada.
+- [Parecer nº 14.252](agemg-par-14-252.md) — Restituição de imposto de renda retido sobre férias-prêmio convertidas em dinheiro.
+- [Parecer nº 14.251](agemg-par-14-251.md) — Tempestividade de reclamação ao Conselho de Administração de Pessoal.
+- [Parecer nº 14.250](agemg-par-14-250.md) — Vedação a desconto em folha de militar do Corpo de Bombeiros.
+- [Parecer nº 14.249](agemg-par-14-249.md) — Arguição de inconstitucionalidade sobre efetivação de substitutos de serventias extrajudiciais.
+- [Parecer nº 14.248](agemg-par-14-248.md) — Arguição de inconstitucionalidade sobre extinção de cargos de carcereiro e ingresso em outra carreira.
+- [Parecer nº 14.247](agemg-par-14-247.md) — Aperfeiçoamento de minuta padrão de edital de pregão, anexos e contrato.
+- [Parecer nº 14.246](agemg-par-14-246.md) — Patrocínio privado do programa Bombeiro Mirim e inexigibilidade de licitação.
+- [Parecer nº 14.245](agemg-par-14-245.md) — Dispensa de oficial substituto após posse da delegatária de registro civil em Salinas.
+- [Parecer nº 14.244](agemg-par-14-244.md) — Convênio para escolta pela Polícia Militar no transporte de valores do Banco Central.
+- [Parecer nº 14.243](agemg-par-14-243.md) — Restabelecimento de pensão de filha maior após perda da dependência econômica.
+- [Parecer nº 14.242](agemg-par-14-242.md) — Coisa julgada penal e efeitos administrativos da absolvição por participação insignificante.
+- [Parecer nº 14.241](agemg-par-14-241.md) — Reconsideração de demissão de carcereiro sem elementos novos.
+- [Parecer nº 14.240](agemg-par-14-240.md) — Revisão por abandono de cargo e licença para acompanhar cônjuge sem vínculo público.
+- [Parecer nº 14.239](agemg-par-14-239.md) — Revisão de parecer sobre readmissão antes da conclusão do processo administrativo.
+- [Parecer nº 14.238](agemg-par-14-238.md) — Lançamento em sistema de reajuste remuneratório reconhecido judicialmente.
+- [Parecer nº 14.237](agemg-par-14-237.md) — Natureza jurídica de entidade de caráter público e aplicação das regras de licitação.
+- [Parecer nº 14.236](agemg-par-14-236.md) — Edital de concorrência para alienação de lotes irrigáveis destinados à agropecuária e agroindústria.
+- [Parecer nº 14.235](agemg-par-14-235.md) — Acumulação de aposentadoria de notário ou registrador com proventos de professor público.
+- [Parecer Normativo nº 14.234](../par-norm/agemg-par-norm-14-234.md) — Aplicabilidade dos arts. 105 a 107 do ADCT estadual após a Emenda Constitucional nº 49.
+- [Parecer nº 14.233](agemg-par-14-233.md) — Pensão a filho com invalidez posterior ao óbito e dependência econômica.
+- [Parecer nº 14.232](agemg-par-14-232.md) — Autorização para reformar imóvel de terceiros utilizado pela Casa do Albergado Presidente João Pessoa.
+- [Parecer nº 14.231](agemg-par-14-231.md) — Contagem do período de aposentadoria por invalidez após reversão de ofício.
+- [Parecer nº 14.230](agemg-par-14-230.md) — Minuta de acordo setorial do Programa Mineiro de Produtividade no Habitat.
+- [Parecer nº 14.229](agemg-par-14-229.md) — Demarcação de imóveis estaduais e regularização de lavra por particular.
+- [Parecer nº 14.228](agemg-par-14-228.md) — Minutas de pregão e contrato para fornecimento de lanches.
+- [Parecer nº 14.227](agemg-par-14-227.md) — Minutas de pregão para locação de equipamentos de reprografia e serviços de manutenção.
+- [Parecer nº 14.226](agemg-par-14-226.md) — Natureza assistencial e recepção constitucional da pensão prevista na Lei Estadual nº 552/1949.
+- [Parecer nº 14.225](agemg-par-14-225.md) — Tempestividade de reclamação ao Conselho de Administração de Pessoal e coisa julgada administrativa.
+- [Parecer nº 14.224](agemg-par-14-224.md) — Direito de defesa em revisão de demissão de servidor em estágio probatório.
+- [Parecer nº 14.223](agemg-par-14-223.md) — Regulamento e edital de concurso para oficiais do Corpo de Bombeiros Militar.
+- [Parecer nº 14.222](agemg-par-14-222.md) — Avaliação e justificativa prévias ao leilão de veículos recuperáveis e irrecuperáveis.
+- [Parecer nº 14.221](agemg-par-14-221.md) — Contagem de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 para adicionais.
+- [Parecer nº 14.220](agemg-par-14-220.md) — Análise de minuta de edital de pregão presencial.
+- [Parecer nº 14.219](agemg-par-14-219.md) — Inclusão de irmã inválida como beneficiária quando existe dependente direto.
+- [Parecer nº 14.218](agemg-par-14-218.md) — Contraditório, ampla defesa e alegações de nulidade em revisão disciplinar.
+- [Parecer nº 14.217](agemg-par-14-217.md) — Restituição de imposto de renda retido sobre férias-prêmio convertidas em dinheiro.
+- [Parecer nº 14.216](agemg-par-14-216.md) — Restituição de imposto de renda retido sobre férias-prêmio convertidas em dinheiro.
+- [Parecer nº 14.215](agemg-par-14-215.md) — Restituição de imposto de renda retido sobre férias-prêmio convertidas em dinheiro.
+- [Parecer nº 14.214](agemg-par-14-214.md) — Efetivação de secretária de ensino médio sob o Estatuto do Magistério e comprovação dos requisitos.
+- [Parecer nº 14.213](agemg-par-14-213.md) — Extensão de enquadramento funcional a servidor aposentado sob a Lei Delegada nº 4/1985.
+- [Parecer nº 14.212](agemg-par-14-212.md) — Revisão de proventos com apostilamento de chefe de seção e verba incorporada.
+- [Parecer nº 14.211](agemg-par-14-211.md) — Argumentos de defesa em pedido de revisão especial de processo disciplinar.
+- [Parecer nº 14.210](agemg-par-14-210.md) — Nulidade de processo disciplinar com fundamento em despacho normativo da Secretaria de Recursos Humanos e Administração.
+- [Parecer nº 14.209](agemg-par-14-209.md) — Complementação de parecer aprovado em 16 de abril de 2003.
+- [Parecer nº 14.208](agemg-par-14-208.md) — Pensão ao marido por óbito anterior à Lei Estadual nº 13.455/2000.
+- [Parecer nº 14.207](agemg-par-14-207.md) — Irretroatividade da legislação estadual em pedido de pensão pelo marido.
+- [Parecer nº 14.206](agemg-par-14-206.md) — Pensão a dependentes de servidores municipais conveniados sob a Lei nº 9.717/1998.
+- [Parecer nº 14.205](agemg-par-14-205.md) — Coisa julgada em pedido de promoção de militar reformado.
+- [Parecer nº 14.204](agemg-par-14-204.md) — Investigação social de detetive aposentado em concurso para delegado.
+- [Parecer nº 14.203](agemg-par-14-203.md) — Abandono de cargo de delegado de Polícia Civil por faltas sem requerimento de licença.
+- [Parecer nº 14.202](agemg-par-14-202.md) — Prova de circunstâncias atenuantes em reconsideração disciplinar.
+- [Parecer nº 14.201](agemg-par-14-201.md) — Inclusão de multa de mora em contrato de serviços e produtos postais com os Correios.
+- [Parecer nº 14.200](agemg-par-14-200.md) — Convênio com o Cetec para aperfeiçoamento tecnológico de produtos de micro e pequenas empresas.
+- [Parecer nº 14.199](agemg-par-14-199.md) — Natureza do cargo de diretor de grupo escolar e mudanças na legislação estadual.
+- [Parecer nº 14.198](agemg-par-14-198.md) — Suspensão da quitação do saldo devedor de contratos habitacionais cobertos pelo FCVS.
+- [Parecer nº 14.197](agemg-par-14-197.md) — Destinação orçamentária de recursos da Fapemig a entidades de ensino e pesquisa.
+- [Parecer nº 14.196](agemg-par-14-196.md) — Minuta de convênio com a União para ampliar exportações mineiras.
+- [Parecer nº 14.195](agemg-par-14-195.md) — Regularidade de minuta de convênio para incremento das exportações estaduais.
+- [Parecer nº 14.194](agemg-par-14-194.md) — Revisão do equilíbrio econômico-financeiro de contratos de prestação de serviços após mudanças legais.
+- [Parecer nº 14.193](agemg-par-14-193.md) — Recomposição de preços e despesas indiretas em contrato administrativo e competência do DEOP.
+- [Parecer nº 14.192](agemg-par-14-192.md) — Contraditório, ampla defesa, isonomia e impessoalidade em concurso de provas e títulos da Polícia Civil.
+- [Parecer nº 14.191](agemg-par-14-191.md) — Contraditório, ampla defesa, isonomia e impessoalidade em concurso de provas e títulos da Polícia Civil.
+- [Parecer nº 14.190](agemg-par-14-190.md) — Contraditório, ampla defesa, isonomia e impessoalidade em concurso de provas e títulos da Polícia Civil.
+- [Parecer nº 14.189](agemg-par-14-189.md) — Contraditório, ampla defesa, isonomia e impessoalidade em concurso de provas e títulos da Polícia Civil.
+- [Parecer nº 14.188](agemg-par-14-188.md) — Minuta de acordo de cooperação técnica e financeira para obra em Belo Horizonte.
+- [Parecer nº 14.187](agemg-par-14-187.md) — Interpretação da Emenda Constitucional nº 29/2000 e validade dos atos regulamentares do Ministério da Saúde e do Conselho Nacional de Saúde.
+- [Parecer nº 14.186](agemg-par-14-186.md) — Tempestividade de reclamação sobre reajuste de servidora do DEOP.
+- [Parecer nº 14.185](agemg-par-14-185.md) — Requisitos legais para concessão de vale-transporte a servidor.
+- [Parecer nº 14.184](agemg-par-14-184.md) — Justificação de faltas, perícia médica e abandono de cargo.
+- [Parecer nº 14.183](agemg-par-14-183.md) — Continuidade de convênio, nova contratação e formalização de inadimplemento.
+- [Parecer nº 14.182](agemg-par-14-182.md) — Reequilíbrio de contrato após aumento do PIS e de encargos decorrentes de convenção coletiva.
+- [Parecer nº 14.181](agemg-par-14-181.md) — Prescrição quinquenal em recurso contra exclusão de militar e pedido de reintegração.
+- [Parecer nº 14.180](agemg-par-14-180.md) — Valoração pela comissão disciplinar de declarações colhidas no próprio processo policial civil.
+- [Parecer nº 14.179](agemg-par-14-179.md) — Pedido de anulação de ato punitivo.
+- [Parecer nº 14.178](agemg-par-14-178.md) — Aquisição municipal de imóveis com recursos estaduais para implantação de distritos industriais.
+- [Parecer nº 14.177](agemg-par-14-177.md) — Acumulação de cargos de assistente técnico de saúde e auxiliar de enfermagem.
+- [Parecer nº 14.176](agemg-par-14-176.md) — Retificações em edital e contrato de pregão para fornecimento e montagem de estandes.
+- [Parecer nº 14.175](agemg-par-14-175.md) — Acumulação de proventos de um cargo com vencimentos de dois cargos de professor.
+- [Parecer nº 14.174](agemg-par-14-174.md) — Análise de minutas de edital e contrato de pregão e alterações sugeridas.
+- [Parecer nº 14.173](agemg-par-14-173.md) — Composição do preço e dispensa de licitação em contrato de serviços com a MGS.
+- [Parecer nº 14.172](agemg-par-14-172.md) — Constitucionalidade da lei estadual sobre gratificação de desempenho e produtividade.
+- [Parecer nº 14.171](agemg-par-14-171.md) — Compensação entre dívida do FIND e crédito por recursos do FUNDIEST.
+- [Parecer nº 14.170](agemg-par-14-170.md) — Redução de jornada de servidor responsável por pessoa em tratamento especializado.
+- [Parecer nº 14.169](agemg-par-14-169.md) — Revisão de demissão por abandono após afastamento para acompanhar cônjuge durante estágio probatório.
+- [Parecer nº 14.168](agemg-par-14-168.md) — Requisitos de admissibilidade de recurso contra deliberação do Conselho de Administração de Pessoal.
+- [Parecer nº 14.167](agemg-par-14-167.md) — Revisão especial de processo disciplinar sobre fraude em exame de habilitação de motorista.
+- [Parecer nº 14.166](agemg-par-14-166.md) — Reembolso de remoção aérea de dependente pelo Ipsemg e ausência de fato novo.
+- [Parecer nº 14.165](agemg-par-14-165.md) — Revisão de demissão disciplinar de procurador da Fazenda estadual.
+- [Parecer nº 14.164](agemg-par-14-164.md) — Revisão de processo disciplinar por abandono de cargo e aplicação do Decreto nº 28.039/1988.
+- [Parecer nº 14.163](agemg-par-14-163.md) — Revisão de cancelamento de pensão de filha maior sem dependência econômica.
+- [Parecer nº 14.162](agemg-par-14-162.md) — Aplicação temporal das leis previdenciárias aos convênios entre Ipsemg e municípios.
+- [Parecer nº 14.161](agemg-par-14-161.md) — Previsão legal de gratificação por risco de contágio na remoção de cadáveres.
+- [Parecer nº 14.160](agemg-par-14-160.md) — Convênio com a Caixa Econômica Federal para viabilizar financiamentos habitacionais.
+- [Parecer nº 14.159](agemg-par-14-159.md) — Caracterização de convênio em termo de cooperação e parceria sem plano de trabalho.
+- [Parecer nº 14.158](agemg-par-14-158.md) — Exigência de concurso público para acesso a nível superior no magistério.
+- [Parecer nº 14.157](agemg-par-14-157.md) — Competência para criar Polícia Ambiental Militar.
+- [Parecer nº 14.156](agemg-par-14-156.md) — Ausência de plano de trabalho em minuta de cooperação técnica e científica.
+- [Parecer nº 14.155](agemg-par-14-155.md) — Instrumento para implantar plano de emergência rodoviária relativo a cargas perigosas na Fernão Dias.
+- [Parecer nº 14.154](agemg-par-14-154.md) — Contrato entre Fhemig e MGS para serviços de limpeza e higienização.
+- [Parecer nº 14.153](agemg-par-14-153.md) — Revisão especial em caso de concurso formal de crimes.
+- [Parecer nº 14.152](agemg-par-14-152.md) — Coisa julgada penal em revisão especial requerida por ex-policial civil.
+- [Parecer nº 14.151](agemg-par-14-151.md) — Concessão ou doação de veículo público a entidade assistencial.
+- [Parecer nº 14.150](agemg-par-14-150.md) — Minuta de protocolo de intenções para projetos-piloto de inclusão digital em Minas Gerais.
+- [Parecer nº 14.149](agemg-par-14-149.md) — Revisão de demissão disciplinar por falsidade documental.
+- [Parecer nº 14.148](agemg-par-14-148.md) — Prescrição e intenção de abandonar cargo em revisão de demissão após mudança para o exterior.
+- [Parecer nº 14.147](agemg-par-14-147.md) — Caracterização de serviços comuns como objeto de pregão.
+- [Parecer nº 14.146](agemg-par-14-146.md) — Avaliação e justificativa para leilão de imóvel e contratação de leiloeiro oficial.
+- [Parecer nº 14.145](agemg-par-14-145.md) — Protocolo de intenções para instalar fábrica de componentes de computadores em Pouso Alegre.
+- [Parecer nº 14.144](agemg-par-14-144.md) — Alienação de áreas irrigáveis e benfeitorias na segunda etapa do Projeto Jaíba.
+- [Parecer nº 14.143](agemg-par-14-143.md) — Convênio de cooperação para avaliação da infraestrutura regional de transportes.
+- [Parecer nº 14.142](agemg-par-14-142.md) — Aditamento de contrato de locação da administração fazendária de Ituiutaba.
+- [Parecer nº 14.141](agemg-par-14-141.md) — Recurso contra anulação de concorrência para exploração publicitária de espaços do Mineirão.
+- [Parecer nº 14.140](agemg-par-14-140.md) — Adequação legal de minuta padrão de edital de pregão para fornecimento de bens.
+- [Parecer nº 14.139](agemg-par-14-139.md) — Isenção de contribuição previdenciária de servidor que permanece em atividade após preencher requisitos para aposentadoria integral.
+- [Parecer nº 14.138](agemg-par-14-138.md) — Validade de deliberações sobre o orçamento anual do Funtrans.
+- [Parecer nº 14.137](agemg-par-14-137.md) — Concorrência para contratar agências de publicidade para a administração direta estadual.
+- [Parecer nº 14.136](agemg-par-14-136.md) — Cadastro de sociedade civil filantrópica como entidade de ação social.
+- [Parecer nº 14.135](agemg-par-14-135.md) — Restabelecimento de pensão sob a Lei Complementar estadual nº 64/2002.
+- [Parecer nº 14.134](agemg-par-14-134.md) — Inclusão de beneficiário e ausência de fato novo.
+- [Parecer nº 14.133](agemg-par-14-133.md) — Exigência de licitação para implantação do Minasrede pelo Detel.
+- [Parecer nº 14.132](agemg-par-14-132.md) — Convênio da Oficina-Escola para destinação de mobiliário escolar.
+- [Parecer nº 14.131](agemg-par-14-131.md) — Título declaratório de apostilamento e efetivação em função pública.
+- [Parecer nº 14.130](agemg-par-14-130.md) — Vigência da legislação estadual após a reforma administrativa de 2003.
+- [Parecer nº 14.129](agemg-par-14-129.md) — Arredondamento de saldo de dias para promoção na carreira.
+- [Parecer nº 14.128](agemg-par-14-128.md) — Pagamento retroativo por posicionamento de servidora aposentada no quadro geral de pessoal.
+- [Parecer nº 14.127](agemg-par-14-127.md) — Enquadramento de pesquisador da Fundação João Pinheiro como pesquisador pleno.
+- [Parecer nº 14.126](agemg-par-14-126.md) — Admissibilidade de revisão de demissão por abandono de cargo.
+- [Parecer nº 14.125](agemg-par-14-125.md) — Revisão de processo disciplinar por infração grave à Lei Orgânica da Polícia Civil.
+- [Parecer nº 14.124](agemg-par-14-124.md) — Recurso hierárquico contra suspensão de delegada responsável por presídio.
+- [Parecer nº 14.123](agemg-par-14-123.md) — Impedimento ou suspensão da prescrição de pensão de menor impúbere.
+- [Parecer nº 14.122](agemg-par-14-122.md) — Aditivo para revisão de contrato de prestação de serviços sob a Lei nº 8.666/1993.
+- [Parecer nº 14.121](agemg-par-14-121.md) — Contratação de consultoria para implantar sistema de acompanhamento de projeto de investimento no ensino médio.
+- [Parecer nº 14.120](agemg-par-14-120.md) — Pagamento administrativo de crédito submetido ao regime de precatórios.
+- [Parecer nº 14.119](agemg-par-14-119.md) — Exame psicológico em concurso de ingresso na carreira militar.
+- [Parecer nº 14.118](agemg-par-14-118.md) — Remoção ou cessão de servidor de autarquia em estágio probatório para acompanhar cônjuge.
+- [Parecer nº 14.117](agemg-par-14-117.md) — Exigência de concurso público para titularidade de serventia extrajudicial.
+- [Parecer nº 14.116](agemg-par-14-116.md) — Continuidade de gratificação após estabilização financeira em regime anterior.
+- [Parecer nº 14.115](agemg-par-14-115.md) — Motivação prévia da contratação direta por inexigibilidade de licitação.
+- [Parecer nº 14.114](agemg-par-14-114.md) — Revisão de proventos proporcionais em aposentadoria por invalidez e hipóteses legais de integralidade.
+- [Parecer nº 14.113](agemg-par-14-113.md) — Efeito suspensivo de recurso contra demissão de militar sob tratamento psiquiátrico.
+- [Parecer nº 14.112](agemg-par-14-112.md) — Revisão de aposentadoria de diretor escolar, escolaridade e apostilamento.
+- [Parecer nº 14.111](agemg-par-14-111.md) — Contagem de serviço privado anterior à Emenda Constitucional estadual nº 9/1993 após ingresso como perito criminal.
+- [Parecer nº 14.110](agemg-par-14-110.md) — Exame de regularidade de minutas de convênio e contrato.
+- [Parecer nº 14.109](agemg-par-14-109.md) — Minuta de convite para fornecimento de café à Secretaria de Educação.
+- [Parecer nº 14.108](agemg-par-14-108.md) — Convite para aquisição de material de escritório para a 42ª Superintendência Regional de Ensino.
+- [Parecer nº 14.107](agemg-par-14-107.md) — Convites para fornecimento de combustível e manutenção de veículos da 41ª Superintendência Regional de Ensino.
+- [Parecer nº 14.106](agemg-par-14-106.md) — Convite para manutenção de veículos da 22ª Superintendência Regional de Ensino.
+- [Parecer nº 14.105](agemg-par-14-105.md) — Convite para locação de copiadoras para a 42ª Superintendência Regional de Ensino.
+- [Parecer nº 14.104](agemg-par-14-104.md) — Convite para fornecimento de água mineral à 42ª Superintendência Regional de Ensino.
+- [Parecer nº 14.103](agemg-par-14-103.md) — Convite para fornecimento de gasolina e lubrificante à 34ª Superintendência Regional de Ensino.
+- [Parecer nº 14.102](agemg-par-14-102.md) — Legalidade de edital de convite para compra de papel com entrega imediata.
+- [Parecer nº 14.101](agemg-par-14-101.md) — Minuta de contrato de manutenção de informática da Superintendência Regional de Ensino de Divinópolis.
+- [Parecer nº 14.100](agemg-par-14-100.md) — Compatibilidade da Lei Delegada nº 46/2000 com o art. 37, XIV, da Constituição Federal.
+- [Parecer nº 14.099](agemg-par-14-099.md) — Minuta de convênio de cooperação técnica sem aumento de despesas.
+- [Parecer Normativo nº 14.098](../par-norm/agemg-par-norm-14-098.md) — Renúncia de aposentadoria e princípios da legalidade e da moralidade.
+- [Parecer nº 14.097](agemg-par-14-097.md) — Minuta de contrato de serviços de capina e limpeza.
+- [Parecer nº 14.096](agemg-par-14-096.md) — Convite para fornecimento de combustível e lubrificantes e lavagem de veículos.
+- [Parecer nº 14.095](agemg-par-14-095.md) — Delegação e subdelegação de competência por secretário de Estado.
+- [Parecer nº 14.094](agemg-par-14-094.md) — Revisão de minutas de convite por menor preço para contrato de fornecimento continuado.
+- [Parecer nº 14.093](agemg-par-14-093.md) — Efeitos de condenação penal sobre demissão e aposentadoria de policial.
+- [Parecer nº 14.092](agemg-par-14-092.md) — Enquadramento de servidores na carreira da Defensoria Pública pela Lei Complementar nº 65/2003.
+- [Parecer nº 14.091](agemg-par-14-091.md) — Apostilamento após transformações de cargos da Imprensa Oficial.
+- [Parecer nº 14.090](agemg-par-14-090.md) — Recurso e revisão de ato punitivo da Polícia Militar.
+- [Parecer nº 14.089](agemg-par-14-089.md) — Natureza indenizatória da pensão acidentária.
+- [Parecer nº 14.088](agemg-par-14-088.md) — Convênio entre Caixa, Estado e Cohab para viabilizar o Programa de Subsídio à Habitação.
+- [Parecer nº 14.087](agemg-par-14-087.md) — Minuta de aditivo ao convênio entre Minas Gerais e Buenópolis.
+- [Parecer nº 14.086](agemg-par-14-086.md) — Minuta de aditivo ao convênio entre Minas Gerais e Ponto dos Volantes.
+- [Parecer nº 14.085](agemg-par-14-085.md) — Minuta de aditivo ao convênio entre Minas Gerais e Serranópolis de Minas.
+- [Parecer nº 14.084](agemg-par-14-084.md) — Minuta de aditivo ao convênio entre Minas Gerais e Vieiras.
+- [Parecer nº 14.083](agemg-par-14-083.md) — Minuta de aditivo ao convênio entre Minas Gerais e Pratinha.
+- [Parecer nº 14.082](agemg-par-14-082.md) — Minuta de aditivo ao convênio entre Minas Gerais e Caetanópolis.
+- [Parecer nº 14.081](agemg-par-14-081.md) — Minutas de edital e contrato para serviços de reprografia e encadernação.
+- [Parecer nº 14.080](agemg-par-14-080.md) — Minuta de convite para aquisição de água mineral ou potável pela Secretaria de Educação.
+- [Parecer nº 14.079](agemg-par-14-079.md) — Aditivo a convênio educacional com Minduri.
+- [Parecer nº 14.078](agemg-par-14-078.md) — Convênio para continuidade de ações educacionais e funcionamento de Centro de Educação Continuada.
+- [Parecer nº 14.077](agemg-par-14-077.md) — Convênio para continuidade de ações educacionais e funcionamento de Centro de Educação Continuada.
+- [Parecer nº 14.076](agemg-par-14-076.md) — Convênio para continuidade de ações educacionais e funcionamento de Centro de Educação Continuada.
+- [Parecer nº 14.075](agemg-par-14-075.md) — Convênio para reforma da Escola Estadual José Severino Filho em São João Batista do Glória.
+- [Parecer nº 14.074](agemg-par-14-074.md) — Convênio para manutenção do curso técnico de agropecuária da Escola Estadual Regina Pacis em Raul Soares.
+- [Parecer nº 14.073](agemg-par-14-073.md) — Recurso sobre estabilidade constitucional.
+- [Parecer nº 14.072](agemg-par-14-072.md) — Substituição de concessão de direito real de uso de salas comerciais por permissão de uso.
+- [Parecer nº 14.071](agemg-par-14-071.md) — Aditivo a convênio educacional com a Fundep e interveniência da Funai e do IEF.
+- [Parecer nº 14.070](agemg-par-14-070.md) — Dispensa por valor para fornecimento de combustível à Superintendência Regional de Ensino de São Sebastião do Paraíso.
+- [Parecer nº 14.069](agemg-par-14-069.md) — Competência para ceder imóvel municipal ocupado por escola estadual em Sabinópolis.
+- [Parecer nº 14.068](agemg-par-14-068.md) — Competência do Detran e autoexecutoriedade das penalidades de suspensão ou cassação do direito de dirigir.
+- [Parecer nº 14.067](agemg-par-14-067.md) — Adequação legal de minutas de tomada de preços para serviços de engenharia.
+- [Parecer nº 14.066](agemg-par-14-066.md) — Revisão de suspensão de professoras por apresentação de diplomas falsos.
+- [Parecer nº 14.065](agemg-par-14-065.md) — Requisitos e justificativas para prorrogação e acréscimo contratual.
+- [Parecer nº 14.064](agemg-par-14-064.md) — Minuta de convênio para financiar a aquisição de veículos de transporte escolar.
+- [Parecer nº 14.063](agemg-par-14-063.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.062](agemg-par-14-062.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.061](agemg-par-14-061.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.060](agemg-par-14-060.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.059](agemg-par-14-059.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.058](agemg-par-14-058.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.057](agemg-par-14-057.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.056](agemg-par-14-056.md) — Minuta de convênio para melhoria e expansão da rede escolar.
+- [Parecer nº 14.055](agemg-par-14-055.md) — Minuta de convênio para financiar a aquisição de veículos de transporte escolar.
+- [Parecer nº 14.054](agemg-par-14-054.md) — Minuta de convênio para financiar a aquisição de veículos de transporte escolar.
+- [Parecer nº 14.053](agemg-par-14-053.md) — Minuta de convênio para financiar a aquisição de veículos de transporte escolar.
+- [Parecer nº 14.052](agemg-par-14-052.md) — Minuta de convênio para financiar a aquisição de veículos de transporte escolar.
+- [Parecer nº 14.051](agemg-par-14-051.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.050](agemg-par-14-050.md) — Dispensa de licitação para fornecimento de água mineral.
+- [Parecer nº 14.049](agemg-par-14-049.md) — Minuta de aditivo contratual entre Minas Gerais e a Fundação TV Minas Cultural e Educativa.
+- [Parecer nº 14.048](agemg-par-14-048.md) — Minuta de aditivo ao convênio entre Minas Gerais e a Fundação Helena Antipoff.
+- [Parecer nº 14.047](agemg-par-14-047.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.046](agemg-par-14-046.md) — Minuta de aditivo contratual entre Minas Gerais e Sousamachado Equipamentos.
+- [Parecer nº 14.045](agemg-par-14-045.md) — Minuta de convênio para aquisição de carteiras escolares.
+- [Parecer nº 14.044](agemg-par-14-044.md) — Recurso administrativo contra cancelamento de pensão do Ipsemg.
+- [Parecer nº 14.043](agemg-par-14-043.md) — Cláusula sobre o caráter condicional de protocolo de intenções e a futura celebração de contratos.
+- [Parecer nº 14.042](agemg-par-14-042.md) — Aditivo sobre aumento do preço de fornecimento de gás à Secretaria de Educação.
+- [Parecer nº 14.041](agemg-par-14-041.md) — Ajustes em minutas de editais e contratos de carta-convite.
+- [Parecer nº 14.040](agemg-par-14-040.md) — Ajustes em minuta de edital de carta-convite.
+- [Parecer nº 14.039](agemg-par-14-039.md) — Dispensa de licitação para contratar serviços de provedor de internet.
+- [Parecer nº 14.038](agemg-par-14-038.md) — Aditivo para aumento de serviços de manutenção e monitoramento de sistema de segurança.
+- [Parecer nº 14.037](agemg-par-14-037.md) — Minuta de aditivo ao convênio entre Minas Gerais e Jordânia.
+- [Parecer nº 14.036](agemg-par-14-036.md) — Minuta de aditivo ao convênio entre Minas Gerais e Claro de Poções.
+- [Parecer nº 14.035](agemg-par-14-035.md) — Dispensa de licitação para monitoramento de sistema de segurança.
+- [Parecer nº 14.034](agemg-par-14-034.md) — Minuta de aditivo contratual entre Minas Gerais e a Prestobat.
+- [Parecer nº 14.033](agemg-par-14-033.md) — Minuta de aditivo ao contrato entre Minas Gerais e a Imprensa Oficial.
+- [Parecer nº 14.032](agemg-par-14-032.md) — Aditivo para alterar o local de execução da obra prevista em convênio com Três Pontas.
+- [Parecer nº 14.031](agemg-par-14-031.md) — Convalidação de licitação, direitos dos licitantes e vantagem para o erário.
+- [Parecer nº 14.030](agemg-par-14-030.md) — Exercício simultâneo de cargo de agente político e presidência de subsidiária.
+- [Parecer nº 14.029](agemg-par-14-029.md) — Minuta de aditivo a convênio com Alvarenga.
+- [Parecer nº 14.028](agemg-par-14-028.md) — Minuta de aditivo a convênio com São Francisco.
+- [Parecer nº 14.027](agemg-par-14-027.md) — Minuta de aditivo a convênio com Desterro de Entre Rios.
+- [Parecer nº 14.026](agemg-par-14-026.md) — Minuta de aditivo a convênio com Vargem Bonita.
+- [Parecer nº 14.025](agemg-par-14-025.md) — Minuta de aditivo a convênio com São João do Manhuaçu.
+- [Parecer nº 14.024](agemg-par-14-024.md) — Minuta de aditivo a convênio com Santo Antônio do Itambé.
+- [Parecer nº 14.023](agemg-par-14-023.md) — Minuta de aditivo a convênio com Capelinha.
+- [Parecer nº 14.022](agemg-par-14-022.md) — Minuta de aditivo a convênio com Leandro Ferreira.
+- [Parecer nº 14.021](agemg-par-14-021.md) — Minuta de aditivo a convênio com Monte Santo de Minas.
+- [Parecer nº 14.020](agemg-par-14-020.md) — Minuta de aditivo a convênio com Dom Joaquim.
+- [Parecer nº 14.019](agemg-par-14-019.md) — Minuta de aditivo a convênio com Carnaíba.
+- [Parecer nº 14.018](agemg-par-14-018.md) — Minuta de aditivo a convênio com Dona Euzébia.
+- [Parecer nº 14.017](agemg-par-14-017.md) — Minuta de aditivo a convênio com Catas Altas da Noruega.
+- [Parecer nº 14.016](agemg-par-14-016.md) — Minuta de aditivo a convênio com a Secretaria de Transportes e Obras Públicas e o DEOP.
+- [Parecer nº 14.015](agemg-par-14-015.md) — Exame de minuta de aditivo contratual da Secretaria de Educação.
+- [Parecer nº 14.014](agemg-par-14-014.md) — Análise de legalidade de minuta de aditivo contratual da Secretaria de Educação.
+- [Parecer nº 14.013](agemg-par-14-013.md) — Minuta de aditivo ao contrato estadual nº 01/2001.
+- [Parecer nº 14.012](agemg-par-14-012.md) — Minuta de aditivo a convênio estadual com a Associação Regional Escola Família Agrícola de Campo Florido.
+- [Parecer nº 14.011](agemg-par-14-011.md) — Minuta de aditivo a convênio estadual com Bela Vista de Minas.
+- [Parecer nº 14.010](agemg-par-14-010.md) — Minuta de aditivo a convênio estadual com Santana dos Montes.
+- [Parecer nº 14.009](agemg-par-14-009.md) — Minuta de aditivo a convênio estadual com Piranguinho.
+- [Parecer nº 14.008](agemg-par-14-008.md) — Minuta de aditivo a convênio estadual com Santa Cruz do Escalvado.
+- [Parecer nº 14.007](agemg-par-14-007.md) — Minuta de aditivo a convênio estadual com Itacarambi.
+- [Parecer nº 14.006](agemg-par-14-006.md) — Minuta de aditivo a convênio estadual com Serro.
+- [Parecer nº 14.005](agemg-par-14-005.md) — Minuta de aditivo a convênio estadual com Taiobeiras.
+- [Parecer nº 14.004](agemg-par-14-004.md) — Minuta de aditivo a convênio estadual com Jequitibá.
+- [Parecer nº 14.003](agemg-par-14-003.md) — Minuta de aditivo a convênio estadual com Carvalhos.
+- [Parecer nº 14.002](agemg-par-14-002.md) — Minuta de aditivo a convênio estadual com Dores do Touro.
+- [Parecer nº 14.001](agemg-par-14-001.md) — Minuta de aditivo a convênio estadual com Ferros.
+- [Parecer nº 14.000](agemg-par-14-000.md) — Minuta de aditivo a convênio estadual com Mata Verde.
+- [Parecer nº 13.999](agemg-par-13-999.md) — Minuta de aditivo a convênio estadual com Brás Pires.
+- [Parecer nº 13.998](agemg-par-13-998.md) — Minuta de aditivo a convênio estadual com Itaúna.
+- [Parecer nº 13.997](agemg-par-13-997.md) — Minuta de aditivo a convênio estadual com Cabeceira Grande.
+- [Parecer nº 13.996](agemg-par-13-996.md) — Minuta de aditivo a convênio estadual com Itacambira.
+- [Parecer nº 13.995](agemg-par-13-995.md) — Minuta de aditivo a convênio estadual com Salinas.
+- [Parecer nº 13.994](agemg-par-13-994.md) — Minuta de aditivo a convênio estadual com Pavão.
+- [Parecer nº 13.993](agemg-par-13-993.md) — Minuta de aditivo a convênio estadual com Salinas.
+- [Parecer nº 13.992](agemg-par-13-992.md) — Minuta de aditivo a convênio estadual com Patos de Minas.
+- [Parecer nº 13.991](agemg-par-13-991.md) — Minuta de aditivo a convênio estadual com Santana do Pirapama.
+- [Parecer nº 13.990](agemg-par-13-990.md) — Remoção de policial civil para acompanhar cônjuge.
+- [Parecer nº 13.989](agemg-par-13-989.md) — Continuidade dos serviços de telefonia após o fim do contrato e dispensa de licitação.
+- [Parecer nº 13.988](agemg-par-13-988.md) — Minuta de aditivo a convênio estadual com Itabira.
+- [Parecer nº 13.987](agemg-par-13-987.md) — Minuta de aditivo a convênio estadual com Santa Cruz do Escalvado.
+- [Parecer nº 13.986](agemg-par-13-986.md) — Minuta de aditivo a convênio estadual com Pavão.
+- [Parecer nº 13.985](agemg-par-13-985.md) — Minuta de aditivo a convênio estadual com Bias Fortes.
+- [Parecer nº 13.984](agemg-par-13-984.md) — Minuta de aditivo a convênio estadual com Laranjal.
+- [Parecer nº 13.983](agemg-par-13-983.md) — Minuta de aditivo a convênio estadual com Resende Costa.
+- [Parecer nº 13.982](agemg-par-13-982.md) — Minuta de aditivo a convênio estadual com Boa Esperança.
+- [Parecer nº 13.981](agemg-par-13-981.md) — Minuta de aditivo a convênio estadual com Goiabeiras.
+- [Parecer nº 13.980](agemg-par-13-980.md) — Minuta de aditivo a convênio estadual com Uberlândia.
+- [Parecer nº 13.979](agemg-par-13-979.md) — Minuta de aditivo a convênio estadual com Lagoa Santa.
+- [Parecer nº 13.978](agemg-par-13-978.md) — Minuta de aditivo a convênio estadual com Rio Doce.
+- [Parecer nº 13.977](agemg-par-13-977.md) — Minuta de aditivo a convênio estadual com Vieiras.
+- [Parecer nº 13.976](agemg-par-13-976.md) — Minuta de aditivo a convênio estadual com Itabira.
+- [Parecer nº 13.975](agemg-par-13-975.md) — Minuta de aditivo a convênio estadual com Crisólita.
+- [Parecer nº 13.974](agemg-par-13-974.md) — Minuta de aditivo a convênio estadual com Pratápolis.
+- [Parecer nº 13.973](agemg-par-13-973.md) — Minuta de aditivo a convênio estadual com Nova Módica.
+- [Parecer nº 13.972](agemg-par-13-972.md) — Minuta de aditivo a convênio estadual com Tabuleiro.
+- [Parecer nº 13.971](agemg-par-13-971.md) — Minuta de aditivo a convênio estadual com Piranga.
+- [Parecer nº 13.970](agemg-par-13-970.md) — Minuta de aditivo a convênio estadual com Betim.
+- [Parecer nº 13.969](agemg-par-13-969.md) — Minuta de aditivo a convênio estadual com Marliéria.
+- [Parecer nº 13.968](agemg-par-13-968.md) — Minuta de aditivo a convênio estadual com o Parque Aeronáutico de Lagoa Santa.
+- [Parecer nº 13.967](agemg-par-13-967.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.966](agemg-par-13-966.md) — Minuta de aditivo a convênio com a Associação da Escola Família Agrícola Chico Mendes, de Conselheiro Pena.
+- [Parecer nº 13.965](agemg-par-13-965.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.964](agemg-par-13-964.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.963](agemg-par-13-963.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.962](agemg-par-13-962.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.961](agemg-par-13-961.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.960](agemg-par-13-960.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.959](agemg-par-13-959.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.958](agemg-par-13-958.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.957](agemg-par-13-957.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.956](agemg-par-13-956.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.955](agemg-par-13-955.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.954](agemg-par-13-954.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.953](agemg-par-13-953.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.952](agemg-par-13-952.md) — Exame de minuta de aditivo ao contrato estadual nº 62.1.1.0070/2002.
+- [Parecer nº 13.951](agemg-par-13-951.md) — Minuta de aditivo a contrato estadual com a Faculdade do Noroeste de Minas.
+- [Parecer nº 13.950](agemg-par-13-950.md) — Minuta de aditivo a contrato estadual com a Fundação Mineira de Educação e Cultura.
+- [Parecer nº 13.949](agemg-par-13-949.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.948](agemg-par-13-948.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.947](agemg-par-13-947.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.946](agemg-par-13-946.md) — Minuta de aditivo a contrato estadual com a Faculdade de Filosofia, Ciências e Letras de Carangola.
+- [Parecer nº 13.945](agemg-par-13-945.md) — Minuta de aditivo a convênio estadual com a Fundação de Ensino Superior de Passos.
+- [Parecer nº 13.944](agemg-par-13-944.md) — Minuta de aditivo a convênio estadual com a Universidade Federal de Juiz de Fora.
+- [Parecer nº 13.943](agemg-par-13-943.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.942](agemg-par-13-942.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.941](agemg-par-13-941.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.940](agemg-par-13-940.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.939](agemg-par-13-939.md) — Minuta de aditivo a contrato da Secretaria de Estado da Educação relativo ao Curso Normal Superior.
+- [Parecer nº 13.838](agemg-par-13-838.md) — Dependência econômica perante o IPSEMG de companheira de segurado falecido.
+- [Parecer nº 13.837](agemg-par-13-837.md) — Reconsideração de decisão do governador em recurso hierárquico especial relacionado à Deliberação nº 4808/2001.
+- [Parecer nº 13.836](agemg-par-13-836.md) — Revisão de processo disciplinar por abandono de cargo com pedido de exoneração acolhido.
+- [Parecer nº 13.835](agemg-par-13-835.md) — Revisão de demissão disciplinar diante de absolvição penal por insuficiência de provas.
+- [Parecer nº 13.834](agemg-par-13-834.md) — Revisão de despacho do governador relativo ao Parecer nº 12.969/2002.
+- [Parecer nº 13.833](agemg-par-13-833.md) — Possibilidade de expulsão de estrangeiro residente por declarações à imprensa sobre a Polícia Civil mineira.
+- [Parecer nº 13.832](agemg-par-13-832.md) — Cessão gratuita de uso de bens móveis à PRODEMGE.
+- [Parecer nº 13.831](agemg-par-13-831.md) — Contribuição previdenciária de militares inativos que exercem cargo civil.
+- [Parecer nº 13.830](agemg-par-13-830.md) — Repasse ao Estado de aumento do PIS suportado por prestadora privada de serviços.
+- [Parecer nº 13.829](agemg-par-13-829.md) — Minuta de contrato de fornecimento de combustíveis e lubrificantes.
+- [Parecer nº 13.828](agemg-par-13-828.md) — Aditivo a convênio de adjunção com Marilac para abranger um segundo cargo.
+- [Parecer nº 13.827](agemg-par-13-827.md) — Adequação da denominação de contratos de prestação de serviços ao objeto das minutas.
+- [Parecer nº 13.826](agemg-par-13-826.md) — Minuta de aditivo a contrato de prestação de serviços da 1ª Superintendência Regional de Ensino de Belo Horizonte.
+- [Parecer nº 13.825](agemg-par-13-825.md) — Dispensa de licitação para serviço de alarme e vinculação do contrato à proposta e ao ato autorizativo.
+- [Parecer nº 13.824](agemg-par-13-824.md) — Minutas de convite e contrato para fornecimento de combustíveis, lubrificantes e filtros.
+- [Parecer nº 13.823](agemg-par-13-823.md) — Dispensa de licitação para fornecimento de gasolina e vinculação do contrato à proposta e ao ato autorizativo.
+- [Parecer nº 13.822](agemg-par-13-822.md) — Requisitos para licitar e contratar aquisição de bens no PROEP em convênio com a União e participação do BID.
+- [Parecer nº 13.821](agemg-par-13-821.md) — Continuidade dos contratos de publicidade após a Lei Delegada nº 49/2003 e sucessão pela Secretaria de Estado de Governo.
+- [Parecer nº 13.820](agemg-par-13-820.md) — Uso de protocolo de intenções em lugar de memorando de entendimentos em negociação administrativa.
+- [Parecer nº 13.819](agemg-par-13-819.md) — Alteração das condições de contribuição financeira da KfW ao Promata-MG.
+- [Parecer nº 13.818](agemg-par-13-818.md) — Delegação do 4º Ofício de Registro de Imóveis de Belo Horizonte no concurso regido pelo Edital nº 001/99 do TJMG.
+- [Parecer nº 13.817](agemg-par-13-817.md) — Minutas padrão de convênios de cooperação para universalizar e melhorar a educação básica.
+- [Parecer nº 13.816](agemg-par-13-816.md) — Revisão contratual por variação cambial e caracterização do risco empresarial.
+- [Parecer nº 13.815](agemg-par-13-815.md) — Revisão contratual por variação cambial e caracterização do risco empresarial.
+- [Parecer nº 13.814](agemg-par-13-814.md) — Revisão de suspensão disciplinar aplicada após sindicância sobre conduta contra estagiário.
+- [Parecer nº 13.813](agemg-par-13-813.md) — Revisão de demissão de fiscal por solicitação de propina.
+- [Parecer nº 13.812](agemg-par-13-812.md) — Revisão de ato demissório e discricionariedade disciplinar.
+- [Parecer nº 13.811](agemg-par-13-811.md) — Cômputo de serviço na iniciativa privada para adicionais e tempestividade de reclamação ao CAP.
+- [Parecer nº 13.810](agemg-par-13-810.md) — Gratificação por pós-graduação em recurso contra a Deliberação CAP nº 5588/2002.
+- [Parecer nº 13.809](agemg-par-13-809.md) — Licitação de serviços audiovisuais para o PROMED no Convênio nº 150/2001.
+- [Parecer nº 13.808](agemg-par-13-808.md) — Licitação e contratação de bens para o PROEP em convênio com a União.
+- [Parecer nº 13.807](agemg-par-13-807.md) — Comprovação da majoração de preço para reequilíbrio de contrato de fornecimento.
+- [Parecer nº 13.806](agemg-par-13-806.md) — Acumulação de proventos militares com vencimentos de função pública.
+- [Parecer nº 13.805](agemg-par-13-805.md) — Movimentação do FGTS após fim do mandato de presidente da Minas Caixa.
+- [Parecer nº 13.804](agemg-par-13-804.md) — Motivação da revisão de ofício de atos administrativos.
+- [Parecer nº 13.803](agemg-par-13-803.md) — Licitação e contratação de serviços para reforma da educação profissional.
+- [Parecer nº 13.802](agemg-par-13-802.md) — Licitação e contratação de serviços para reforma da educação profissional.
+- [Parecer nº 13.801](agemg-par-13-801.md) — Defesa administrativa e ação judicial contra lançamento de débito previdenciário.
+- [Parecer nº 13.800](agemg-par-13-800.md) — Revisão de parecer sobre alteração de valores de repasse em convênio.
+- [Parecer nº 13.799](agemg-par-13-799.md) — Alteração do preço unitário por aditivo a contrato celebrado por dispensa de licitação.
+- [Parecer nº 13.798](agemg-par-13-798.md) — Contribuições sociais ao INSS.
+- [Parecer nº 13.797](agemg-par-13-797.md) — Titularidade exclusiva para transferência de imóvel quitado vinculado à extinta Minas Caixa.
+- [Parecer nº 13.796](agemg-par-13-796.md) — Pensão especial a filho maior interditado e incapacidade na data do óbito.
+- [Parecer nº 13.795](agemg-par-13-795.md) — Motivação da revisão de ofício de atos administrativos.
+- [Parecer nº 13.794](agemg-par-13-794.md) — Revisão de ato demissório e discricionariedade disciplinar.
+- [Parecer nº 13.793](agemg-par-13-793.md) — Revisão de ato demissório e discricionariedade disciplinar.
+- [Parecer nº 13.792](agemg-par-13-792.md) — Ampla defesa e iniciativa probatória em processo disciplinar.
+- [Parecer nº 13.791](agemg-par-13-791.md) — Transposição de vínculo funcional em recurso sobre a Deliberação CAP nº 5.466.
+- [Parecer nº 13.784](agemg-par-13-784.md) — Minuta de edital de concorrência para aquisição de medicamentos.
+- [Parecer nº 13.774](agemg-par-13-774.md) — Enquadramento de servidor exonerado a pedido que ingressa por novo concurso.
+- [Parecer nº 13.773](agemg-par-13-773.md) — Revisão de demissão por abandono reiterado de cargo.
+- [Parecer nº 13.772](agemg-par-13-772.md) — Revisão de demissão de auxiliar de educação por abandono de cargo.
+- [Parecer nº 13.771](agemg-par-13-771.md) — Revisão de demissão de ajudante de serviços gerais por abandono de cargo.
+- [Parecer nº 13.770](agemg-par-13-770.md) — Ausência de fatos ou circunstâncias que justifiquem revisão disciplinar.
+- [Parecer nº 13.769](agemg-par-13-769.md) — Revisão de deliberações do CAP à luz de pareceres da PGE.
+- [Parecer nº 13.768](agemg-par-13-768.md) — Justificativa para prorrogar contrato de serviços com a MGS.
+- [Parecer nº 13.767](agemg-par-13-767.md) — Reexame da prestação de contas do Convênio nº 293/1998 sobre escolas rurais.
+- [Parecer nº 13.766](agemg-par-13-766.md) — Retenção de cartuchos falsificados adquiridos por tomada de preços e comunicação ao Ministério Público.
+- [Parecer nº 13.765](agemg-par-13-765.md) — Alienação e avaliação de imóveis adjudicados judicialmente.
+- [Parecer nº 13.764](agemg-par-13-764.md) — Conflitos entre normas de procedimento do pregão.
+- [Parecer nº 13.763](agemg-par-13-763.md) — Revisão de edital de pregão eletrônico.
+- [Parecer nº 13.762](agemg-par-13-762.md) — Preferência de precatório alimentar e ordem cronológica de pagamento.
+- [Parecer nº 13.761](agemg-par-13-761.md) — Responsabilidade por contribuições a conselhos profissionais no Corpo de Bombeiros.
+- [Parecer nº 13.760](agemg-par-13-760.md) — Carta-convite para contratar manutenção de tanque de treinamento de mergulhadores.
+- [Parecer nº 13.759](agemg-par-13-759.md) — Minuta de aditivo contratual entre a Secretaria de Estado da Educação e a Giltec.
+- [Parecer nº 13.758](agemg-par-13-758.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.0002/2001.
+- [Parecer nº 13.757](agemg-par-13-757.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.0057/1998.
+- [Parecer nº 13.756](agemg-par-13-756.md) — Aditivo a convênio da Secretaria de Estado da Educação com Congonhas.
+- [Parecer nº 13.755](agemg-par-13-755.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.1325/2001.
+- [Parecer nº 13.754](agemg-par-13-754.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.1208/2002.
+- [Parecer nº 13.753](agemg-par-13-753.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.1322/2001.
+- [Parecer nº 13.752](agemg-par-13-752.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.0018/2001.
+- [Parecer nº 13.751](agemg-par-13-751.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.1787/200.
+- [Parecer nº 13.750](agemg-par-13-750.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.1795/2000.
+- [Parecer nº 13.749](agemg-par-13-749.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.47/2002.
+- [Parecer nº 13.748](agemg-par-13-748.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.0082/2001.
+- [Parecer nº 13.747](agemg-par-13-747.md) — Minuta de prorrogação do convênio identificado no catálogo como nº 62.1.3.941/2002.
+- [Parecer nº 13.746](agemg-par-13-746.md) — Aditivo a convênio estadual com Piranga.
+- [Parecer nº 13.745](agemg-par-13-745.md) — Aditivo a convênio estadual com Minas Novas.
+- [Parecer nº 13.744](agemg-par-13-744.md) — Aditivo contratual entre a Secretaria de Estado da Educação e a Reprocópia.
+- [Parecer nº 13.743](agemg-par-13-743.md) — Exame de três minutas de aditivo ao Contrato nº 002/2001.
+- [Parecer nº 13.742](agemg-par-13-742.md) — Aditivo a convênio estadual com Vieiras.
+- [Parecer nº 13.741](agemg-par-13-741.md) — Exame de aditivo ao Convênio nº 62.1.3.1215/2003.
+- [Parecer nº 13.740](agemg-par-13-740.md) — Aditivo a convênio estadual com Santa Cruz do Escalvado.
+- [Parecer nº 13.739](agemg-par-13-739.md) — Aditivo a convênio estadual com Pratápolis.
+- [Parecer nº 13.738](agemg-par-13-738.md) — Aditivo a convênio estadual com Crisólita.
+- [Parecer nº 13.737](agemg-par-13-737.md) — Aditivo a convênio estadual com Betim.
+- [Parecer nº 13.736](agemg-par-13-736.md) — Aditivo a convênio estadual com Nova Módica.
+- [Parecer nº 13.735](agemg-par-13-735.md) — Aditivo a convênio estadual com a Universidade Federal de Juiz de Fora.
+- [Parecer nº 13.734](agemg-par-13-734.md) — Aditivo a convênio estadual com Boa Esperança.
+- [Parecer nº 13.733](agemg-par-13-733.md) — Aditivo a convênio estadual com a 21ª Superintendência Regional de Ensino de Monte Carmelo.
+- [Parecer nº 13.732](agemg-par-13-732.md) — Aditivo a convênio estadual com Lagoa Santa.
+- [Parecer nº 13.731](agemg-par-13-731.md) — Aditivo a convênio estadual com Medeiros.
+- [Parecer nº 13.730](agemg-par-13-730.md) — Aditivo a convênio com associação de escola agrícola em Itinga.
+- [Parecer nº 13.729](agemg-par-13-729.md) — Aditivo a convênio estadual com Rio Pomba.
+- [Parecer nº 13.728](agemg-par-13-728.md) — Aditivo a convênio com a Associação Regional Escola Família Agrícola de Campo Florido.
+- [Parecer nº 13.727](agemg-par-13-727.md) — Aditivo a contrato estadual com a Prudente Prestação de Serviços.
+- [Parecer nº 13.726](agemg-par-13-726.md) — Prescrição da pretensão punitiva em demissão por inassiduidade.
+- [Parecer nº 13.725](agemg-par-13-725.md) — Incorporação aos proventos de gratificação pela função de vice-diretor.
+- [Parecer nº 13.724](agemg-par-13-724.md) — Competência e critérios para conceder retribuição pecuniária temporária.
+- [Parecer nº 13.723](agemg-par-13-723.md) — Cômputo de serviço privado anterior à Emenda Estadual nº 9/1993 para adicionais de ex-servidor da Minas Caixa.
+- [Parecer nº 13.722](agemg-par-13-722.md) — Cômputo de serviço privado anterior à Emenda Estadual nº 9/1993 para adicionais por tempo de serviço.
+- [Parecer nº 13.721](agemg-par-13-721.md) — Pensão e pecúlio especial para servidor inscrito no IPSEMG após os sessenta anos.
+- [Parecer nº 13.720](agemg-par-13-720.md) — Pagamento de pensão a irmã inválida condicionado à regularização da representação.
+- [Parecer nº 13.719](agemg-par-13-719.md) — Revisão de suspensão por abandono do local de trabalho e uso particular de veículo oficial.
+- [Parecer nº 13.718](agemg-par-13-718.md) — Cumulatividade de pensão previdenciária com pensão acidentária.
+- [Parecer nº 4.753](agemg-par-4-753.md) — Recomposição do fundo de reserva de depósitos judiciais repassados ao Executivo após decisão do STF.
+- [Parecer nº 3.909](agemg-par-3-909.md) — Mapeamento de vagas para concurso após decisão do STF na ADI nº 4876.
+- [Parecer nº 1.569](agemg-par-1-569.md) — Condutas vedadas a agentes públicos nas eleições municipais, incluindo transferências voluntárias e distribuição de bens.
+
+## Complementos da conferência do catálogo
+
+- [Parecer nº 16.418](agemg-par-16-418.md) — Demissão disciplinar de servidor da Polícia Civil de Minas Gerais.
+- [Parecer nº 16.417](agemg-par-16-417.md) — Recurso hierárquico contra suspensão disciplinar de servidor público.
+- [Parecer nº 16.416](agemg-par-16-416.md) — Limites quantitativos para credenciamento de clínicas médico-psicológicas pelo DETRAN-MG e a ADI 5774.
+- [Parecer nº 16.078](agemg-par-16-078.md) — Antecipação de diferença salarial reconhecida em título declaratório em recurso ao Conselho de Administração de Pessoal.
+- [Parecer nº 16.062](agemg-par-16-062.md) — Extensão da isenção de IPVA a pessoa com visão monocular ou síndrome de Von Recklinghausen.
+- [Parecer nº 16.061](agemg-par-16-061.md) — Revisão de despacho sobre recurso contra o indeferimento de reclamação de servidora pelo Conselho de Administração de Pessoal.
+- [Parecer nº 16.060](agemg-par-16-060.md) — Critérios de indenização por áreas necessárias a projeto de alargamento da calha de rio.
+- [Parecer nº 16.058](agemg-par-16-058.md) — Dação de bens móveis em pagamento de dívida estadual não tributária com a Cemig e inexigibilidade de licitação.
+- [Parecer nº 16.016](agemg-par-16-016.md) — Reajuste de 10% e atualização de vantagem pessoal de servidora oriunda da Febem.
+- [Parecer nº 15.997](agemg-par-15-997.md) — Protesto de crédito não tributário inscrito em dívida ativa e execução fiscal contra empresa em recuperação judicial.
+- [Parecer nº 15.996](agemg-par-15-996.md) — Cessão de empregados de estatal dependente e edição de normas internas na ausência de previsão estatutária.
+- [Parecer nº 15.995](agemg-par-15-995.md) — Cessão de empregados de estatal dependente e edição de normas internas na ausência de previsão estatutária.
+- [Parecer nº 15.978](agemg-par-15-978.md) — Integralidade e proporcionalidade da jornada de servidor apostilado à luz da Lei nº 11.406/1994.
+- [Parecer nº 15.977](agemg-par-15-977.md) — Adequação do estatuto da Cemig e de seu regulamento de licitações e contratos à Lei nº 13.303/2016.
+- [Parecer nº 15.976](agemg-par-15-976.md) — Compensação de dívida ativa com precatórios judiciais após a Emenda Constitucional nº 99/2017.
+- [Parecer nº 15.936](agemg-par-15-936.md) — Regularização de estações de telecomunicação em unidade de conservação de proteção integral e contraprestação por serviços ecossistêmicos.
+- [Parecer nº 15.933](agemg-par-15-933.md) — Minuta do nono termo aditivo ao contrato de refinanciamento de dívidas entre a União e Minas Gerais.
+
+### Publicações com numeração coincidente na listagem geral
+
+- [Parecer nº 16.263](agemg-par-16-263-2020-09-28.md) — Supressão de vegetação da Mata Atlântica para intervenção ambiental, incluindo hipóteses ligadas a saneamento.
+- [Parecer nº 16.045](agemg-par-16-045.md) — Prorrogação de licença à adotante para militar do Corpo de Bombeiros.
+- [Parecer nº 16.042](agemg-par-16-042.md) — Indenização por posse, identificação do domínio e regularização das áreas ocupadas.
+- [Parecer nº 15.991-A](agemg-par-15-991-a.md) — Composição da remuneração de policiais militares, soldo e gratificações, com ratificação parcial do Parecer nº 15.991.
+- [Parecer nº 15.791](agemg-par-15-791.md) — Controle de constitucionalidade da previsão de prisão especial para ex-policial civil.
+- [Parecer nº 15.822](agemg-par-15-822.md) — Minuta do sétimo termo aditivo ao contrato de confissão e consolidação de dívida.
+- [Parecer nº 14.961-A](agemg-par-14-961-a.md) — Revisão do Parecer nº 14.961 sobre atualização monetária e juros nas condenações judiciais contra a Fazenda Pública.

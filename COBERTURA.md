@@ -1,8 +1,184 @@
 # Cobertura
 
-**Última recontagem estrutural integral: 44.471 IDs únicos em 231 órgãos, sem duplicatas (19/11/2026).** Contados os campos Identificador das fichas Markdown; documentos complementares com Registro relacionado ou Identificador de suporte ficam fora. Incluem-se históricos, cancelados, metadados e textos pendentes. A contagem não certifica completude textual, revisão visual ou vigência. As notas de deltas abaixo preservam o histórico das integrações.
+**Última recontagem estrutural integral: 93.728 IDs únicos em 261 órgãos, sem duplicatas (26/11/2026).** Contados os campos Identificador das fichas Markdown; documentos complementares com Registro relacionado ou Identificador de suporte ficam fora. Incluem-se históricos, cancelados, metadados e textos pendentes. A contagem não certifica completude textual, revisão visual ou vigência. As notas de deltas abaixo preservam o histórico das integrações.
 
-A base de 04/11/2026 (`41c32e1335d42521ccac46bfb80df76c750c27f5`) tinha 42.977 IDs em 187 órgãos. O delta em relação a esses totais é +1494 IDs e +44 órgãos, sem remoção de IDs daquela base. Os totais de lotes abaixo são históricos e não devem ser somados novamente. A investigação de lacunas continua em [#239](https://github.com/Licitei/precedentes/issues/239); não se certifica exaustividade nacional.
+A recontagem usa o campo `Identificador` de cada ficha e verifica repetições no acervo inteiro. Para a contagem de órgãos, considera o primeiro diretório abaixo de `tribunais/` com pelo menos uma ficha.
+
+A base de 04/11/2026 (`41c32e1335d42521ccac46bfb80df76c750c27f5`) tinha 42.977 IDs em 187 órgãos. O delta em relação a esses totais é +50.751 IDs e +74 órgãos, sem remoção de IDs daquela base. Os totais de lotes abaixo são históricos e não devem ser somados novamente. A investigação de lacunas continua em [#239](https://github.com/Licitei/precedentes/issues/239); não se certifica exaustividade nacional.
+
+## PGFN · Pareceres referenciais
+
+Os três catálogos públicos da PGFN têm 33 fichas com síntese e PDF oficial. São 13 manifestações da Lei nº 14.133/2021, cinco da Lei nº 8.666/1993 e 15 listadas como revogadas pela PGFN. A transcrição integral dos pareceres segue pendente. [Índice da PGFN](tribunais/PGFN/).
+
+## TJAM · Enunciados do FOAMJE
+
+Foram incorporados os 11 enunciados das coleções cível, criminal e fazendária hospedadas pelo TJAM. As fichas identificam o Fórum Permanente do Amazonas de Juizados Especiais como emissor. [Índice do TJAM](tribunais/TJAM/).
+
+## TCE-SE · Julgados de tribunais superiores em julho–setembro de 2024
+
+O índice do boletim vincula os cinco julgados de STF e STJ às fichas dos tribunais de origem. As fichas dos dois recursos do STJ e dos dois agravos do STF remetem aos acórdãos oficiais. Nos agravos, a síntese foi conferida com a ementa e o dispositivo dos PDFs do STF. O Tema 1304 aponta para a ficha já existente. [Índice do boletim](tribunais/TCESE/jurisprudencia-selecionada/).
+
+## TRE-GO · 45ª sessão ordinária de 2025
+
+A ata de 16/06/2025 fundamenta 12 novas fichas de julgamentos, incluindo os embargos de 2025 no processo 0602706-77.2022.6.09.0000. A ata que proclamou o resultado original desse processo segue por localizar. [Índice do TRE-GO](tribunais/TRE_GO/).
+
+## TRE-GO · Atas de sessões de 2024
+
+A ata da 50ª sessão, em 25/07/2024, fundamenta 22 fichas de resultados proclamados. O item 2 registra o voto inicial e a suspensão do processo 0602706-77.2022.6.09.0000 por pedido de vista. [Índice do TRE-GO](tribunais/TRE_GO/README.md#50ª-sessão-ordinária-de-2024)
+
+A ata da 52ª sessão, em 29/07/2024, fundamenta 27 fichas de resultados proclamados, incluindo decisões sobre a composição de juntas eleitorais. O inteiro teor individual segue pendente. [Índice do TRE-GO](tribunais/TRE_GO/README.md#52ª-sessão-ordinária-de-2024)
+
+A ata da 53ª sessão, em 30/07/2024, fundamenta 11 fichas de resultados proclamados. O item 12 confirma que o processo 0602706-77.2022.6.09.0000 ainda estava sob vista naquela data. O inteiro teor individual dos 11 julgamentos segue pendente. [Índice do TRE-GO](tribunais/TRE_GO/README.md#53ª-sessão-ordinária-de-2024)
+
+O índice do TRE-GO reúne 913 fichas, contadas pelo campo `Identificador`. Em novembro de 2024, a ata da 105ª sessão fundamenta cinco fichas de julgamentos concluídos, e a ata da 106ª fundamenta outras 13. O recurso de Anápolis nº 0600674-93.2024.6.09.0141, item 5 da 105ª sessão, segue com desfecho pendente. As fichas baseadas em ata registram o resultado proclamado. A conferência do inteiro teor de cada acórdão e a conciliação das demais pautas de novembro seguem pendentes. [Índice do TRE-GO](tribunais/TRE_GO/README.md#105ª-sessão-ordinária-de-2024)
+
+## TCE-SC · Informativo nº 145
+
+O primeiro recorte do informativo de setembro de 2026 reúne 11 fichas de processos e duas remissões a enunciados existentes. O restante do informativo e o inteiro teor das deliberações seguem por conferir. [Índice](tribunais/TCESC/jurisprudencia-selecionada/).
+
+As seções de licitações, contratos e meio ambiente acrescentaram cinco fichas e uma remissão. A Nota Técnica TC-21/2026 foi identificada no repositório de legislação indicado pelo TCE-SC.
+
+## TCE-PI · Boletins de jurisprudência · 25/11/2026
+
+Nas edições nº 096–098/2023, foram acrescentados 17 acórdãos e dez pareceres prévios, com texto extraído em 25 fichas. Três fichas existentes receberam links adicionais. Os dois textos inicialmente pendentes foram extraídos. A ficha do Acórdão 175/2023-SSC registra a divergência e adota o processo indicado na republicação.
+
+As edições nº 100–102/2023 acrescentaram 18 fichas de acórdãos e oito de pareceres prévios. Duas fichas anteriores receberam links para outras publicações. As seis fichas inicialmente pendentes receberam o texto, com separação dos trechos intercalados.
+
+A edição nº 099/2023 acrescentou seis acórdãos e cinco pareceres prévios com texto extraído e duas remissões a fichas existentes.
+
+A edição nº 104/2023 acrescentou três acórdãos do Pleno com texto extraído e uma referência adicional à ficha do Acórdão 227/2023.
+
+As edições nº 105–107/2023 acrescentaram seis fichas de acórdãos e cinco de pareceres prévios. A ficha do Acórdão 299/2023 também recebeu o texto extraído da publicação.
+
+A edição nº 110/2023 acrescentou dois acórdãos do Pleno e dois da Segunda Câmara, com texto extraído da publicação.
+
+Nas edições nº 109 e 111–114/2023, foram incorporados 17 acórdãos e seis pareceres prévios com texto extraído. Os três atos inicialmente pendentes foram delimitados pelo fecho do relator ou da redatora.
+
+A edição nº 115/2023 acrescentou quatro pareceres prévios e um acórdão da Segunda Câmara, com texto extraído da publicação.
+
+A edição nº 116/2023 acrescentou cinco fichas de acórdãos do Pleno e complementou a ficha do Acórdão 238/2023. As seis fichas incluem texto extraído, sem cotejo visual integral.
+
+Os 22 acórdãos da série 277–298/2023-SSC sobre as contas de Campo Maior foram extraídos da edição nº 117/2023. São 15 fichas novas e sete complementadas, sem cotejo visual integral.
+
+Na mesma edição foram cadastrados nove acórdãos do processo TC/011703/2016 com camada textual. A numeração 227-H/2023 segue o cabeçalho oficial.
+
+Outros seis acórdãos da edição nº 117/2023 receberam fichas com camada textual, incluindo a republicação do 190/2023-SPC que corrige indicação do órgão julgador.
+
+Na edição nº 103/2023 do Diário Oficial, foram identificados e cadastrados três acórdãos e quatro pareceres prévios pelo cabeçalho da publicação. As fichas incluem sínteses dos resultados. Os quatro pareceres prévios e os acórdãos da seção também incluem o texto extraído da publicação, sem cotejo visual integral. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+Foram integradas as 108 publicações em PDF listadas no catálogo oficial, com 2.628 páginas de camada textual. O lote inclui 106 edições mensais de 2018 a outubro de 2026, a edição consolidada de agosto a dezembro de 2017 e a retificação de três edições de 2021. Cada ID representa uma publicação editorial. A edição de outubro de 2026 tem 34 fichas de jurisprudência selecionada e quatro remissões a fichas de consulta existentes. O cotejo visual integral segue pendente. [Inventário](tribunais/TCEPI/boletim-jurisprudencia/).
+
+Nos boletins de julho a setembro de 2026, 131 acórdãos receberam fichas e dois foram vinculados a fichas existentes. A referência ao Acórdão 443/2026 do Pleno aparece com dois processos e ficou indicada no índice para conferência. As fichas desse lote são baseadas nas referências editoriais. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+Nos boletins de janeiro a junho de 2026, 170 acórdãos receberam fichas e quatro referências foram vinculadas a fichas existentes. Três chaves divergentes ficaram sinalizadas no índice. O lote abrange referências que identificam processo, acórdão, colegiado e Diário Oficial. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+Nas 12 edições de 2025, foram identificadas 222 chaves de acórdão e colegiado em referências que informam processo e publicação. Foram incluídas 203 fichas, feitas 17 remissões e registradas duas divergências no índice. A íntegra dos acórdãos segue por conferir. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+As 12 edições de 2024 forneceram 224 referências distintas de acórdão e colegiado com processo e indicação de publicação. Foram acrescentadas 215 fichas, feitas sete remissões a fichas existentes e sinalizados dois vínculos para conferência. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+Nos boletins de 2022 e 2023, referências com identificação de acórdão, processo, colegiado e publicação renderam 121 fichas, sete remissões e três pendências de vínculo. Há referências fora dos formatos reconhecidos e a íntegra segue por conferir. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+Nos boletins de 2017 a 2021, 318 acórdãos receberam fichas e seis referências foram vinculadas a fichas existentes. O lote inclui referências com número, processo, colegiado e indicação de publicação. Referências com outros formatos e a íntegra dos atos seguem por conferir. [Índice de julgados](tribunais/TCEPI/jurisprudencia-selecionada/).
+
+## CGE-PI · 25/11/2026
+
+A Controladoria-Geral do Estado do Piauí entrou no corpus com 37 pareceres referenciais e 448 páginas de PDFs oficiais, sem cotejo visual integral. O PDF oficial do 12/2024 foi recuperado por link direto. O catálogo também fundamenta as fichas históricas do 19/2023 e 02/2023, com texto principal pendente, e aponta dois PDFs atribuídos à PGE-PI. Os anexos disponíveis têm links no inventário. [Catálogo no corpus](tribunais/CGEPI/parecer-ref/).
+
+## PGE-PI · 25/11/2026
+Foram incorporados o PLC 03/2023, com texto extraído da publicação oficial, e o PLC 10/2021, com texto recuperado por coluna e listas de verificação transcritas por leitura visual. Os PDFs oficiais são disponibilizados pela CGE-PI.
+O PLC 03/2024 foi incorporado a partir das páginas 138–150 do Diário Oficial nº 30/2024. A ficha do PLC 02/2024 recebeu síntese da ementa, autoria e data de aprovação com base no boletim da PGE-PI.
+Foram recuperados no Diário Oficial os textos de três pareceres históricos. A ficha do CJ 04/2024 acrescenta um ID ao corpus. As fichas PLC 05/2024 e 02/2026 receberam o texto em seus IDs existentes.
+A conferência das Portarias nº 80 e 83 de 2026 acrescentou três fichas históricas da PLC com original pendente e atualizou nove fichas existentes com a extensão de prazo documentada. [Inventário da PLC](tribunais/PGEPI/parecer-ref/plc.md).
+A [seção de Licitações e Contratos](tribunais/PGEPI/parecer-ref/plc.md) foi inventariada nas três categorias legais. Foram incorporadas 22 fichas com texto extraído de 247 páginas de PDFs. O PLC 06/2022 também tem ficha, com síntese visual das três páginas do Diário Oficial e registro da portaria de prorrogação. A transcrição literal integral desse parecer permanece pendente.
+As 22 pastas catalogadas nas seções CJ, PPI e Outros pareceres têm fichas. As sete fichas de PPI e Outros acrescentam 83 páginas extraídas dos PDFs de referência. O original do CJ 04/2024 permanece fora desse recorte. [Inventário PGE-PI](tribunais/PGEPI/parecer-ref/).
+
+O [inventário do catálogo](tribunais/PGEPI/parecer-ref/) identifica 22 pastas e 59 arquivos públicos nas seções CJ, PPI e Outros pareceres. Foi incorporado o Parecer Referencial PGE/CJ 01/2024, com 10 páginas na camada textual do PDF e referência à portaria de prorrogação. A lista inclui documentos acessórios. O parecer CJ 04/2024 é citado na portaria e foi recuperado no Diário Oficial.
+
+Foram incorporados mais 11 pareceres da Consultoria Jurídica, com 132 páginas na camada textual dos PDFs oficiais. As portarias vinculadas foram verificadas quando disponíveis. [Inventário PGE-PI](tribunais/PGEPI/parecer-ref/).
+
+As três fichas restantes das pastas CJ identificadas foram incorporadas, com 29 páginas. O CJ 01/2026 registra a revogação do CJ 04/2024, cujo texto foi recuperado no Diário Oficial.
+
+## PGE-AC · 25/11/2026
+
+Foram incorporadas as cinco [orientações normativas listadas](tribunais/PGEAC/on/). A 005/2022 registra a revogação expressa da 001/2012. A 004/2021 foi transcrita por leitura visual do PDF. Foi incorporado o [Parecer Referencial PGE/PPI 01/2024](tribunais/PGEAC/parecer-ref/), com 21 páginas na camada textual do PDF. Os outros dois pareceres exibidos na primeira página exigem leitura por imagem. As cinco páginas públicas listam três pareceres referenciais e onze outros pareceres. Foi recuperado o Anexo 1 do PGE/PA 01/2024, como documento de apoio. A transcrição dos pareceres pendentes permanece na [issue #579](https://github.com/Licitei/precedentes/issues/579).
+
+Dos onze pareceres históricos, entrou a [ficha parcial do 029/2010](tribunais/PGEAC/parecer/pgeac-parecer-29-2010.md), com síntese visual das seis páginas do PDF, incluindo a manifestação vinculada. A transcrição literal segue pendente.
+
+O [Parecer 185/2006](tribunais/PGEAC/parecer/pgeac-parecer-185-2006.md) tem síntese das nove páginas, conferidas nas imagens oficiais. A transcrição literal permanece pendente.
+
+O [Parecer 036/2004](tribunais/PGEAC/parecer/pgeac-parecer-36-2004.md) tem síntese visual das dez páginas do PDF. A transcrição literal segue pendente.
+
+O [Parecer 031/2010](tribunais/PGEAC/parecer/pgeac-parecer-31-2010.md) entrou com síntese visual das oito páginas, preservando as divergências de número do projeto e de datas no próprio documento.
+
+O [Parecer 137/2008](tribunais/PGEAC/parecer/pgeac-parecer-137-2008.md) tem síntese visual das 13 páginas do PDF, incluindo a manifestação de chefia. A transcrição literal segue pendente.
+
+O [Parecer 052/2009](tribunais/PGEAC/parecer/pgeac-parecer-52-2009.md) entrou com síntese visual das dez páginas, incluindo a análise de exclusividade e de dispensa emergencial.
+
+O [Parecer 009/2009](tribunais/PGEAC/parecer/pgeac-parecer-9-2009.md) tem síntese visual das 12 páginas do PDF. A transcrição literal segue pendente.
+
+O [Parecer 158/2008](tribunais/PGEAC/parecer/pgeac-parecer-158-2008.md) tem síntese visual das 14 páginas do PDF. A transcrição literal segue pendente.
+
+O [Parecer 169/2008](tribunais/PGEAC/parecer/pgeac-parecer-169-2008.md) entrou com síntese visual das páginas 1 e 14 a 16. As demais páginas seguem pendentes de conferência.
+
+O [Parecer 069/2008](tribunais/PGEAC/parecer/pgeac-parecer-69-2008.md) entrou com síntese visual das páginas 1 e 13 a 15, incluindo a manifestação de chefia. As páginas 2 a 12 seguem pendentes.
+
+O [Parecer 079/2008](tribunais/PGEAC/parecer/pgeac-parecer-79-2008.md) entrou com síntese visual das páginas 1 e 13 a 15. Os onze pareceres históricos listados têm ficha, com pendências de leitura e de transcrição indicadas em cada registro.
+
+O [Parecer Referencial PGE/PPI 01/2023](tribunais/PGEAC/parecer-ref/pgeac-parecer-ref-ppi-1-2023.md) tem síntese das 34 páginas conferidas por imagem, incluindo a conclusão e os três anexos. O Anexo I também tem os 21 itens do roteiro em Markdown. A primeira página foi confrontada com a Portaria PGE nº 379. A transcrição literal integral segue pendente.
+
+O [Parecer Referencial PGE/PA 01/2024](tribunais/PGEAC/parecer-ref/pgeac-parecer-ref-pa-1-2024.md) tem síntese das 59 páginas físicas conferidas por imagem, incluindo a conclusão e os três anexos. A transcrição integral segue pendente. Os três pareceres referenciais listados na paginação consultada agora têm ficha. A ratificação da REPAC no DOE nº 13.909 identifica o despacho de aprovação do PGE/PA 01/2024 pelo evento SEI 0013249487. O inteiro teor do despacho segue pendente.
+
+## CFM histórico e PGM Recife · 25/11/2026
+
+- **CFM.** O acervo reúne 1.386 fichas. As 16 entradas catalogadas de 1985 têm ficha. Os PDFs dos pareceres 7, 8, 18 e 22 aguardam conferência. As 23 entradas catalogadas de 1986 têm ficha. Os PDFs dos pareceres 4, 13, 19 e 31 aguardam conferência. As 19 entradas catalogadas de 1987 têm ficha. Os PDFs dos pareceres 4 e 45 aguardam conferência. As 24 entradas catalogadas de 1988 têm ficha. Os pareceres 10, 24 e 27 ainda aguardam conferência dos PDFs. As 46 entradas catalogadas de 1989 têm ficha. Os pareceres 3, 4, 5, 20, 22, 25, 27 e 34 têm fichas baseadas no catálogo. A conclusão do parecer 33 segue pendente de conferência. As 42 entradas catalogadas de 1990 têm ficha, com conferência dos PDFs pendente para os pareceres 7, 11, 24, 27, 28, 29, 31, 33, 44 e 45. As 23 entradas catalogadas de 1991 têm ficha, com conferência dos PDFs pendente para os pareceres 15, 21 e 32. As 30 entradas catalogadas de 1992 têm ficha, com conferência dos PDFs pendente para os pareceres 16, 20, 30 e 31. As 35 entradas de 1996, as 39 de 1997 e as 29 de 1998 têm ficha. A conferência dos PDFs segue pendente para os pareceres 14, 28, 35 e 36 de 1996, 4 e 42 de 1997 e 13 de 1998. As 65 entradas de 1999 e as 33 de 2000 têm ficha. A conferência dos PDFs segue pendente para os pareceres 2, 4, 9, 17, 24, 25, 26, 37 e 7621 de 1999 e 1 e 13 de 2000. As 44 entradas catalogadas de 1995 têm ficha, com conferência do PDF pendente para os pareceres 9, 19, 23 e 35. As 26 entradas catalogadas de 1994 têm ficha, com conferência do PDF pendente para os pareceres 1, 11, 18, 21 e 22. As 20 entradas catalogadas de 1993 têm ficha, e os PDFs dos pareceres 10, 13, 15 e 23 desse ano seguem pendentes de conferência. As 47 entradas de 2001 e as 57 de 2002 têm ficha. A conferência do PDF segue pendente para os pareceres 2, 21, 30, 46 e 50 de 2001 e 38, 43 e 45 de 2002. O conjunto inclui todos os registros catalogados de 2003 (55), 2004 (30), 2005 (38), 2006 (21), 2007 (8), 2008 (24), 2009 (18), 2010 (44), 2011 (45), 2012 (41), 2013 (34), 2014 (32), 2015 (57), 2016 (55), 2017 (50) e 2018 (40). A extração textual cobre 43 pareceres de 2017 e 39 de 2018, somando 640 páginas. Os demais pareceres desse período têm sínteses ou fichas baseadas no catálogo. A conferência nos PDFs segue pendente para os pareceres 1, 2, 51 e 52 de 2003, 9, 18, 19 e 20 de 2004, 9 a 12 e 16 de 2005, 4, 5, 13, 19 e 20 de 2006, o parecer 2 de 2007 e os pareceres 1, 2, 17, 18 e 23 de 2008, 1, 15 e 16 de 2009, 4 e 18 de 2010, 6 e 18 de 2011, 2 e 17 de 2012, 30 de 2013, 14 e 23 de 2014, 3, 15, 39, 41 e 51 de 2015, 24, 40 e 48 de 2016 e 9 de 2018. [Índice de pareceres](tribunais/CFM/pareceres/).
+- **PGM Recife.** Incorporadas as três súmulas PCON listadas no catálogo, com os respectivos enunciados, fundamentos e precedentes citados publicados no Anexo Único da Portaria PGM nº 14/2025. O Diário Oficial permitiu recuperar os textos apesar da falha do link PDF do catálogo. [Súmulas administrativas](tribunais/PGMRECIFE/sum/).
+
+## CFM, AGU, CNPG e Justiça Federal · 25/11/2026
+
+- **CFM.** Acrescentados 53 pareceres de 2020–2023, correspondentes aos totais anuais da busca oficial. Foram extraídas 287 páginas dos PDFs oficiais. O parecer 9/2021 foi identificado pelo registro oficial filtrado e pela ementa coincidente, pois a camada textual do PDF não registra a numeração. Também foram integrados os 41 pareceres de 2019, em 241 páginas. O índice reúne 175 fichas de 2019–2026. No parecer 17/2020, foram omitidas as iniciais e a data de nascimento de uma criança. [Pareceres](tribunais/CFM/pareceres/).
+- **AGU.** Acrescentados três pareceres históricos de AQUISIÇÕES de 2025. São todas as entradas daquele ano no catálogo consultado para esse órgão. A validade informada para os três registros terminou, conforme as datas do próprio catálogo. Das três entradas anteriores a 2025, foi recuperado o parecer 00002/2024 em cópia oficial do MDA. Restam duas manifestações COORD de 2024 com acesso ao PDF indisponível nas fontes consultadas. [Pareceres referenciais](tribunais/AGU/pconaq/).
+- **CNPG.** Acrescentados os 13 enunciados COPEDH de 2023, com cotejo visual dos PDFs. O link individual do nº 06 retornou 404. O texto foi recuperado na p. 37 de um boletim oficial do MP-AP. Acrescentados também os 24 enunciados COPEVID nº 58–81 da página do MPPR. A repetição idêntica do nº 61 foi contada uma vez. O enunciado nº 58 registra revogação expressa do nº 20/2015, cuja ficha histórica foi preservada. [COPEDH](tribunais/CNPG/en-copedh/) · [COPEVID](tribunais/CNPG/en-copevid/).
+- **TRF1.** A reconsulta à lacuna [#192](https://github.com/Licitei/precedentes/issues/192) confirmou a presença dos 30 enunciados da I Jornada de Direito dos JEFs. Segue pendente a conciliação dos documentos das turmas estaduais. [Jornada](tribunais/TRF01/en-jornada-jefs-i/).
+
+## Presença das instituições no acervo · 25/11/2026
+
+O quadro conta instituições com pelo menos uma ficha identificada. A presença indica onde a coleta já chegou. A extensão de cada série depende da comparação com seu catálogo de origem.
+
+| Grupo | Instituições com fichas | Universo |
+| --- | ---: | ---: |
+| Tribunais de Contas, incluindo União, estados, DF e municipais | 33 | 33 |
+| Tribunais de Justiça dos estados e do DF | 27 | 27 |
+| Tribunais Regionais Eleitorais | 18 | 27 |
+| Tribunais Regionais Federais | 6 | 6 |
+| Tribunais Regionais do Trabalho | 24 | 24 |
+
+O total dos Tribunais de Contas segue o [quadro da Rede Integrar](https://rede-integrar.atricon.org.br/composicao/). São 26 tribunais estaduais, o TCDF, o TCU e cinco tribunais municipais ou dos municípios.
+
+Os TREs de AM, AP, ES, GO, PI, PR, RO, SP e TO ainda não têm fichas identificadas. São investigações de séries próprias. O [catálogo de lacunas](https://github.com/Licitei/precedentes/issues/239) acompanha as buscas. Na reconsulta inicial de GO, PR e SP, foram localizadas normas e referências a súmulas, mas nenhuma listagem verificável de enunciados próprios nesses resultados.
+
+### Catálogos de súmulas reconsultados
+
+| Tribunal | Números na página oficial | Números encontrados no acervo |
+| --- | --- | --- |
+| TCE-CE | 1–7 | [1–7](tribunais/TCECE/sum/) |
+| TCE-PB | RS-TC 001/12 e 002/12 | [001/12 e 002/12](tribunais/TCEPB/sum/) |
+
+A comparação abrange as identidades listadas nas páginas de [súmulas do TCE-CE](https://www.tce.ce.gov.br/jurisdicionado/jurisprudencia/sumulas) e [súmulas do TCE-PB](https://tce.pb.gov.br/publicacoes/legislacao/sumulas/). A cobertura dos boletins do TCE-CE está descrita abaixo.
+
+## TCU, TCE-CE, AGU, TRE-PR e TRE-RO · 25/11/2026
+
+- **TCU.** A [Jurisprudência Selecionada](tribunais/TCU/jurisprudencia-selecionada/) tem 17.907 chaves no CSV, das quais 531 coincidem com as de Respostas a Consultas e apresentam o mesmo enunciado. Essas chaves são vinculadas às fichas existentes. Foram adicionadas 17.376 fichas próprias, além das 6.142 do [Boletim de Jurisprudência](tribunais/TCU/boletim-jurisprudencia/) e das 1.565 do [Boletim de Pessoal](tribunais/TCU/boletim-pessoal/). As fichas reproduzem os enunciados dos CSVs, com fontes para consultar os julgados.
+- **TCE-CE.** As nove edições regulares de 2026 disponíveis no catálogo, de janeiro a setembro, estão reunidas em [documentos de apoio](tribunais/TCECE/informativo/), com 88 destaques de acórdãos. O texto DOCX e a camada textual dos PDFs coincidem após normalização. As edições não entram na contagem de fichas.
+- **AGU.** Os [sete pareceres referenciais CONAQ de 2026](tribunais/AGU/pconaq/) cobrem as entradas de AQUISIÇÕES desse ano no catálogo consultado. A divergência nas informações de validade do parecer 00006/2026 foi preservada. As 16 entradas do catálogo ELIC/PGF já tinham fichas.
+- **Justiça Eleitoral.** Foram identificados [42 volumes temáticos do TRE-PR](tribunais/TRE_PR/INVENTARIO-TEMAS-SELECIONADOS.md) e [12 grupos do ementário do TRE-RO](tribunais/TRE_RO/INVENTARIO-EMENTARIO.md). A transcrição dos textos fica pendente. Esses inventários não entram na contagem de fichas.
+
+## TCU — Respostas a Consultas e Informativo de Licitações e Contratos · 25/11/2026
+
+A série acrescenta **531 enunciados associados a 312 acórdãos do Plenário (2003–2026)**. Cada ficha corresponde a uma chave do CSV oficial. O campo ENUNCIADO foi convertido para Markdown, com as referências e ressalvas da fonte. Excerto e inteiro teor podem ser consultados na origem. [Série, método e fonte](tribunais/TCU/resposta-consulta/).
+
+O Informativo de Licitações e Contratos acrescenta **1.998 enunciados de 535 edições representadas no CSV**. Cada ficha reproduz o enunciado e a referência ao julgado. O texto explicativo da publicação fica disponível na fonte. [Série, método e fonte](tribunais/TCU/informativo-lc/).
+
+A Pesquisa Integrada retornou **296 registros de súmulas, agrupados em 293 números**. Os 293 números estão no acervo e as duas chaves de cada uma das súmulas 199, 256 e 282 constam nas respectivas fichas. A conferência compara identidades. O inteiro teor da base de acórdãos segue fora deste recorte. [Bases de jurisprudência do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/index.html).
 
 ## CNPG/COPEDH — enunciados publicados no portal do CNPG; reconsultas MPMA, MPES e GNCCRIM — 19/11/2026
 
@@ -1116,7 +1292,7 @@ O TRE-MS tem três registros de Consultas do catálogo oficial capturado em 04/1
 
 O TRE-MT acrescenta a única súmula listada em seu catálogo regional, com o enunciado e as referências ao ato de aprovação e à regulamentação da edição de súmulas. A página foi relida e permaneceu estável. As ligações para súmulas do TSE, STJ e STF não foram incorporadas como produção regional. A captura do catálogo usou o navegador integrado após HTTP 403 nas consultas direta e nativa.
 
-O PDF da Resolução nº 2.240/2018, indicado no catálogo do TRE-MT, respondeu HTTP 503 nos acessos direto, nativo e pelo navegador integrado; o serviço SJUR apresentou aviso de indisponibilidade. O documento permanece pendente. A vírgula após o título do ato contém vínculo para outro endereço, identificado como Resolução nº 2.231/2018: foi preservado no registro, sem atribuição presumida desse ato à súmula. As referências ao regimento e à Resolução nº 2.089/2017 foram mantidas sem coleta dos atos. Não foi inferida vigência atual. As demais categorias de precedentes do TRE-MT permanecem pendentes.
+O PDF da Resolução nº 2.240/2018, indicado no catálogo do TRE-MT, respondeu HTTP 503 nos acessos direto, nativo e pelo navegador integrado; o serviço SJUR apresentou aviso de indisponibilidade. O PDF foi recuperado em coleta posterior, conforme a [conferência da resolução](#tre-mt--resolução-da-súmula-1-recuperada). A vírgula após o título do ato contém vínculo para outro endereço, identificado como Resolução nº 2.231/2018: foi preservado no registro, sem atribuição presumida desse ato à súmula. As referências ao regimento e à Resolução nº 2.089/2017 foram mantidas sem coleta dos atos. Não foi inferida vigência atual. As demais categorias de precedentes do TRE-MT permanecem pendentes.
 
 O TRE-MA acrescenta a única súmula listada no catálogo regional consultado, conciliada com o inteiro teor vinculado. Foram preservados o enunciado, a referência ao julgamento de 18.12.2020, os signatários e as datas de publicação no DJE de 07, 12 e 15.04.2021. O catálogo foi relido após a captura do documento e permaneceu estável. A coleta usou o navegador integrado após HTTP 403 nas consultas direta e nativa. Não foi inferida vigência atual. Os julgados e atos citados e as demais categorias de precedentes do TRE-MA permanecem pendentes.
 
@@ -1836,7 +2012,7 @@ Todos os nºs 1 a 31 têm nota expressa de revogação na página, com textos hi
 
 Os três parágrafos da nº 32 foram preservados. Na nº 33 foram mantidas as sete ações de acessibilidade, as sete sugestões de temas de oficina e o parágrafo final. Atos e diários vinculados, instruções normativas, portarias, decisões do TCU e demais deliberações apenas citados continuam sem inteiro teor autônomo incorporado e não geraram IDs adicionais. A ausência de outra numeração nesta página não comprova inexistência; a ausência de nota de revogação não comprova vigência nem vinculação individual. CNIC é órgão administrativo próprio e a página não esgota seu acervo.
 
-O lote acrescenta 33 registros e um órgão sobre a main bd776daa: 36.259 registros em 135 órgãos. As nove lacunas textuais anteriores permanecem e a cobertura nacional continua parcial. Capturas e scripts ficam privados.
+O lote acrescenta 33 registros e um órgão sobre a main bd776daa: 37.071 registros em 135 órgãos. As nove lacunas textuais anteriores permanecem e a cobertura nacional continua parcial. Capturas e scripts ficam privados.
 
 ## CMRI — súmulas e histórico
 
@@ -1916,7 +2092,7 @@ Nas nºs 1, 6, 7, 8, 9, 10, 11 e 12, a página `abrirVinculos` com menu 8721 e m
 
 A navegação genérica por número, `co_tematica=20317666`, e a navegação por modal com menu 7216 e módulo 623 responderam HTTP 200 com “URL inválida”. O menu 11041, rótulo “SÚMULAS POR ASSUNTO (5)”, traz três ementas no HTML estático. A de fiscalização diz “Dispõe sobre fiscalização da execução dos contratos de concessão de rodovias.” A de revisão repete o enunciado da nº 9 e o controle “Veja Também”, sem o texto da nota. A de sanções repete o enunciado da nº 10. O mesmo HTML deixa fechado o nó “Programa de Concessão de Rodovias Federais PROCROFE”, código 16864656, e não traz os filhos. O menu 11042 tem a seção `#resenha` vazia. Essas páginas não geraram identificador. A URL pública `abrirAtoPublico` devolveu uma casca intitulada ANTTlegis, com a mensagem “Link inválido favor gere o link novamente (2)”, sem o corpo da súmula. Nenhuma dessas respostas foi tratada como lista nem como segunda cópia do texto. O bloco de histórico das páginas de ato não trouxe redação anterior. Não há captura retida das consultas à sequência 001 nem da grade dos números 15 e 16. Essas consultas não foram usadas para provar ausência de outra redação ou de outros atos; permanecem pendentes de verificação documental.
 
-O HTML não é o Diário Oficial certificado. Cada ato conserva o aviso de que o texto não substitui a publicação oficial. A data da página não é a data do ato. Não há CPF, RG, matrícula nem código de autenticação nos corpos. O lote acrescenta 14 registros e um órgão. A main ce5c4376 já reúne as 18 súmulas da ANM, as 21 súmulas normativas da ANS, a nota de 2019 das orientações administrativas do TRT8, as três súmulas da ANAC e as nove lacunas textuais do TJAM e do TJRJ: 36.309 registros em 139 órgãos. Com este lote o acervo passa a 36.323 registros em 140 órgãos. As nove lacunas anteriores permanecem. A série não esgota o acervo da ANTT e a cobertura nacional continua parcial.
+O HTML não é o Diário Oficial certificado. Cada ato conserva o aviso de que o texto não substitui a publicação oficial. A data da página não é a data do ato. Não há CPF, RG, matrícula nem código de autenticação nos corpos. O lote acrescenta 14 registros e um órgão. A main ce5c4376 já reúne as 18 súmulas da ANM, as 21 súmulas normativas da ANS, a nota de 2019 das orientações administrativas do TRT8, as três súmulas da ANAC e as nove lacunas textuais do TJAM e do TJRJ: 36.309 registros em 139 órgãos. Com este lote o acervo passa a 37.071 registros em 140 órgãos. As nove lacunas anteriores permanecem. A série não esgota o acervo da ANTT e a cobertura nacional continua parcial.
 
 ## MPF — enunciados da 3ª Câmara de Coordenação e Revisão
 
@@ -1926,7 +2102,7 @@ Os riscos das nºs 1, 19, 21, 22, 23, 24, 25 e 26 foram preservados. A nº 26 ma
 
 Foram mantidas as grafias da página, inclusive “deirregularidade” e “letrônico” na nº 11 e “É valido” na nº 9. Espaços, quebras de linha e negrito/itálico foram normalizados; texto riscado e vínculos foram preservados. Nas nºs 32 e 33, o número está partido entre elementos (`3` e `2`, `3` e `3`) e a transcrição mantém `32` e `33`, sem espaço entre os algarismos. Não houve leitura dos PDFs vinculados, propostas, deliberações ou diários, nem OCR. Atos e processos apenas citados não geraram IDs. A ausência de nota não confirma vigência atual nem efeito vinculante. As demais séries do MPF continuam pendentes; a página não esgota o órgão.
 
-O lote das três séries acrescenta 79 registros e um órgão sobre a main 6bcb344c, que já reúne as 14 súmulas da ANTT: de 36.323 registros em 140 órgãos para 36.402 registros em 141 órgãos. As nove lacunas textuais do TJAM e do TJRJ permanecem. A cobertura nacional continua parcial. HTML, recibos e scripts ficam privados.
+O lote das três séries acrescenta 79 registros e um órgão sobre a main 6bcb344c, que já reúne as 14 súmulas da ANTT: de 37.071 registros em 140 órgãos para 36.402 registros em 141 órgãos. As nove lacunas textuais do TJAM e do TJRJ permanecem. A cobertura nacional continua parcial. HTML, recibos e scripts ficam privados.
 
 Na captura complementar dos 27 vínculos únicos desta página, 17 PDFs responderam HTTP 200 em duas leituras com bytes idênticos; nove vínculos responderam HTTP 404 e um falhou por limite de espera. Os PDFs foram apenas capturados, sem extração nem conferência visual neste lote. Isso não comprova ausência dos atos. O nº 27 contém vínculos para arquivos nomeados nº 27 e nº 26, e a divergência foi atribuída à página. O arquivo `enunciado_16_17.pdf` é compartilhado pelos títulos dos nºs 16 e 17; seu conteúdo ainda não foi conferido.
 

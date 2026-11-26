@@ -1,0 +1,67 @@
+# PGM de São Paulo
+
+- [Parecer nº 12.136/2020](pgmsp-par-12136-2020.md) — ocupação superveniente de área pública de uso comum.
+- [Parecer nº 11.935/2019](pgmsp-par-11935-2019.md) — divergência entre planta de regularização e loteamento implantado.
+- [Parecer nº 12.098/2020](pgmsp-par-12098-2020.md) — domínio público em parcelamento anterior ao Decreto-Lei nº 58/1937.
+- [Parecer nº 12.016/2019](pgmsp-par-12016-2019.md) — implantação de parcelamento em desacordo com o projeto.
+- [Parecer nº 11.923/2019](pgmsp-par-11923-2019.md) — prova da época de ocupação de espaço livre.
+- [Parecer nº 11.889/2018](pgmsp-par-11889-2018.md) — oficialização de via oferecida ao Município.
+- [Parecer nº 11.944/2019](pgmsp-par-11944-2019.md) — afetação tácita de via ao uso comum.
+- [Parecer nº 12.206/2020](pgmsp-par-12206-2020.md) — retificação imobiliária e via aberta por particular.
+- [Parecer nº 12.361/2025](pgmsp-par-12361-2025.md) — ocupação posterior de espaço livre municipal.
+- [Parecer nº 12.113/2020](pgmsp-par-12113-2020.md) — ocupação parcial de espaço livre previsto em loteamento.
+- [Parecer nº 12.140/2020](pgmsp-par-12140-2020.md) — ocupação de espaço livre implantado.
+- [Parecer nº 11.773/2017](pgmsp-par-11773-2017.md) — áreas públicas em parcelamentos anteriores a 1979.
+- [Parecer nº 11.805/2017](pgmsp-par-11805-2017.md) — divisas entre loteamentos e curso d’água.
+- [Parecer nº 12.272/2021](pgmsp-par-12272-2021.md) — fundamento técnico para impugnar retificação imobiliária.
+- [Parecer nº 12.366/2025](pgmsp-par-12366-2025.md) — planta expropriatória e retificação de imóvel lindeiro.
+- [Parecer nº 11.994/2019](pgmsp-par-11994-2019.md) — retificação de lote em parcelamento consolidado.
+- [Parecer nº 12.247/2021](pgmsp-par-12247-2021.md) — retificação de imóvel junto a via aberta por particular.
+- [Parecer nº 12.307/2022](pgmsp-par-12307-2022.md) — alteração de divisa imobiliária por aluvião.
+- [Informação nº 956/2015](pgmsp-par-956-2015.md) — irregularidade fiscal próxima ao término do contrato.
+- [Parecer nº 4/2016](pgmsp-par-4-2016.md) — regularização fiscal antes da aplicação de multa.
+- [Orientação Normativa nº 1/2012](pgmsp-on-1-2012.md) — certidão de débitos trabalhistas em licitações.
+- [Orientação Normativa nº 2/2012](pgmsp-on-2-2012.md) — obrigações trabalhistas em contratos administrativos.
+- [Orientação Normativa nº 4/2012](pgmsp-on-4-2012.md) — aquisição de bens de herança jacente.
+- [Orientação Normativa nº 1/1995](pgmsp-on-1-1995.md) — locação de imóveis pela prefeitura.
+- [Parecer nº 11.696/2017](pgmsp-par-11696-2017.md) — sanções de outro ente e contratos em vigor.
+- [Parecer nº 11.772/2017](pgmsp-par-11772-2017.md) — efeitos de sanção sobre atas de registro de preços.
+- [Parecer nº 11.710/2017](pgmsp-par-11710-2017.md) — representação extrajudicial do Município.
+- [Parecer nº 12.379/2026](pgmsp-par-12379-2026.md) — orientação jurídica às entidades vinculadas às secretarias.
+- [Parecer nº 12.365/2026](pgmsp-par-12365-2026.md) — proposta de acordo após processo administrativo de responsabilização.
+- [Parecer nº 12.407/2026](pgmsp-par-12407-2026.md) — aposentadoria de servidores.
+- [Parecer nº 12.391/2026](pgmsp-par-12391-2026.md) — acordo substitutivo em inquérito disciplinar.
+- [Parecer nº 12.403/2026](pgmsp-par-12403-2026.md) — uso privativo de imóveis municipais.
+- [Parecer nº 12.155/2020](pgmsp-par-12155-2020.md) — regras de transição para aposentadoria de servidores.
+- [Parecer nº 12.358/2025](pgmsp-par-12358-2025.md) — responsabilidade por conduta culposa em processo disciplinar.
+- [Parecer nº 12.022/2019](pgmsp-par-12022-2019.md) — acordo com pessoa física em caso de improbidade administrativa.
+- [Parecer nº 11.799/2017](pgmsp-par-11799-2017.md) — leniência e compromisso de ajustamento de conduta em matéria de improbidade.
+- [Parecer nº 11.829/2018](pgmsp-par-11829-2018.md) — acordo com pessoa física em caso de improbidade, entendimento revisto em 2019.
+- [Parecer nº 11.691/2016](pgmsp-par-11691-2016.md) — uniformização de critérios de licenciamento no controle interno.
+- [Parecer nº 11.699/2017](pgmsp-par-11699-2017.md) — limites da orientação em processo disciplinar sobre licenciamento.
+- [Parecer nº 11.828/2018](pgmsp-par-11828-2018.md) — aditamento do indiciamento por faltas ao serviço.
+- [Parecer nº 11.769/2017](pgmsp-par-11769-2017.md) — termo inicial da prescrição em caso de suspeita de enriquecimento ilícito.
+- [Parecer nº 12.320/2023](pgmsp-par-12320-2023.md) — contratos de gestão com organizações sociais.
+- [Parecer nº 12.335/2024](pgmsp-par-12335-2024.md) — adesão a atas de registro de preços.
+- [Parecer nº 12.344/2025](pgmsp-par-12344-2025.md) — efeitos de sanções impostas sob legislação anterior.
+- [Parecer nº 12.348/2025](pgmsp-par-12348-2025.md) — abrangência territorial das sanções para fins de participação em licitação.
+- [Parecer nº 12.325/2023](pgmsp-par-12325-2023.md) — base de cálculo de multas em contratos de alimentação escolar.
+- [Parecer nº 12.332/2024](pgmsp-par-12332-2024.md) — prorrogação de editais de credenciamento e de atas de registro de preços na transição para a Lei nº 14.133/2021.
+- [Parecer nº 11.785/2017](pgmsp-par-11785-2017.md) — chamamento público para parcerias de assistência social.
+- [Orientação Normativa nº 3/2012](pgmsp-on-3-2012.md) — alcance federativo de sanções contratuais.
+- [Parecer nº 11.895/2018](pgmsp-par-11895-2018.md) — sanções da Lei das Estatais e alcance da Orientação Normativa nº 3/2012.
+- [Informação nº 1.325/2015](pgmsp-par-1325-2015.md) — efeitos de sanção sobre contrato em vigor.
+- [Parecer nº 11.605/2012](pgmsp-par-11605-2012.md) — aquisição de bens de heranças jacentes.
+- [Parecer nº 11.607/2012](pgmsp-par-11607-2012.md) — alcance federativo das sanções de suspensão e impedimento.
+- [Parecer nº 10.116/2002](pgmsp-par-10116-2002.md) — alcance da suspensão e da declaração de inidoneidade.
+- [Informação nº 459/2014](pgmsp-par-459-2014.md) — pedido de revisão da orientação sobre sanções.
+- [Parecer nº 849/2016](pgmsp-par-849-2016.md) — fiscalização de obrigações trabalhistas em contratos de serviços.
+- [Parecer nº 1.144/2015](pgmsp-par-1144-2015.md) — desistência de ação de desapropriação.
+- [Parecer nº 11.661/2014](pgmsp-par-11661-2014.md) — desistência de desapropriação e decreto expropriatório.
+- [Informação nº 827/2014](pgmsp-par-827-2014.md) — desistência parcial de ação de desapropriação.
+- [Parecer nº 12.088/2019](pgmsp-par-12088-2019.md) — interferência de imóvel em usucapião com via projetada.
+- [Parecer nº 12.104/2020](pgmsp-par-12104-2020.md) — domínio público e títulos particulares em trechos de viela.
+- [Parecer nº 12.227/2020](pgmsp-par-12227-2020.md) — oficialização de via em processo de regularização.
+- [Parecer nº 11.812/2017](pgmsp-par-11812-2017.md) — ajardinamento de imóvel municipal e destinação ao uso comum.
+- [Parecer nº 11.715/2017](pgmsp-par-11715-2017.md) — domínio de passagem aberta em imóvel particular.
+- [Informação nº 773/2020](pgmsp-par-773-2020.md) — usucapião e alinhamento de via implantada com largura inferior à projetada.

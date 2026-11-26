@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-26440
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-26440`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-26440`
+- **Número do acórdão:** 2883
+- **Ano do acórdão:** 2015
+- **Colegiado:** Plenário
+- **Área:** Direito Processual
+- **Tema:** Embargos de declaração
+- **Subtema:** Erro de fato
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-26440) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+Excepcionalmente, admite-se a modificação de julgado por meio de embargos de declaração com efeitos infringentes, para a correção de premissa equivocada com base em erro de fato, sobre a qual tenha se fundado o acórdão embargado, quando o erro tenha sido decisivo para o resultado do julgamento.

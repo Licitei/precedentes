@@ -8,6 +8,7 @@
 - **Assunto no catálogo:** Aquisição de imóvel por doação ao patrimônio estadual - Lei n. 273/81
 - **Unidade no rótulo:** PAA
 - **Identificador:** `pgems-par-ref-7-2019`
+- **Atualizações:** [Parecer Referencial PAA nº 002/2021](../pgems-par-paa-2-2021.md), aprovado pela Decisão GAB nº 091/2021, e [Parecer PAA nº 073/2022](../pgems-par-paa-73-2022.md), aprovado pela Decisão GAB nº 018/2023. O [PDF consolidado oficial](https://www.pge.ms.gov.br/wp-content/uploads/2023/02/Parecer-Referencial-PAA-007-2019-DEC-GAB-363-2019-SAD-Elaboracao-de-Check-list-aquiscao-de-imovel-por-doacao-ao-patrimonio-estadual..pdf) inclui a revisão de 2022, do processo nº 15/004159/2022, e a decisão de aprovação. A revisão examinou o impacto da Lei federal nº 14.133/2021 sobre a aquisição estadual de imóvel por doação e atualizou a referência legal na minuta de escritura pública do Anexo III.
 - **Fonte:** [PGE/MS — Consultoria Jurídica](https://www.pge.ms.gov.br/consultoria-juridica/)
 - **Fonte documental:** [https://www.pge.ms.gov.br/wp-content/uploads/2024/07/1.-Parecer-Referencial-PAA-007-2019-DEC-GAB-363-2019.pdf](https://www.pge.ms.gov.br/wp-content/uploads/2024/07/1.-Parecer-Referencial-PAA-007-2019-DEC-GAB-363-2019.pdf)
 - **Páginas do PDF:** 29; camada textual extraída (pdftotext)

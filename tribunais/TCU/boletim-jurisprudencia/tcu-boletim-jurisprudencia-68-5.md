@@ -1,0 +1,15 @@
+# TCU · Boletim de Jurisprudência 5/2013 · BOLETIM-JURISPRUDENCIA-68-5
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado do Boletim de Jurisprudência
+- **Identificador:** `tcu-boletim-jurisprudencia-68-5`
+- **Registro na fonte:** `BOLETIM-JURISPRUDENCIA-68-5`
+- **Edição:** Boletim de Jurisprudência 5/2013
+- **Julgado no boletim:** Acórdão 2238/2013 Plenário
+- **Referência no boletim:** Art. 37. A administração pública direta e indireta de qualquer dos Poderes da União, dos Estados, do Distrito Federal e dos Municípios obedecerá aos princípios de legalidade, impessoalidade, moralidade, publicidade e eficiência e, também, ao seguinte:XXI - ressalvados os casos especificados na legislação, as obras, serviços, compras e alienações serão contratados mediante processo de licitação pública que assegure igualdade de condições a todos os concorrentes, com cláusulas que estabeleçam obrigações de pagamento, mantidas as condições efetivas da proposta, nos termos da lei, o qual somente permitirá as exigências de qualificação técnica e econômica indispensáveis à garantia do cumprimento das obrigações.Art. 42. Nas concorrências de âmbito internacional, o edital deverá ajustar-se às diretrizes da política monetária e do comércio exterior e atender às exigências dos órgãos competentes.§ 4o Para fins de julgamento da licitação, as propostas apresentadas por licitantes estrangeiros serão acrescidas dos gravames conseqüentes dos mesmos tributos que oneram exclusivamente os licitantes brasileiros quanto à operação final de venda.§ 5o Para a realização de obras, prestação de serviços ou aquisição de bens com recursos provenientes de financiamento ou doação oriundos de agência oficial de cooperação estrangeira ou organismo financeiro multilateral de que o Brasil seja parte, poderão ser admitidas, na respectiva licitação, as condições decorrentes de acordos, protocolos, convenções ou tratados internacionais aprovados pelo Congresso Nacional, bem como as normas e procedimentos daquelas entidades, inclusive quanto ao critério de seleção da proposta mais vantajosa para a administração, o qual poderá contemplar, além do preço, outros fatores de avaliação, desde que por elas exigidos para a obtenção do financiamento ou da doação, e que também não conflitem com o princípio do julgamento objetivo e sejam objeto de despacho motivado do órgão executor do contrato, despacho esse ratificado pela autoridade imediatamente superior.
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [CSV oficial do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/boletim-jurisprudencia/boletim-jurisprudencia.csv)
+
+## Enunciado disponibilizado pela fonte
+
+A ausência, em edital de licitação internacional, de previsão de equalização das propostas ofertadas por licitantes nacionais e estrangeiros configura desobediência aos princípios da isonomia, da eficiência e do julgamento objetivo da licitação, previstos no art.37, incisoXXI, da Constituição Federal c/c o art.42, §§4º e 5º, da Lei 8.666/93.

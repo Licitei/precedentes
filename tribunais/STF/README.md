@@ -1,9 +1,12 @@
 # STF
 
-Supremo Tribunal Federal. **7.490 registros.**
+Supremo Tribunal Federal. **7.512 registros.**
 
 | Espécie | Registros |
 | --- | ---: |
+| [Acórdão](ac/) | 1 |
+| [Decisão monocrática](dm/) | 1 |
+| [Julgado citado em boletim oficial](julgados-em-boletins/) | 20 |
 | [Ação Declaratória de Constitucionalidade](adc/) | 52 |
 | [Ação Direta de Inconstitucionalidade](adi/) | 4.581 |
 | [Ação Direta de Inconstitucionalidade por Omissão](ado/) | 37 |

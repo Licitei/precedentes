@@ -18,3 +18,7 @@ ORIENTAÇÃO ADMINISTRATIVA 45 1. A Lei Estadual nº 6.062, de 27 de junho de 20
 Texto do bloco da orientação no catálogo HTML oficial, com espaços e quebras normalizados. Entidades HTML foram decodificadas pelo parser. O vínculo FONACON e outros atos apenas citados aparecem com o rótulo visível na página, inclusive identificadores numéricos de anexo quando publicados assim; esses atos não receberam identificador próprio neste lote e não foram atribuídos à PGERO. Não houve PDF nem OCR nesta série. A nota de revogação, quando impressa no catálogo, permanece atribuída. A presença no catálogo não confirma vigência atual, força vinculante ou exaustividade da série.
 
 [Índice da série](README.md) · [Índice da PGERO](../README.md)
+
+## Referência relacionada
+
+O catálogo aponta o Ofício nº 3237/2026/PGE-GAB (referência 69162799) a uma rota de visualização de protocolo no SEI de Rondônia. O inteiro teor do ofício segue por conferir.

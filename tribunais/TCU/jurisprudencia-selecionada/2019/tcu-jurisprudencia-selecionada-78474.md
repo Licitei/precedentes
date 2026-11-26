@@ -1,0 +1,18 @@
+# TCU · Jurisprudência Selecionada · JURISPRUDENCIA-SELECIONADA-78474
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado da Jurisprudência Selecionada
+- **Identificador:** `tcu-jurisprudencia-selecionada-78474`
+- **Registro na fonte:** `JURISPRUDENCIA-SELECIONADA-78474`
+- **Número do acórdão:** 7738
+- **Ano do acórdão:** 2019
+- **Colegiado:** Segunda Câmara
+- **Área:** Direito Processual
+- **Tema:** Princípio da ampla defesa
+- **Subtema:** Memorial
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [Pesquisa Integrada do TCU](https://pesquisa.apps.tcu.gov.br/documento/jurisprudencia-selecionada/JURISPRUDENCIA-SELECIONADA-78474) · [CSV oficial](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/jurisprudencia-selecionada/jurisprudencia-selecionada.csv)
+
+## Enunciado disponibilizado pela fonte
+
+Após o término da fase de instrução, documentação entregue pelos responsáveis tem natureza jurídica de memorial (art. 160, §§ 1º e 3º, do [Regimento Interno do TCU](<https://portal.tcu.gov.br/lumis/portal/file/fileDownload.jsp?fileId=8A81881F61CF81080161D2E383FA6D99>)) e, ainda que contenha argumentos inéditos aos autos, não vincula a formação de juízo do relator, podendo este até mesmo não autorizar sua juntada ao processo. Não existe na processualística do Tribunal etapa de contestação da instrução da unidade técnica e tampouco fase processual de réplica ao parecer do Ministério Público.

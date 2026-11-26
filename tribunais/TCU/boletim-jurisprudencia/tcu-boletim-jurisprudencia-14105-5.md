@@ -1,0 +1,14 @@
+# TCU · Boletim de Jurisprudência 509/2024 · BOLETIM-JURISPRUDENCIA-14105-5
+
+- **Órgão:** TCU
+- **Espécie:** Enunciado do Boletim de Jurisprudência
+- **Identificador:** `tcu-boletim-jurisprudencia-14105-5`
+- **Registro na fonte:** `BOLETIM-JURISPRUDENCIA-14105-5`
+- **Edição:** Boletim de Jurisprudência 509/2024
+- **Julgado no boletim:** Acórdão 1795/2024 Plenário (Auditoria, Relator Ministro Jhonatan de Jesus)
+- **Situação na fonte:** Não informada em campo próprio do CSV
+- **Fonte:** [CSV oficial do TCU](https://sites.tcu.gov.br/dados-abertos/jurisprudencia/arquivos/boletim-jurisprudencia/boletim-jurisprudencia.csv)
+
+## Enunciado disponibilizado pela fonte
+
+É ilegal a previsão de reajuste contratual com prazo contado da data da apresentação da proposta, pois o marco a partir do qual se computa intervalo de tempo para aplicação de índice de reajustamento é a data do orçamento estimado (art. 92, § 3º, da Lei 14.133/2021).
