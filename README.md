@@ -12,3 +12,7 @@ Súmulas, temas, consultas, orientações e manifestações de fontes oficiais. 
 Cada registro identifica sua fonte. O acervo inclui registros pendentes e cancelados; confira a situação no portal oficial.
 
 Por [Licitei](https://www.licitei.com.br). Veja também [leis brasileiras em Markdown](https://github.com/Licitei/leis).
+
+## Licença
+
+Código e organização do acervo sob [MIT](LICENSE). Decisões judiciais e demais atos oficiais não têm proteção de direito autoral (Lei 9.610/1998, art. 8º, IV).
