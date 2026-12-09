@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Checagem estrutural
-        run: python3 scripts/checar.py
+        run: python3 scripts/checar.py --conferir
       - name: Links de fonte (manual)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.links }}
         run: python3 scripts/checar.py --links
