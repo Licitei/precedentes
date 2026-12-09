@@ -5,6 +5,8 @@ Uso:
     python3 scripts/checar.py              # checa tudo e imprime a contagem
     python3 scripts/checar.py --escrever   # regrava totais e tabela por órgão
     python3 scripts/checar.py --links      # também testa as URLs dos campos Fonte*
+    python3 scripts/checar.py --indice     # regrava indice.jsonl.gz
+    python3 scripts/checar.py --conferir   # falha se indice.jsonl.gz divergir das fichas
 
 Regra de contagem (a mesma do README): conta-se cada ficha .md em tribunais/
 com o campo de lista "- **Identificador:**", excluídas as que trazem
@@ -22,6 +24,14 @@ Falhas (código de saída 1):
     "Texto adicional literal do cadastro" (lixo cadastral já declarado);
   - caractere U+FFFD;
   - link para pge.pr.gov.br no caminho antigo sites/default/arquivos_restritos.
+Índice (indice.jsonl.gz): uma linha JSON por ficha contada, ordenada por id,
+com id, caminho, orgao {sigla da pasta, nome do campo "Órgão"}, especie
+("Espécie"), situacao ("Situação na fonte" ou "Situação atribuída ao
+catálogo"), fonte_url (primeira URL de "Fonte do catálogo" ou "Fonte"),
+documentos ({data, url, sha256} de cada seção "## Documento publicado em
+DD/MM/AAAA": primeira URL e primeiro SHA-256 da seção) e sha256 do .md.
+Valores literais da primeira ocorrência do campo; campo ausente fica null.
+
 Avisos (não falham): ficha contada sem nenhum link http(s) nem link relativo
 para documento de apoio.
 """
@@ -31,6 +41,10 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import datetime as dt
+import gzip
+import hashlib
+import io
+import json
 import os
 import random
 import re
@@ -57,6 +71,9 @@ RE_HTTP = re.compile(r"https?://", re.I)
 RE_REL = re.compile(r"\]\(\s*<?((?!https?:|#|mailto:)[^)\s>]+)")
 RE_FONTE = re.compile(r"^\s*- \*\*Fonte[^*]*\*\*(.*)$", re.M)
 RE_URL = re.compile(r"https?://[^\s)<>\"\]]+")
+INDICE = RAIZ / "indice.jsonl.gz"
+RE_DOC = re.compile(r"^## Documento publicado em (\d{2})/(\d{2})/(\d{4})\s*$(.*?)(?=^## |\Z)", re.M | re.S)
+RE_SHA = re.compile(r"\b[0-9a-f]{64}\b")
 
 
 def br(n: int) -> str:
@@ -76,6 +93,34 @@ def destino_quebrado(dest: str) -> bool:
         if dest[m.start() - 1] != "=":
             return True
     return False
+
+
+def campo(texto: str, *rotulos: str) -> str | None:
+    """Valor literal da primeira linha "- **Rótulo:** valor" (primeiro rótulo presente)."""
+    for rotulo in rotulos:
+        m = re.search(rf"^- \*\*{re.escape(rotulo)}:\*\*[ \t]*(.*?)[ \t]*$", texto, re.M)
+        if m:
+            return m.group(1)
+    return None
+
+
+def registro(p: Path, ident: str, texto: str, dados: bytes) -> dict:
+    fonte = campo(texto, "Fonte do catálogo", "Fonte")
+    url = RE_URL.search(fonte) if fonte else None
+    docs = []
+    for m in RE_DOC.finditer(texto):
+        u, h = RE_URL.search(m[4]), RE_SHA.search(m[4])
+        docs.append({"data": f"{m[3]}-{m[2]}-{m[1]}", "url": u and u.group(0), "sha256": h and h.group(0)})
+    return {
+        "id": ident,
+        "caminho": rel(p),
+        "orgao": {"sigla": p.relative_to(TRIBUNAIS).parts[0], "nome": campo(texto, "Órgão")},
+        "especie": campo(texto, "Espécie"),
+        "situacao": campo(texto, "Situação na fonte", "Situação atribuída ao catálogo"),
+        "fonte_url": url and url.group(0),
+        "documentos": docs or None,
+        "sha256": hashlib.sha256(dados).hexdigest(),
+    }
 
 
 def fora_de_secao_literal(texto: str):
@@ -101,6 +146,7 @@ class Resultado:
         self.dirs: set[str] = set()
         self.sem_http: dict[str, set[str]] = {}
         self.fichas: set[str] = set()
+        self.registros: dict[str, dict] = {}
 
     def erro(self, msg: str) -> None:
         self.erros.append(msg)
@@ -154,6 +200,7 @@ def varrer() -> Resultado:
                 r.erro(f"{rel(p)}: Identificador `{ident}` repetido (já em {r.ids[ident]})")
             else:
                 r.ids[ident] = rel(p)
+                r.registros[ident] = registro(p, ident, texto, dados)
             if ident != nome[:-3]:
                 r.nome_diferente += 1
                 r.erro(f"{rel(p)}: Identificador `{ident}` diferente do nome do arquivo")
@@ -264,6 +311,37 @@ def checar_documentos(r: Resultado, escrever: bool, data: str) -> None:
         r.erro(f"COBERTURA.md: diz {m[2]} IDs em {m[4]} órgãos; contagem dá {br(total)} em {orgaos}")
 
 
+# --- Índice -----------------------------------------------------------------
+
+def linhas_indice(r: Resultado) -> bytes:
+    return b"".join(
+        json.dumps(r.registros[i], ensure_ascii=False, separators=(",", ":")).encode() + b"\n"
+        for i in sorted(r.registros)
+    )
+
+
+def indice(r: Resultado, escrever: bool, conferir: bool) -> None:
+    esperado = linhas_indice(r)
+    if escrever:
+        buf = io.BytesIO()
+        with gzip.GzipFile(filename="", mode="wb", fileobj=buf, compresslevel=9, mtime=0) as gz:
+            gz.write(esperado)
+        INDICE.write_bytes(buf.getvalue())
+    if not conferir:
+        return
+    if not INDICE.exists():
+        r.erro(f"{rel(INDICE)} não existe (rode --indice)")
+        return
+    atual = gzip.decompress(INDICE.read_bytes())
+    linhas = [json.loads(l) for l in atual.splitlines()]
+    total, orgaos = sum(r.por_orgao.values()), len(r.por_orgao)
+    n_orgaos = len({l["orgao"]["sigla"] for l in linhas})
+    if (len(linhas), n_orgaos) != (total, orgaos):
+        r.erro(f"{rel(INDICE)}: {br(len(linhas))} linhas em {n_orgaos} órgãos; contagem dá {br(total)} em {orgaos}")
+    if atual != esperado:
+        r.erro(f"{rel(INDICE)} diverge das fichas (rode --indice)")
+
+
 # --- Links (opcional) -------------------------------------------------------
 
 def testar(url: str, timeout: float) -> tuple[str, str]:
@@ -328,6 +406,12 @@ def autoteste() -> None:
         assert not RE_MOJIBAKE.search(s), s
     literal = "### Texto adicional literal do cadastro\n\n    dornÃºIAÇEU\n\n## Outra\n\nSaÃºde"
     assert [n for n, l in fora_de_secao_literal(literal) if RE_MOJIBAKE.search(l)] == [7]
+    ficha = ("- **Órgão:** Comissão Mista\n- **Fonte:** [A](https://a.gov.br/x) · [B](https://b.gov.br)\n"
+             "## Documento publicado em 27/01/2015\n\n[PDF](https://a.gov.br/s.pdf) — SHA-256 `" + "f" * 64 + "`.\n"
+             "### Página\n\n## Conferência\n\n" + "e" * 64)
+    reg = registro(TRIBUNAIS / "CMRI/sum/x.md", "x", ficha, b"")
+    assert (reg["orgao"]["nome"], reg["especie"], reg["fonte_url"]) == ("Comissão Mista", None, "https://a.gov.br/x"), reg
+    assert reg["documentos"] == [{"data": "2015-01-27", "url": "https://a.gov.br/s.pdf", "sha256": "f" * 64}], reg
     assert RE_TOTAL_README.search("Recontagem estrutural de 09/12/2026: 94.871 IDs únicos em 261 órgãos")
     print("autoteste: ok")
 
@@ -336,6 +420,8 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--escrever", action="store_true", help="regrava totais e tabela por órgão")
     ap.add_argument("--data", default=dt.date.today().strftime("%d/%m/%Y"), help="data da recontagem para --escrever")
+    ap.add_argument("--indice", action="store_true", help="regrava indice.jsonl.gz")
+    ap.add_argument("--conferir", action="store_true", help="falha se indice.jsonl.gz divergir das fichas")
     ap.add_argument("--links", action="store_true", help="testa as URLs dos campos Fonte* (rede)")
     ap.add_argument("--amostra", type=int, help="com --links, testa só N URLs sorteadas")
     ap.add_argument("--timeout", type=float, default=30)
@@ -350,6 +436,7 @@ def main() -> int:
 
     r = varrer()
     checar_documentos(r, a.escrever, a.data)
+    indice(r, a.indice, a.conferir or a.indice)
 
     total = sum(r.por_orgao.values())
     print(f"Contagem: {br(total)} IDs únicos em {len(r.por_orgao)} órgãos; "
