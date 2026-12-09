@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 081/2022 - PGE )
 - **Ementa no catálogo:** Lei Federal nº 14.133, de 1º de abril de 2021; Decreto Estadual nº 10.086, de 17 de janeiro de 2022. Possibilidade de utilização, de modo excepcional e transitório, do Portal da Transparência do Estado do Paraná, em substituição ao Portal Nacional de Compras Públicas, até a sua efetiva integração e adequação, para os mesmos fins. Meios de divulgação dos atos advindos da aplicação da Lei nº 14.133/2021.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa053pge.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa053pge.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa053pge.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa053pge.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `d2c4699c02955515a03aa2e5013607d85c377b8ce6e0cd5bf3f65d6ab7d0877a`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa053pge.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa053pge.pdf)
 
 #### Página física 1
 

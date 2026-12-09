@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 047/2020-PGE )
 - **Ementa no catálogo:** Contratos Administrativos. Dispensa de Licitação. Declaração de inconstitucionalidade do inciso VII do art. 34 da Lei Estadual n.15.608/2007.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-03/orientacaoadministrativa040.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-03/orientacaoadministrativa040.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2020-03/orientacaoadministrativa040.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2020-03/orientacaoadministrativa040.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Ocorrência no Diário Oficial
@@ -24,7 +25,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `7072a9b929b58245c737ddd460e364a3c5bff46aa416c78fa020a55e84382fed`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-03/orientacaoadministrativa040.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2020-03/orientacaoadministrativa040.pdf)
 
 #### Página física 1
 

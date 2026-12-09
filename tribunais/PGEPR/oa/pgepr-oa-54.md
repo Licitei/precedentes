@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 082/2022 - PGE )
 - **Ementa no catálogo:** Lei Federal nº 14.133, de 1º de abril de 2021; Decreto Estadual nº 10.086, de 17 de janeiro de 2022. Possibilidade de adesão às Atas de Registro de Preços do Estado do Paraná por parte dos Municípios. Limites para as aquisições ou contratações adicionais; Impossibilidade de adesão pelos órgãos ou entidades da Administração Pública estadual à Ata de Registro de Preços de órgão ou entidade municipal; Possibilidade de exigência de adesão à Ata de registro de Preços de órgão gerenciador da Administração Pública estadual para fins de transferências voluntárias e se destinada à execução descentralizada de programa ou projeto estadual.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa054pge.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa054pge.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa054pge.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa054pge.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `ac2794400df82f0cbc7595fa15050b1ea51e1891048e5dfdcf6bfab034185e26`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa054pge.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa054pge.pdf)
 
 #### Página física 1
 

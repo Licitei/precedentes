@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 277/2022 - PGE )
 - **Ementa no catálogo:** Regimes de Execução
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm069PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm069PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm069PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm069PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Quebras e hifens de composição foram conservados conforme o candidato. Descri�
 
 ### Documento — SHA-256 `ae7be424f7d25a4fa2c15cc221dae936d4f3813a9edcaa1b9445fe91ba7d2a31`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm069PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm069PGE.pdf)
 
 #### Página física 1
 

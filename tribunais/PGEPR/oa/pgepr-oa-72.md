@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 280/2022 - PGE )
 - **Ementa no catálogo:** Aditivos para Acréscimos e Supressões. Obras e Serviços de Engenharia
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm072PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm072PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm072PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm072PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Quebras e hifens de composição foram conservados conforme o candidato. Descri�
 
 ### Documento — SHA-256 `ca72c86e6dfb60511afa66afc38c9e553595ace0ce36039803e30c0a61e10733`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm072PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm072PGE.pdf)
 
 #### Página física 1
 

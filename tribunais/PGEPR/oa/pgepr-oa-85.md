@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 059/2024-PGE )
 - **Ementa no catálogo:** Contratações de baixo valor. Substituição do instrumento contratual. Hipóteses de substituição do instrumento contratual.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2024-04/Orient-adm085PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2024-04/Orient-adm085PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2024-04/Orient-adm085PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2024-04/Orient-adm085PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -22,7 +23,7 @@ O nome documental da folha ePROTOCOLO conserva a forma “INTERINCIDOART.”, co
 
 ### Documento — SHA-256 `602ec1fc62e8c3a403318bd846516b30f47d469b42116a32826ea5c05649f3f2`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2024-04/Orient-adm085PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2024-04/Orient-adm085PGE.pdf)
 
 #### Página física 1
 

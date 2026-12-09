@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado Pela Resolução PGE nº 089/ 2020-PGE )
 - **Ementa no catálogo:** Medida Provisória nº 961, de 07 de maio de 2020. Contratos Administrativos. Período de Aplicação e Efeitos da Medida Provisória. Limites para Dispensa de Licitação. Pagamento Antecipado. Regime Diferenciado De Contratações - Rd ( Suspensa pela Orientação Administrativa n. 46 )
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa046.pdf](http://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa046.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa046.pdf](http://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa046.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ O arquivo anteriormente associado pelo catálogo, de hash c4360f3123d1…, impri
 
 ### Documento 1 — SHA-256 `b25cd87806bc9b9a3977712a9e5d085627306df87170fa59486014cdc44098fa`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa041de2020SUSPENSA_0.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa041de2020SUSPENSA_0.pdf)
 
 #### Página física 1
 

@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução° 262/2022 - PGE )
 - **Ementa no catálogo:** Proposta de anteprojeto de lei estadual que contiver matérias estranhas ao seu objeto principal ou a este não vinculadas
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm059PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm059PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm059PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm059PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `a3d04fd413c76627febf54f32582f04c3bc04342e47b061588f5dc6aa5a23d6b`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm059PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm059PGE.pdf)
 
 #### Página física 1
 

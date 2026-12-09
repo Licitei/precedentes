@@ -1,7 +1,8 @@
 # PGEPR · Minuta vinculada à Orientação Administrativa 16
 
 - **Registro relacionado:** [pgepr-oa-16](../pgepr-oa-16.md)
-- **Fonte:** [DOCX oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-03/anexo_3_minutaorientacaoadministrativan16_0.docx)
+- **Fonte:** [DOCX oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2026-03/anexo_3_minutaorientacaoadministrativan16_0.docx)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **SHA-256 do DOCX:** `01cd0ecae6e52907e6a2901d69a2198147c01ca9f943dc703689471c9fbc6ec0`
 
 ## Documento e limites

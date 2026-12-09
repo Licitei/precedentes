@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 148/2023-PGE)
 - **Ementa no catálogo:** Pagamento a maior ao Servidor Público Estadual. Circunstâncias em que é possível – ou não - exigir o ressarcimento ao Erário. STJ – TEMAS 531 e 1.009.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-08/Orient-adm083PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-08/Orient-adm083PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2023-08/Orient-adm083PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-08/Orient-adm083PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ A fonte é a Resolução n.º 148/2023 – PGE, que enuncia a Orientação Admin
 
 ### Documento — SHA-256 `0d891fb5400fdb2d00a9fe56f536108bbe029ece1dd35681889a29a9b9b2544a`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-08/Orient-adm083PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-08/Orient-adm083PGE.pdf)
 
 #### Página física 1
 

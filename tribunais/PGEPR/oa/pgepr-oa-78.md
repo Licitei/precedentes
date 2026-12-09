@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 286/2022 - PGE )
 - **Ementa no catálogo:** Contratação de Serviços Públicos monopolizados.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm078PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm078PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm078PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm078PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ As referências semelhantes às da outra orientação permanecem atribuídas a e
 
 ### Documento — SHA-256 `45b0285bdf4524bffdd3a9139414529d538a5d605a42b87fdbd04ae4e758f77f`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm078PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm078PGE.pdf)
 
 #### Página física 1
 

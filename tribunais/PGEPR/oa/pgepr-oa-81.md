@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 289/2022 - PGE )
 - **Ementa no catálogo:** Regime especial para microempresas e empresas de pequeno porte. Parâmetro de configuração do empate ficto. Melhor proposta existente e válida
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm081PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm081PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm081PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm081PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -18,7 +19,7 @@ As páginas abaixo foram transcritas de imagens e cotejadas integralmente em rev
 
 ### Documento — SHA-256 `99196eed31eebc90605f79ea33cfb2fc70dafa2593f29ae20f92421239c9db2e`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2023-01/Orient-adm081PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2023-01/Orient-adm081PGE.pdf)
 
 #### Página física 1
 

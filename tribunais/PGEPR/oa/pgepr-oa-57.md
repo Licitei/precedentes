@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 150/2022 - PGE
 - **Ementa no catálogo:** Lei Federal nº 14.133, de 1º de abril de 2021; Decreto Estadual nº 10.086, de 17 de janeiro de 2022 .Elaboração do Plano de Contratações Anual dos órgãos e entidades da Administração Pública Estadual – PAC, e do Plano de Contratações Anual do Estado – PAC-E. Data de implementação na Administração Pública do Estado do Paraná do primeiro PAC-E com base nos PAC's.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [resol_150-2022_dioe-11229.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-08/resol_150-2022_dioe-11229.pdf); confrontação [Resolução PGE 150/2022](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=269325&indice=1&totalRegistros=147&anoSpan=2022&anoSelecionado=2022&mesSelecionado=0&isPaginado=true)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [resol_150-2022_dioe-11229.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-08/resol_150-2022_dioe-11229.pdf); confrontação [Resolução PGE 150/2022](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=269325&indice=1&totalRegistros=147&anoSpan=2022&anoSelecionado=2022&mesSelecionado=0&isPaginado=true)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -22,7 +23,7 @@ O título do documento é “Resolução nº 150/2022-PGE”, com subtítulo “
 
 ### Documento 1 — SHA-256 `d4bd2a16338ad9438a74c3d8f0b9225bf9d543478171abab1723ad21837d587e`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-08/resol_150-2022_dioe-11229.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-08/resol_150-2022_dioe-11229.pdf)
 
 #### Página física 1
 

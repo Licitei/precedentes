@@ -9,10 +9,11 @@
 - **Situação no catálogo:** Substituída pela Orientação n° 081/PGE
 - **Ementa no catálogo:** Artigos 44 e 45 da Lei Complementar 123, de 14 de dezembro de 2006; art. 5º do Decreto 2.474, de 25 de setembro de 2015. Licitação Pública. Pregão. Regime especial para microempresas e empresas de pequeno porte. Parâmetro de configuração do empate ficto. Melhor proposta existente e válida.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 - **Nota literal do catálogo:** Substituída pela Orientação n° 081/PGE; âncoras no catálogo: `#Orientação81`
 
-- **Fonte do corpo histórico:** [PDF oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-08/orientacaoadministrativa043de2020.pdf); SHA-256 `49cbbbef7279db58c9a96368c9ded7fc39f089a3ea98dfc149f71e03159918bc`; 3 páginas.
+- **Fonte do corpo histórico:** [PDF oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2020-08/orientacaoadministrativa043de2020.pdf); SHA-256 `49cbbbef7279db58c9a96368c9ded7fc39f089a3ea98dfc149f71e03159918bc`; 3 páginas.
 
 ## Ocorrência no Diário Oficial
 

@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF Editado pela Resolução nº 051/2026-PGE
 - **Ementa no catálogo:** Sigilo Fiscal. Sigilo Fiscal e acesso à informação. Situações que configuram ou não violação ao dever de sigilo fiscal.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Fonte documental:** [Anexo DOCX no catálogo PGE/PR](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-03/anexo_3_minutaorientacaoadministrativan16_0.docx); texto conferido também com a [Resolução PGE 051/2026](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=386941&indice=1&totalRegistros=49&anoSpan=2026&anoSelecionado=2026&mesSelecionado=0&isPaginado=true) (publicada no DIOE nº 12097 de 03/03/2026)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Fonte documental:** [Anexo DOCX no catálogo PGE/PR](https://www.pge.pr.gov.br/sites/pge/files/documento/2026-03/anexo_3_minutaorientacaoadministrativan16_0.docx); texto conferido também com a [Resolução PGE 051/2026](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=386941&indice=1&totalRegistros=49&anoSpan=2026&anoSelecionado=2026&mesSelecionado=0&isPaginado=true) (publicada no DIOE nº 12097 de 03/03/2026)
 - **Suportes separados:** resolução em HTML nativo e minuta DOCX em duas páginas de paginação local.
 - **Capturas:** HTTP 200 em 04/11/2026; 24957052 bytes; SHA-256 `01cd0ecae6e52907e6a2901d69a2198147c01ca9f943dc703689471c9fbc6ec0`
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`

@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 016/2022 - PGE )
 - **Ementa no catálogo:** Acordos, transações, TAJ’s ou TAC’s por autarquias representadas judicialmente pela PGE. A celebração de acordo, transação, TAC – Termo de Ajuste de Conduta ou TAJ - Termo de Acordo Judicial envolvendo matérias sub judice e de interesse de autarquias representadas pela Procuradoria-Geral do Estado é de competência da PGE. Artigo 132 da Constituição Federal, artigo 123 da Constituição Estadual, Leis Complementares Estaduais 26/1985 e 195/2016.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-02/orientacaoadministrativa051pge.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-02/orientacaoadministrativa051pge.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2022-02/orientacaoadministrativa051pge.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-02/orientacaoadministrativa051pge.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `c9bee1fc0671d1c28f25f5801cd0346d4653e857756a31b108cb695bbff96c8e`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-02/orientacaoadministrativa051pge.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-02/orientacaoadministrativa051pge.pdf)
 
 #### Página física 1
 

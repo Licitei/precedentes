@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 069/2022 - PGE )
 - **Ementa no catálogo:** Capítulo IV, da Lei Estadual nº. 20.656/2021. O Ajustamento de Conduta previsto no Capítulo IV, da Lei Estadual nº. 20.656/2021 é aplicável aos fatos ocorridos antes da vigência da citada lei, sendo irrelevante o termo inicial da persecução do ilícito, que se tem com a instauração do processo sancionatório. As normas do Capítulo IV, da Lei Estadual nº. 20.656/2021 incidem nos processos regidos por leis que regulem a aplicação de sanções a servidores públicos ou a quem se sujeite ao poder punitivo da Administração Pública Estadual, salvo regulamentação específica em lei sobre o Ajustamento de Conduta ou outro instituto com semelhante finalidade.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa052pge.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa052pge.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa052pge.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa052pge.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `4b5f0881e6af5a85510c03da2975744ba71f9415266f45137cd94a5868f9ef78`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-04/orientacaoadministrativa052pge.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-04/orientacaoadministrativa052pge.pdf)
 
 #### Página física 1
 

@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editada pela Resolução nº 35/2020-PGE )
 - **Ementa no catálogo:** MILITARES. Promoção na carreira. O ato administrativo funcional de promoção só se perfectibiliza com o preenchimento de todos os requisitos legais, pressupondo a existência de vagas na classe superior e a respectiva disponibilidade orçamentária e financeira. Os efeitos funcionais e financeiros da promoção só têm início com a publicação do ato de concessão na imprensa oficial (Diário Oficial do Estado do Paraná), sendo vedada a distribuição de efeitos retroativos, ressalvadas hipóteses específicas nas quais haja previsão legal e motivação expressa para tal finalidade. ( Revogada pela Resolução 152/2021-PGE )
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa039.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa039.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa039.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa039.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Ocorrência no Diário Oficial
@@ -24,7 +25,7 @@ Este mesmo arquivo esteve também associado à ficha 48 no catálogo. O título 
 
 ### Documento 1 — SHA-256 `aad2b10c290fad6fdf2b09af27ccfe2198bf061af6d7502cfb6591dd2bc2375a`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa039.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa039.pdf)
 
 #### Página física 1
 

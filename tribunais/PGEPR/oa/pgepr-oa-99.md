@@ -9,7 +9,8 @@
 - **Situação no catálogo:** ​ PDF (Editado pela Resolução nº 276/2025-PGE )
 - **Ementa no catálogo:** Diretrizes aplicáveis à prestação de contas de projetos financiados por convênio para pesquisa, desenvolvimento e inovação, termo de outorga para subvenção econômica e termo de outorga de auxílio, no âmbito do Marco Legal de Ciência, Tecnologia e Inovação (Lei nº 20.541/2021) e de seu regulamento (Decreto nº 1.350/2023)
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-02/Orientac%C3%A3o_administrativa_099_2025.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-02/Orientac%C3%A3o_administrativa_099_2025.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2026-02/Orientac%C3%A3o_administrativa_099_2025.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2026-02/Orientac%C3%A3o_administrativa_099_2025.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Brasão, logomarca, molduras, cores e alinhamento foram observados nas imagens; 
 
 ### Documento — SHA-256 `08cf15fdf17fb22404dc9005ead79638d0351c2503c5a3238ddf431154d4eb4f`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-02/Orientac%C3%A3o_administrativa_099_2025.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2026-02/Orientac%C3%A3o_administrativa_099_2025.pdf)
 
 #### Página física 1
 
