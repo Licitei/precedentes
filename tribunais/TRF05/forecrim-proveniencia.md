@@ -1,6 +1,6 @@
 # TRF05 · Catálogo Forecrim — proveniência
 
-**38 identidades:** 29 enunciados, incluindo um cancelado, e nove recomendações. A [página Eventos do Forecrim](https://www.trf5.jus.br/index.php/eventos-do-forecrim), no Portal GMF do TRF5, apresenta 31 posições de enunciados e nove de recomendações. As recomendações 01 e 02 declaram expressamente que são os antigos enunciados 21 e 22, requalificados no III Forecrim; cada par está num só registro. A cópia oculta das tabelas para exportação não foi contada novamente. O TRF05 passa de 26 para 64 registros neste lote.
+**38 identidades:** 29 enunciados, incluindo um cancelado, e nove recomendações. A [página Eventos do Forecrim](https://www.trf5.jus.br/index.php/gmf/eventos-do-forecrim), no Portal GMF do TRF5, apresenta 31 posições de enunciados e nove de recomendações. As recomendações 01 e 02 declaram expressamente que são os antigos enunciados 21 e 22, requalificados no III Forecrim; cada par está num só registro. A cópia oculta das tabelas para exportação não foi contada novamente. O TRF05 passa de 26 para 64 registros neste lote.
 
 ## Âmbito e identidade
 
@@ -19,6 +19,8 @@ A página imprime “Última atualização: 24/09/2026”. É uma data editorial
 A [página do Portal GMF](https://www.trf5.jus.br/index.php/gmf) liga a “Eventos do Forecrim”. O par do Portal GMF em 30/10/2026 respondeu HTTP 200, 33.442 bytes em cada captura e SHA-256 `1d5d379068fba127224ebc3c130ce510666b9a6eec4c16f35abc36b14d38d6d1`.
 
 As duas capturas de Eventos do Forecrim, na mesma data, responderam HTTP 200, **118.789 bytes** cada e SHA-256 **`1bc60ff19c966009c905a99ab6849fb1a1137da57e5cad02b4e59bdb903b273d`**. A página tem quatro tabelas: as duas visíveis e duas dentro de `div#export.d-none`. Os campos de texto da cópia oculta coincidem com os das tabelas visíveis, mas a cópia serve à exportação e não é outra edição ou outra série. Os pares de capturas têm os mesmos campos, corpos, datas e ordem.
+
+Em 09/12/2026, o endereço `https://www.trf5.jus.br/index.php/eventos-do-forecrim`, usado nas capturas de 30/10/2026, respondeu HTTP 404. O Portal GMF passou a ligar “Eventos do Forecrim” em [`/index.php/gmf/eventos-do-forecrim`](https://www.trf5.jus.br/index.php/gmf/eventos-do-forecrim), que respondeu HTTP 200 (119.752 bytes, “Última atualização: 06/11/2026”). Os links das fichas foram trocados para esse endereço. O conteúdo da página atual não foi recotejado com as fichas; as capturas e o SHA-256 acima continuam sendo a base da transcrição.
 
 Dois endereços de categorias encontrados no índice de busca responderam 404; a coleta utiliza a página acessível ligada pelo Portal GMF. As falhas não foram interpretadas como ausência do catálogo. HTMLs, recibos, scripts e derivados permanecem privados. O repositório contém apenas Markdown.
 

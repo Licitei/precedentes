@@ -9,7 +9,9 @@
 - **Situação no catálogo:** PDF
 - **Ementa no catálogo:** Contrato Programa "Escola 1000-SEED". Lista de Verificação. Manifestação jurídica.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/17.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/17.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/17.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/17.pdf)
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -18,7 +20,7 @@ Os documentos abaixo foram transcritos por imagem e cotejados integralmente em r
 
 ### Documento 1 — SHA-256 `35eab670ca746c426dccc3054033c5272d3916920b9fc0c21014848c7df3dc53`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/17.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/17.pdf)
 
 #### Página física 1
 

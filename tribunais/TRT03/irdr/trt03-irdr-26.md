@@ -21,6 +21,6 @@ juízo a rescisão indireta do contrato de trabalho.
 
 ## Processos paradigma
 
-- [00139122120245030000](http://https://pje-consulta.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0013912-21.2024.5.03.0000/2)
+- [00139122120245030000](https://pje-consulta.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0013912-21.2024.5.03.0000/2)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

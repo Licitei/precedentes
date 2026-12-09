@@ -3372,7 +3372,7 @@ Referência anotada: [http://leismunicipa.is/eijmq](http://leismunicipa.is/eijmq
 
 Referência anotada: [http://www.goiania.go.gov.br/html/gabinete\_civil/sileg/dados/legis/ordinaria/2007/ordinaria85272007.pdf](http://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/ordinaria/2007/ordinaria85272007.pdf).
 
-Referência anotada: [http://www.goiania.go.gov.br/html/gabinete\_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdfhttp:/www.goiania.go.gov.br/html/gabinete\_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdf](http://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdfhttp:/www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdf).
+Referência anotada: [http://www.goiania.go.gov.br/html/gabinete\_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdfhttp:/www.goiania.go.gov.br/html/gabinete\_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdf](http://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/ordinaria/2007/ordinaria85542007.pdf).
 
 Referência anotada: [http://www.goiania.go.gov.br/html/gabinete\_civil/sileg/dados/legis/ordinaria/2007/ordinaria85732007.pdf](http://www.goiania.go.gov.br/html/gabinete_civil/sileg/dados/legis/ordinaria/2007/ordinaria85732007.pdf).
 

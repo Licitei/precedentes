@@ -9,7 +9,9 @@
 - **Situação no catálogo:** PDF
 - **Ementa no catálogo:** Militares. Progressão na carreira.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Fonte documental:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/11.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/11.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Fonte documental:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/11.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/11.pdf)
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 - **Páginas do PDF:** 2; transcrição visual integral e revisão independente em 05/11/2026
 - **Capturas:** HTTP 200 em 04/11/2026; 2501347 bytes; SHA-256 `dd8c0fa0d92511bcc799df360d6a1807ac2fd9dd9a049649c1feed4f174b50cb`
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`

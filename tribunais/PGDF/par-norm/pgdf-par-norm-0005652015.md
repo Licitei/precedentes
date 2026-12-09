@@ -7,7 +7,7 @@
 - **Número no sistema:** 0005652015
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA ESPECIAL DA ATIVIDADE CONSULTIVA
-- **Assunto no sistema:** DESCONTO EM CONTRACHEQUE, A T�TULO DE CONTRIBUI��O SINDICAL
+- **Assunto no sistema:** DESCONTO EM CONTRACHEQUE, A TÍTULO DE CONTRIBUIÇÃO SINDICAL
 - **Identificador:** `pgdf-par-norm-0005652015`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2015/PRCON.0565.2015.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2015/PRCON.0565.2015.pdf)

@@ -9,7 +9,9 @@
 - **Relator:** Aníbal de Castro Passos Ramos
 - **Data:** Cuiabá, 30 de setembro de 2025
 - **OJN correlata:** [`pgemt-ojn-006-2025`](../ojn/pgemt-ojn-006-2025.md)
-- **Fonte documental:** URL longa do catálogo (arquivo capturado `parecer-043.pdf`)
+- **Fonte documental:** [PDF do parecer referencial ligado à OJN 006/CPPGE/2025 no catálogo](https://www.pge.mt.gov.br/documents/d/pge/voto-3055-seaf-pro-2025-03087-2025-00003012-sgaci-subprocuradoria-geral-administrativa-e-de-controle-interno-secretaria-de-estado-de-agricultura-familiar-de-mato-grosso-seaf-patrimonio-documentos-1-) (arquivo capturado `parecer-043.pdf`)
+- **Catálogo:** [Orientações Jurídico-Normativas e Pareceres Referenciais — PGE/MT](https://www.pge.mt.gov.br/pt/orientacoes-juridico-normativas-e-pareceres-referenciais)
+- **Conferência do vínculo (09/12/2026):** HTTP 200, 416483 bytes, mesmo SHA-256 da captura. O endereço do catálogo usa “voto-3055” no nome do arquivo; o PDF imprime Voto nº 3057/CPPGE/2025.
 - **Páginas físicas do PDF:** 24
 - **Capturas:** duas respostas HTTP 200 em 04/11/2026, 416483 bytes cada; SHA-256 `fb604939be99f0a3a8cd09dec741bb8a1dfcd1779a81f30e05834b07619d1af4`
 - **Nota:** suporte documental atribuído à OJN; banner Check Point Threat Extraction do PDF capturado foi omitido da transcrição.

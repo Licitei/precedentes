@@ -7,7 +7,7 @@
 - **Número no sistema:** 0010482016
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA GERAL DO CONSULTIVO
-- **Assunto no sistema:** PROCESSAMENTO E COBRAN�A DE CR�DITOS TRIBUT�RIOS E N�O TRIBUT�RIOS DE COMPET�NCIA DA AGEFIS
+- **Assunto no sistema:** PROCESSAMENTO E COBRANÇA DE CRÉDITOS TRIBUTÁRIOS E NÃO TRIBUTÁRIOS DE COMPETÊNCIA DA AGEFIS
 - **Identificador:** `pgdf-par-norm-0010482016`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2016/PRCON.1048.2016.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2016/PRCON.1048.2016.pdf)

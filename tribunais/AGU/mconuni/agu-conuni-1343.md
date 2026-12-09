@@ -58,7 +58,7 @@ Campo vazio na fonte.
 
 #### Despacho CGU
 
-    DESPACHO DO CONSULTOR-GERAL DA UNIÃƒO NÂ° 363/2016
+    DESPACHO DO CONSULTOR-GERAL DA UNIÃO N° 363/2016
 
 #### Código da origem do despacho CGU
 
@@ -70,7 +70,7 @@ Campo vazio na fonte.
 
 #### Despacho AGU
 
-    DESPACHO DO ADVOGADO-GERAL DA UNIÃƒO  SN
+    DESPACHO DO ADVOGADO-GERAL DA UNIÃO  SN
 
 #### Código da origem do despacho AGU
 

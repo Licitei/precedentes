@@ -7,7 +7,7 @@
 - **Número no sistema:** 0005182018
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA ESPECIAL DA ATIVIDADE CONSULTIVA
-- **Assunto no sistema:** CONTRATA��O DIRETA POR MEIO DE INEXIGIBILIDADE DE LICITA��O.
+- **Assunto no sistema:** CONTRATAÇÃO DIRETA POR MEIO DE INEXIGIBILIDADE DE LICITAÇÃO.
 - **Identificador:** `pgdf-par-norm-0005182018`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2018/PRCON.0518.2018.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2018/PRCON.0518.2018.pdf)

@@ -70,7 +70,7 @@ Campo vazio na fonte.
 
 #### Despacho AGU
 
-    DESPACHO DO MINISTRO CHEFE DA ADVOCACIA-GERAL DA UNIÃƒO NÂº 347
+    DESPACHO DO MINISTRO CHEFE DA ADVOCACIA-GERAL DA UNIÃO Nº 347
 
 #### Código da origem do despacho AGU
 

@@ -9,7 +9,9 @@
 - **Situação no catálogo:** PDF
 - **Ementa no catálogo:** Licitações e dispensa. Análise sobre a alteração dos limites das modalidades da Lei n.º 8.666/93. Aplicabilidade do Decreto Federal n.° 9.412, de 18 de junho de 2018.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/27.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/27.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/27.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/27.pdf)
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +22,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `1f1f29008a7b2ea517b72a4ad54cc2791e364609e8ec51c18ef03bf164d62056`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/27.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/27.pdf)
 
 #### Página física 1
 

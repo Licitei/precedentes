@@ -9,6 +9,7 @@
 - **Situação no catálogo:** PDF
 - **Ementa no catálogo:** Implantação em folha de condenações judiciais - RPV. Lei n.° 18.664/2015, art. 4°, § 1°. Decreto n.° 3.878/2016. Procedimentos prévios para celebração de acordo - Autorização prévia da SEFA.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/Orientacao28de2018.pdf](http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/Orientacao28de2018.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `02ac29da8747d145a14bdd6c44c29d22f966933aaf152effbaa0131ab9780da4`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/28.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/28.pdf)
 
 #### Página física 1
 

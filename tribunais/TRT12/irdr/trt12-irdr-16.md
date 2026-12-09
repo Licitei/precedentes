@@ -19,6 +19,6 @@ Tese Jurídica nº 11 em IRDR: "MULTA DO ART. 467 DA CLT. NÃO REALIZAÇÃO DE A
 ## Processos paradigma
 
 - [00004617920215120000](https://pje.trt12.jus.br/consultaprocessual/detalhe-processo/0000461-79.2021.5.12.0000/2)
-- [00001401920205120052](http://https://pje.trt12.jus.br/consultaprocessual/detalhe-processo/0000140-19.2020.5.12.0052/2)
+- [00001401920205120052](https://pje.trt12.jus.br/consultaprocessual/detalhe-processo/0000140-19.2020.5.12.0052/2)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

@@ -7,7 +7,7 @@
 - **Número no sistema:** 0005162018
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA ESPECIAL DA ATIVIDADE CONSULTIVA
-- **Assunto no sistema:** AFASTAMENTO PARA CURSO DE P�S-GRADUA��O LATO SENSU
+- **Assunto no sistema:** AFASTAMENTO PARA CURSO DE PÓS-GRADUAÇÃO LATO SENSU
 - **Identificador:** `pgdf-par-norm-0005162018`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2018/PRCON.0516.2018SEI.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2018/PRCON.0516.2018SEI.pdf)

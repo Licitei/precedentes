@@ -9,6 +9,7 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n°25/2019-PGE )
 - **Ementa no catálogo:** Art. 21 da Lei de Introdução às Normas do Direito Brasileiro, inserido pela Lei nº 13.655/2018. Obrigatoriedade de motivação das decisões administrativas de decretação de invalidade de ato, ajuste, processo ou norma administrativa, considerando as consequências jurídicas e administrativas desses atos e cujos efeitos práticos sejam proporcionais, equânimes e sem prejuízos excessivos aos sujeitos porventura atingidos. No caso de possibilidade de convalidação/saneamento de ato, ajuste, processo ou norma administrativa, a obrigatoriedade de indicar expressamente o modo de sua regularização.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativa030PGE.pdf](http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativa030PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `d37b40418ccc7aeaeba310fc0bcc3a12426facf9d8eba548fa27bd60c42ff0bf`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/30.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/30.pdf)
 
 #### Página física 1
 

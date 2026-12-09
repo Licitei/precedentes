@@ -6,7 +6,7 @@
 - **Número na fonte:** 02
 - **Identificador:** `trf05-rec-forecrim-2`
 - **Data/período na tabela:** 10/06/2026
-- **Fonte:** [Eventos do Forecrim — Portal GMF/TRF5](https://www.trf5.jus.br/index.php/eventos-do-forecrim)
+- **Fonte:** [Eventos do Forecrim — Portal GMF/TRF5](https://www.trf5.jus.br/index.php/gmf/eventos-do-forecrim)
 - **Histórico expresso na fonte:** Enunciado 22 do II Forecrim, requalificado como Recomendação 02 no III Forecrim. As duas posições do catálogo estão sob este mesmo ID.
 
 ## Texto e anotações do catálogo

@@ -20,7 +20,7 @@ Fundo de Manutenção e Desenvolvimento da Educação Básica e de Valorização
 
 - [00069063220215150000](https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0006906-32.2021.5.15.0000/2#469b9cf)
 - [00069098420215150000](https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0006909-84.2021.5.15.0000/2#b7308ee)
-- [00094632620205150000](http://https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0009463-26.2020.5.15.0000/2#71788f8)
+- [00094632620205150000](https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0009463-26.2020.5.15.0000/2#71788f8)
 - [00059857320215150000](https://pje.trt15.jus.br/consultaprocessual/detalhe-processo/0005985-73.2021.5.15.0000/2#6e9175e)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

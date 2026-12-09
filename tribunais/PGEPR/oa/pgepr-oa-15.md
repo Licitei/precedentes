@@ -9,7 +9,9 @@
 - **Situação no catálogo:** PDF (Redação alterada pelo despacho nº 09/2017-PGE)
 - **Ementa no catálogo:** Lei Federal 13.019/14. Parcerias. Prazos. Artigo 83.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Fonte documental:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/15.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/15.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Fonte documental:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/15.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/15.pdf)
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 - **Páginas do PDF:** 1; transcrição visual integral e revisão independente em 05/11/2026
 - **Capturas:** HTTP 200 em 04/11/2026; 2088767 bytes; SHA-256 `1893a7ec2a885f2ba1d944b8df0c4a957729e29595a334b1f657dcc5bc1b1eda`
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`

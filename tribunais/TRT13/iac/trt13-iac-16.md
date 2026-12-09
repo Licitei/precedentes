@@ -18,6 +18,6 @@ O pagamento da PLR CAIXA - Social em percentual inferior aos 4% previstos nas cl
 
 ## Processos paradigma
 
-- [00011710620255130009](http://https://pje.trt13.jus.br/consultaprocessual/detalhe-processo/0001171-06.2025.5.13.0009/2#36f23c3)
+- [00011710620255130009](https://pje.trt13.jus.br/consultaprocessual/detalhe-processo/0001171-06.2025.5.13.0009/2#36f23c3)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

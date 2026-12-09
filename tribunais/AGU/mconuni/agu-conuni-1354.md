@@ -70,7 +70,7 @@ O identificador usa o cadastro oficial da manifestação. Quando dois cadastros 
 
 #### Despacho AGU
 
-    DESPACHO DO ADVOGADO-GERAL DA UNIÃƒO NÂº 548
+    DESPACHO DO ADVOGADO-GERAL DA UNIÃO Nº 548
 
 #### Código da origem do despacho AGU
 

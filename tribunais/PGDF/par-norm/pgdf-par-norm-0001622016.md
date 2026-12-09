@@ -7,7 +7,7 @@
 - **Número no sistema:** 0001622016
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA ESPECIAL DA ATIVIDADE CONSULTIVA
-- **Assunto no sistema:** INTERPRETA��O DA EXPRESS�O "AGENTE ECON�MICO" CONSTANTE DO ART. 173 DA LODF - EXIG�NCIA DE CERTID�ES DE REGULARIDADE FISCAL DE ENTES ESTRANGEIROS.
+- **Assunto no sistema:** INTERPRETAÇÃO DA EXPRESSÃO "AGENTE ECONÔMICO" CONSTANTE DO ART. 173 DA LODF - EXIGÊNCIA DE CERTIDÕES DE REGULARIDADE FISCAL DE ENTES ESTRANGEIROS.
 - **Identificador:** `pgdf-par-norm-0001622016`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2016/PRCON.0162.2016.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2016/PRCON.0162.2016.pdf)

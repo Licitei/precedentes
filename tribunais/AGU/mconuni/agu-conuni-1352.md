@@ -70,7 +70,7 @@ Campo vazio na fonte.
 
 #### Despacho AGU
 
-    DESPACHO DO ADVOGADO-GERAL DA UNIÃƒO NÂº 537
+    DESPACHO DO ADVOGADO-GERAL DA UNIÃO Nº 537
 
 #### Código da origem do despacho AGU
 

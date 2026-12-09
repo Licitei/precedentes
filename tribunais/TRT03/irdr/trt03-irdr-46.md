@@ -18,6 +18,6 @@ INCIDENTE DE RESOLUÇÃO DE DEMANDAS REPETITIVAS (IRDR). TEMA N. 46. HONORÁRIOS
 
 ## Processos paradigma
 
-- [00117152520265030000](http://https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0011715-25.2026.5.03.0000/2)
+- [00117152520265030000](https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0011715-25.2026.5.03.0000/2)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

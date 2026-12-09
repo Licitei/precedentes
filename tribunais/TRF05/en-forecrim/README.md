@@ -1,6 +1,6 @@
 # TRF05 · Forecrim · Enunciados
 
-**29 identidades nesta série.** [Fonte oficial](https://www.trf5.jus.br/index.php/eventos-do-forecrim). [Proveniência comum](../forecrim-proveniencia.md).
+**29 identidades nesta série.** [Fonte oficial](https://www.trf5.jus.br/index.php/gmf/eventos-do-forecrim). [Proveniência comum](../forecrim-proveniencia.md).
 
 As posições históricas 21 e 22 foram expressamente requalificadas como recomendações 01 e 02. Seus corpos, riscos e notas ficam nos registros das recomendações; não há ID adicional para esses enunciados.
 

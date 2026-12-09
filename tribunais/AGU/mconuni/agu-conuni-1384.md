@@ -34,7 +34,7 @@ O identificador usa o cadastro oficial da manifestação. Quando dois cadastros 
 
 #### Despacho do coordenador
 
-    NOTA NÂº 005/2019/CNPAT-CGU/AGU 30/08/2019 
+    NOTA Nº 005/2019/CNPAT-CGU/AGU 30/08/2019 
 
 #### Código da origem do despacho do coordenador
 

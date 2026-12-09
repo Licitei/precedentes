@@ -7,7 +7,7 @@
 - **Número no sistema:** 0007772017
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA ESPECIAL DA ATIVIDADE CONSULTIVA
-- **Assunto no sistema:** INEXIGIBILIDADE DE LICITA��O - IMPRENSA NACIONAL
+- **Assunto no sistema:** INEXIGIBILIDADE DE LICITAÇÃO - IMPRENSA NACIONAL
 - **Identificador:** `pgdf-par-norm-0007772017`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2017/PRCON.0777.2017.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2017/PRCON.0777.2017.pdf)
