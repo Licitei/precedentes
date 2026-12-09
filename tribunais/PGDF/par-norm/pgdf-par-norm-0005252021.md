@@ -7,9 +7,9 @@
 - **Número no sistema:** 0005252021
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA GERAL DO CONSULTIVO E DE TRIBUNAIS DE CONTAS
-- **Assunto no sistema:** RENOVA��O DO CERTIFICADO DE REGULARIDADE PREVIDENCI�RIA DO IPREV/DF JUNTO � SECRETARIA
-ESPECIAL DE PREVID�NCIA E TRABALHO DO MINIST�RIO DA ECONOMIA. ADEQUA��O DO ROL DE BENE..CIOS DO
-RPPS (ART. 17 DA LC 769/2008) � EC 103/2019 (ART. 9�, �� 2� E 3�).
+- **Assunto no sistema:** RENOVAÇÃO DO CERTIFICADO DE REGULARIDADE PREVIDENCIÁRIA DO IPREV/DF JUNTO À SECRETARIA
+ESPECIAL DE PREVIDÊNCIA E TRABALHO DO MINISTÉRIO DA ECONOMIA. ADEQUAÇÃO DO ROL DE BENE..CIOS DO
+RPPS (ART. 17 DA LC 769/2008) À EC 103/2019 (ART. 9º, §§ 2º E 3º).
 - **Identificador:** `pgdf-par-norm-0005252021`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PGCONS/2021/PGCONS.0525.2021SEI.pdf](https://parecer1.pg.df.gov.br/arquivo/PGCONS/2021/PGCONS.0525.2021SEI.pdf)

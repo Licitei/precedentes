@@ -18,7 +18,7 @@ IRDR 0001653-46.2025.5.07.0000- Há ou não a obrigação do Sindicato, que atua
 
 ## Processos paradigma
 
-- [00016534620255070000](http:///https://pje.trt7.jus.br/consultaprocessual/detalhe-processo/0001653-46.2025.5.07.0000/2#5ac0d00)
+- [00016534620255070000](https://pje.trt7.jus.br/consultaprocessual/detalhe-processo/0001653-46.2025.5.07.0000/2#5ac0d00)
 
 ## Outra fonte oficial — Teses Firmadas em IRDR
 

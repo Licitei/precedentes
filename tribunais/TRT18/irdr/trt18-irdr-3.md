@@ -14,6 +14,6 @@ IRDR-0010882-05.2017.5.18.0000 - Qual é o entendimento deste Regional acerca da
 
 ## Processos paradigma
 
-- [00108820520175180000](http://https://sistemas.trt18.jus.br/consultasPortal/pages/Processuais/DetalhaProcesso.seam?p_num_pje=85889&p_grau_pje=2&popup=0&cid=71137)
+- [00108820520175180000](https://sistemas.trt18.jus.br/consultasPortal/pages/Processuais/DetalhaProcesso.seam?p_num_pje=85889&p_grau_pje=2&popup=0&cid=71137)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

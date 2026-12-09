@@ -884,7 +884,7 @@ Do                                                                              
 
 ### Página física 14
 
-Nome do arquivo: 3_Minuta_Parecer_para anÃ¡lise do PGE
+Nome do arquivo: 3_Minuta_Parecer_para análise do PGE
 
 
 

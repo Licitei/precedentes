@@ -5,7 +5,9 @@
 - **Número:** 26
 - **Identificador:** `pgepr-oa-26`
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/26.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/26.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/26.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/26.pdf)
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 
 ## Transcrição visual e revisão independente
 
@@ -15,7 +17,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `da969600f4686afc278dca08eb1028f627ce7278a22e6686fc463e19820b9402`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/26.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/26.pdf)
 
 #### Página física 1
 

@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF
 - **Ementa no catálogo:** Obras e Serviços de Engenharia. Exigência de Qualificação Técnica.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/4.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/4.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/4.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/4.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -18,7 +19,7 @@ Os documentos abaixo foram transcritos por imagem e cotejados integralmente em r
 
 ### Documento 1 — SHA-256 `9acaa130c61944b432eabe4b61e2c4a8f04fd2762b5dd68f7cf90ea38e2a1e66`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/4.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/4.pdf)
 
 #### Página física 1
 

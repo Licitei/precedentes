@@ -70,7 +70,7 @@ O identificador usa o cadastro oficial da manifestação. Quando dois cadastros 
 
 #### Despacho AGU
 
-    DESPACHO DO ADVOGADO-GERAL DA UNIÃƒO NÂº 159
+    DESPACHO DO ADVOGADO-GERAL DA UNIÃO Nº 159
 
 #### Código da origem do despacho AGU
 

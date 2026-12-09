@@ -14,6 +14,6 @@ BANCO SANTANDER. POLÍTICA DE GRADES. INEXISTÊNCIA DE PLANO DE CARGOS E SALÁRI
 
 ## Processos paradigma
 
-- [00116988620265030000](http://https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0011698-86.2026.5.03.0000/2)
+- [00116988620265030000](https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0011698-86.2026.5.03.0000/2)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

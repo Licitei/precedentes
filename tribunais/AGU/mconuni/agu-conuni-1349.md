@@ -58,7 +58,7 @@ Campo vazio na fonte.
 
 #### Despacho CGU
 
-    DESPACHO DO CONSULTOR-GERAL DA UNIÃƒO NÂ° 601/2018
+    DESPACHO DO CONSULTOR-GERAL DA UNIÃO N° 601/2018
 
 #### Código da origem do despacho CGU
 

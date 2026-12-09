@@ -9,10 +9,12 @@
 - **Situação no catálogo:** Substituída pela Orientação n° 076/2022 - PGE
 - **Ementa no catálogo:** Licitações e contratos. Decreto Estadual 4.505/2016. Pagamento a credores e fornecedores do Estado.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 - **Nota literal do catálogo:** Substituída pela Orientação n° 076/2022 - PGE; âncoras no catálogo: `#Orientação76`
 
-- **Fonte do corpo histórico:** [PDF oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/10.pdf); SHA-256 `62becf9723dcde07d151464110aa975c15b254934767692d6049ba97a445fd7f`; 3 páginas.
+- **Fonte do corpo histórico:** [PDF oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/10.pdf); SHA-256 `62becf9723dcde07d151464110aa975c15b254934767692d6049ba97a445fd7f`; 3 páginas.
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 
 ## Corpo histórico e peças do exemplar
 

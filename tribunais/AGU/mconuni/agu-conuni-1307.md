@@ -70,7 +70,7 @@ Campo vazio na fonte.
 
 #### Despacho AGU
 
-    â€‹DESPACHO DO MINISTRO CHEFE DA ADVOCACIA-GERAL DA UNIÃƒO NÂº 150
+    ​DESPACHO DO MINISTRO CHEFE DA ADVOCACIA-GERAL DA UNIÃO Nº 150
 
 #### Código da origem do despacho AGU
 

@@ -32,6 +32,6 @@ Código Civil, afastando-se a incidência da "teoria maior".
 
 ## Processos paradigma
 
-- [00100998320245030000](http://https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0010099-83.2024.5.03.0000/2)
+- [00100998320245030000](https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0010099-83.2024.5.03.0000/2)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

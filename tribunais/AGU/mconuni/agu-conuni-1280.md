@@ -70,7 +70,7 @@ O identificador usa o cadastro oficial da manifestação. Quando dois cadastros 
 
 #### Despacho AGU
 
-    DESPACHO DO MINISTRO CHEFE DA ADVOCACIA-GERAL DA UNIÃƒO NÂº 111
+    DESPACHO DO MINISTRO CHEFE DA ADVOCACIA-GERAL DA UNIÃO Nº 111
 
 #### Código da origem do despacho AGU
 

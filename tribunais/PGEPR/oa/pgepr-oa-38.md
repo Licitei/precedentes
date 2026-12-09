@@ -9,6 +9,7 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 138/2019-PGE )
 - **Ementa no catálogo:** Abono de Permanência. Observância ao regramento constitucional. O termo inicial para o pagamento do abono de permanência é a data do implemento dos requisitos para a concessão da aposentadoria voluntária.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativa038.pdf](http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativa038.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `7a29301db269db672b9c9e358250f08736d32fec2c45382903267abd64e536a6`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/38.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/38.pdf)
 
 #### Página física 1
 

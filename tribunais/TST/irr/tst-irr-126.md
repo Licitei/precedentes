@@ -18,6 +18,6 @@ Aplica-se a prescrição trienal prevista no artigo 206, §3º, do Código Civil
 
 ## Processos paradigma
 
-- [00206175420235040384](http://htthttps://pje.tst.jus.br/consultaprocessual/detalhe-processo/0020617-54.2023.5.04.0384/3#5f6c1c8)
+- [00206175420235040384](https://pje.tst.jus.br/consultaprocessual/detalhe-processo/0020617-54.2023.5.04.0384/3#5f6c1c8)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

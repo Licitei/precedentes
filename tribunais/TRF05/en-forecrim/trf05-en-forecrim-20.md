@@ -6,7 +6,7 @@
 - **Número na fonte:** 20
 - **Identificador:** `trf05-en-forecrim-20`
 - **Data/período na tabela:** 30/05/2025
-- **Fonte:** [Eventos do Forecrim — Portal GMF/TRF5](https://www.trf5.jus.br/index.php/eventos-do-forecrim)
+- **Fonte:** [Eventos do Forecrim — Portal GMF/TRF5](https://www.trf5.jus.br/index.php/gmf/eventos-do-forecrim)
 
 ## Texto e anotações do catálogo
 

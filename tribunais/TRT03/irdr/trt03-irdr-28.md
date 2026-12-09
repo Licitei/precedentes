@@ -16,6 +16,6 @@ Execução individual de decisão proferida em ação coletiva; prazo para ajuiz
 
 - [00156625820245030000](https://pje.trt3.jus.br/consultaprocessual/detalhe-processo/0015662-58.2024.5.03.0000/2#5bd962d)
 - [00156617320245030000](https://pje.trt3.jus.br/consultaprocessual/detalhe-processo/0015661-73.2024.5.03.0000/2)
-- [00152702120245030000](http://https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0015270-21.2024.5.03.0000/2)
+- [00152702120245030000](https://pje.trt3.jus.br/consultaprocessual/captcha/detalhe-processo/0015270-21.2024.5.03.0000/2)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

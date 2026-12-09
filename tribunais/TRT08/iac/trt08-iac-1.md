@@ -18,6 +18,6 @@ Admite-se notificação inicial por edital em processo submetido ao rito sumarí
 
 ## Processos paradigma
 
-- [00006743820175080000](http://https://pje.trt8.jus.br/consultaprocessual/pages/consultas/DetalhaProcesso.seam?p_num_pje=37950&p_grau_pje=2&popup=0&dt_autuacao=&cid=28634)
+- [00006743820175080000](https://pje.trt8.jus.br/consultaprocessual/pages/consultas/DetalhaProcesso.seam?p_num_pje=37950&p_grau_pje=2&popup=0&dt_autuacao=&cid=28634)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

@@ -70,7 +70,7 @@ O identificador usa o cadastro oficial da manifestação. Quando dois cadastros 
 
 #### Despacho AGU
 
-    PARECER NÂº BBL - 03
+    PARECER Nº BBL - 03
 
 #### Código da origem do despacho AGU
 

@@ -9,7 +9,9 @@
 - **Situação no catálogo:** PDF (Alterado pela Resolução nº 191/2017-PGE )
 - **Ementa no catálogo:** Licença especial não gozada. Conversão em pecúnia. Concessão de licenças especiais.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/12.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/12.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/12.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/12.pdf)
+- **Atualização de vínculo (09/12/2026):** o endereço anterior em `/sites/pge/files/documento/2019-10/` responde HTTP 404; o PDF no caminho atual do catálogo tem o mesmo SHA-256 da captura registrada.
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -18,7 +20,7 @@ Os documentos abaixo foram transcritos por imagem e cotejados integralmente em r
 
 ### Documento 1 — SHA-256 `dadb299325702793c46eba613bd350737f3d7fac2a34deefb6ed438904bf4c11`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/12.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/12.pdf)
 
 #### Página física 1
 

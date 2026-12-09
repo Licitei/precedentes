@@ -7,7 +7,7 @@
 - **Número no sistema:** 0000562016
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA ESPECIAL DA ATIVIDADE CONSULTIVA
-- **Assunto no sistema:** PEDIDO DE EMISS�O DE PARECER JUR�DICO, PARA FINS DE ORIENTA��O � SECRETARIA DE SA�DE DO DISTRITO FEDERAL, ACERCA DA FORMA DE PRESCRI��O DE MEDICAMENTOS N�O PADRONIZADOS, PARA FORNECIMENTO PELO SUS.
+- **Assunto no sistema:** PEDIDO DE EMISSÃO DE PARECER JURÍDICO, PARA FINS DE ORIENTAÇÃO À SECRETARIA DE SAÚDE DO DISTRITO FEDERAL, ACERCA DA FORMA DE PRESCRIÇÃO DE MEDICAMENTOS NÃO PADRONIZADOS, PARA FORNECIMENTO PELO SUS.
 - **Identificador:** `pgdf-par-norm-0000562016`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PRCON/2016/PRCON.0056.2016.pdf](https://parecer1.pg.df.gov.br/arquivo/PRCON/2016/PRCON.0056.2016.pdf)

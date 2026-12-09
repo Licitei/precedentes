@@ -70,7 +70,7 @@ Campo vazio na fonte.
 
 #### Despacho AGU
 
-    PORTARIA AGU NÂº 169, DE 30 DE ABRIL DE 2024
+    PORTARIA AGU Nº 169, DE 30 DE ABRIL DE 2024
 
 #### Código da origem do despacho AGU
 

@@ -7,7 +7,7 @@
 - **Número no sistema:** 0000762022
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA GERAL DO CONSULTIVO
-- **Assunto no sistema:** LICEN�A-MATERNIDADE, PATERNIDADE OU ADOTANTE, SUSPENS�O DE EST�GIO PROBAT�RIO E ADI N�
+- **Assunto no sistema:** LICENÇA-MATERNIDADE, PATERNIDADE OU ADOTANTE, SUSPENSÃO DE ESTÁGIO PROBATÓRIO E ADI N°
 5.220/SP.
 - **Identificador:** `pgdf-par-norm-0000762022`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)

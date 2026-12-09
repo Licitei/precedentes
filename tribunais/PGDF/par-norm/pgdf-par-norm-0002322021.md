@@ -7,7 +7,7 @@
 - **Número no sistema:** 0002322021
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA GERAL DO CONSULTIVO E DE TRIBUNAIS DE CONTAS
-- **Assunto no sistema:** CEB. CONTRATA��O DIRETA. INEXIGIBILIDADE OU DISPENSA DE LICITA��O.
+- **Assunto no sistema:** CEB. CONTRATAÇÃO DIRETA. INEXIGIBILIDADE OU DISPENSA DE LICITAÇÃO.
 - **Identificador:** `pgdf-par-norm-0002322021`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PGCONS/2021/PGCONS.0232.2021SEI.pdf](https://parecer1.pg.df.gov.br/arquivo/PGCONS/2021/PGCONS.0232.2021SEI.pdf)

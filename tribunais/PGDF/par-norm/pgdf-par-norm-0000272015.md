@@ -8,7 +8,7 @@
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA GERAL DO CONSULTIVO
 - **Assunto no sistema:** PARECER COM EFEITO NORMATIVO  REVOGADO
-SITUACAO DE EMERG�NCIA. SAuDE.
+SITUACAO DE EMERGÊNCIA. SAuDE.
 - **Identificador:** `pgdf-par-norm-0000272015`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PROCAD/2015/PROCAD.0027.2015.pdf](https://parecer1.pg.df.gov.br/arquivo/PROCAD/2015/PROCAD.0027.2015.pdf)

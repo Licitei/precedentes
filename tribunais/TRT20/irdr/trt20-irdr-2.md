@@ -18,6 +18,6 @@ A aplicabilidade, ou não, do entendimento consubstanciado na Súmula n.° 338 d
 
 ## Processos paradigma
 
-- [00002168020205200000](http://https://pje.trt20.jus.br/consultaprocessual/detalhe-processo/0000216-80.2020.5.20.0000/2#71d727e)
+- [00002168020205200000](https://pje.trt20.jus.br/consultaprocessual/detalhe-processo/0000216-80.2020.5.20.0000/2#71d727e)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

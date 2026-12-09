@@ -14,6 +14,6 @@ IRDR 0010497-13.2024.5.18.0000 - "ACORDO FIRMADO PELO SINDICATO APÓS SENTENÇA 
 
 ## Processos paradigma
 
-- [00104971320245180000](https://pje.trt18.jus.br/consultaprocessual/detalhe-processo/0010497-13.2024.5.18.0000/2#7634070https://pje.trt18.jus.br/consultaprocessual/detalhe-processo/0010497-13.2024.5.18.0000/2#7634070)
+- [00104971320245180000](https://pje.trt18.jus.br/consultaprocessual/detalhe-processo/0010497-13.2024.5.18.0000/2#7634070)
 
 Texto reproduzido de fonte oficial. Confira na origem a situação atual e as ressalvas aplicáveis.

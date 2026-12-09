@@ -9,6 +9,7 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 44/2019-PGE )
 - **Ementa no catálogo:** Caput do art. 3º do Decreto Estadual nº 5.492, de 2016. Ausência de prescrição da pretensão de ressarcimento, administrativo ou judicial, da verbas pagas indevidamente a servidores. Geração, em tese, de responsabilização do servidor/responsável pela unidade de recursos humanos que, ciente do pagamento indevido percebido por outrem, não dá início ao processo descrito no Decreto Estadual nº 5.492, de 2016.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/files/documento/2019-10/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/files/documento/2019-10/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativa032PGE.pdf](http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativa032PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
@@ -18,7 +19,7 @@ Os documentos abaixo foram transcritos por imagem e cotejados integralmente em r
 
 ### Documento 1 — SHA-256 `f3ed4261350b354fa17cd042dd4f38c5208c41204854c2b68b66563249b94c0a`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2019-10/32.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2019-10/32.pdf)
 
 #### Página física 1
 

@@ -7,7 +7,7 @@
 - **Número no sistema:** 0003162022
 - **Tipo no sistema:** STIPO
 - **Órgão interno no sistema:** PROCURADORIA GERAL DO CONSULTIVO E DE TRIBUNAIS DE CONTAS
-- **Assunto no sistema:** COMPET�NCIA PARA INSTAURA��O DE APURA��O PRELIMINAR DE DEN�NCIA DE ATO IL�CITO PRATICADO NO �MBITO DAS ADMINISTRA��ES REGIONAIS DO DISTRITO FEDERAL -CONSULTA
+- **Assunto no sistema:** COMPETÊNCIA PARA INSTAURAÇÃO DE APURAÇÃO PRELIMINAR DE DENÚNCIA DE ATO ILÍCITO PRATICADO NO ÂMBITO DAS ADMINISTRAÇÕES REGIONAIS DO DISTRITO FEDERAL -CONSULTA
 - **Identificador:** `pgdf-par-norm-0003162022`
 - **Fonte:** [PGDF — Pesquisa de Pareceres](https://parecer1.pg.df.gov.br/)
 - **Fonte documental:** [https://parecer1.pg.df.gov.br/arquivo/PGCONS/2022/PGCONS.0316.2022SEI.pdf](https://parecer1.pg.df.gov.br/arquivo/PGCONS/2022/PGCONS.0316.2022SEI.pdf)

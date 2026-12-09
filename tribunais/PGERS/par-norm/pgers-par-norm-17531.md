@@ -1905,7 +1905,7 @@ Do                                                                              
 
 ### Página física 27
 
-Nome do arquivo: 3_Minuta_Parecer_Para AprovaÃ§Ã£o_PGA-AJ
+Nome do arquivo: 3_Minuta_Parecer_Para Aprovação_PGA-AJ
 
 
 

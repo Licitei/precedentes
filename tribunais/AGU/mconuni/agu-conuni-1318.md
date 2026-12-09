@@ -70,7 +70,7 @@ O identificador usa o cadastro oficial da manifestação. Quando dois cadastros 
 
 #### Despacho AGU
 
-    NÂº 481 
+    Nº 481 
 
 #### Código da origem do despacho AGU
 

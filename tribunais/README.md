@@ -1,6 +1,6 @@
 # Inventário estrutural por órgão
 
-**Recontagem estrutural de 25/11/2026: 78.244 IDs únicos em 259 órgãos, sem duplicatas.** Contados os campos “Identificador” das fichas Markdown; documentos de apoio ficam fora. Inclui históricos, cancelados e registros com texto pendente. A contagem não certifica integralidade textual, revisão visual ou vigência.
+**Recontagem estrutural de 09/12/2026: 94.871 IDs únicos em 261 órgãos, sem duplicatas.** Contados os campos “Identificador” das fichas Markdown; documentos de apoio ficam fora. Tabela e totais gerados por `python3 scripts/checar.py --escrever`. Inclui históricos, cancelados e registros com texto pendente. A contagem não certifica integralidade textual, revisão visual ou vigência.
 
 Normalização de contagem: cada campo primário Identificador recebe uma identidade. O tipo de documento, qualidade/completude do corpo e situação jurídica exigem consulta à ficha e às ressalvas; totais não são contagem de teses vigentes. [Cobertura e pendências](../COBERTURA.md).
 
@@ -24,15 +24,15 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [CATGO](CATGO/) | 15 |
 | [CCMG](CCMG/) | 7 |
 | [CFC](CFC/) | 16 |
+| [CFM](CFM/) | 1.386 |
 | [CFOAB](CFOAB/) | 36 |
-| [CFM](CFM/) | 257 |
-| [CMSANTOS](CMSANTOS/) | 1 |
 | [CGECE](CGECE/) | 73 |
 | [CGEMG](CGEMG/) | 15 |
 | [CGEPI](CGEPI/) | 40 |
 | [CGU](CGU/) | 41 |
 | [CJF](CJF/) | 1.872 |
 | [CMRI](CMRI/) | 8 |
+| [CMSANTOS](CMSANTOS/) | 1 |
 | [CNIC](CNIC/) | 33 |
 | [CNJ](CNJ/) | 29 |
 | [CNMP](CNMP/) | 96 |
@@ -115,23 +115,23 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [PGESP](PGESP/) | 23 |
 | [PGETO](PGETO/) | 5 |
 | [PGFN](PGFN/) | 53 |
+| [PGMARARUAMA](PGMARARUAMA/) | 8 |
+| [PGMBETIM](PGMBETIM/) | 10 |
 | [PGMBH](PGMBH/) | 43 |
 | [PGMCAMPINAS](PGMCAMPINAS/) | 2 |
 | [PGMCGMNOVALIMA](PGMCGMNOVALIMA/) | 2 |
+| [PGMCORUMBA](PGMCORUMBA/) | 1 |
+| [PGMCURITIBA](PGMCURITIBA/) | 28 |
 | [PGMFLORIANOPOLIS](PGMFLORIANOPOLIS/) | 9 |
 | [PGMFORTALEZA](PGMFORTALEZA/) | 4 |
 | [PGMFOZDOIGUACU](PGMFOZDOIGUACU/) | 7 |
-| [PGMARARUAMA](PGMARARUAMA/) | 8 |
-| [PGMBETIM](PGMBETIM/) | 10 |
-| [PGMCORUMBA](PGMCORUMBA/) | 1 |
-| [PGMCURITIBA](PGMCURITIBA/) | 28 |
 | [PGMGOIANIA](PGMGOIANIA/) | 25 |
 | [PGMGUARULHOS](PGMGUARULHOS/) | 1 |
 | [PGMJOINVILLE](PGMJOINVILLE/) | 11 |
 | [PGMMACEIO](PGMMACEIO/) | 34 |
 | [PGMMARICA](PGMMARICA/) | 10 |
 | [PGMPALMAS](PGMPALMAS/) | 18 |
-| [PGMPOA](PGMPOA/) | 388 |
+| [PGMPOA](PGMPOA/) | 13.121 |
 | [PGMPORTONACIONAL](PGMPORTONACIONAL/) | 6 |
 | [PGMQUIXERAMOBIM](PGMQUIXERAMOBIM/) | 1 |
 | [PGMRECIFE](PGMRECIFE/) | 3 |
@@ -144,8 +144,8 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [PROCONPB](PROCONPB/) | 4 |
 | [PROCONSP](PROCONSP/) | 3 |
 | [REDE_SIDH](REDE_SIDH/) | 10 |
-| [STF](STF/) | 7.512 |
-| [STJ](STJ/) | 3.738 |
+| [STF](STF/) | 7.513 |
+| [STJ](STJ/) | 3.745 |
 | [STM](STM/) | 20 |
 | [TAMG](TAMG/) | 3 |
 | [TARFRS](TARFRS/) | 19 |
@@ -178,7 +178,7 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [TCESE](TCESE/) | 689 |
 | [TCESP](TCESP/) | 52 |
 | [TCETO](TCETO/) | 14 |
-| [TCMBA](TCMBA/) | 528 |
+| [TCMBA](TCMBA/) | 1.063 |
 | [TCMGO](TCMGO/) | 2.714 |
 | [TCMPA](TCMPA/) | 167 |
 | [TCMRJ](TCMRJ/) | 13 |
@@ -199,14 +199,13 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [TJMMG](TJMMG/) | 9 |
 | [TJMRS](TJMRS/) | 2 |
 | [TJMS](TJMS/) | 33 |
-| [TJMSP](TJMSP/) | 0 |
 | [TJMT](TJMT/) | 107 |
 | [TJPA](TJPA/) | 69 |
 | [TJPB](TJPB/) | 64 |
 | [TJPE](TJPE/) | 338 |
 | [TJPI](TJPI/) | 94 |
 | [TJPR](TJPR/) | 232 |
-| [TJRJ](TJRJ/) | 487 |
+| [TJRJ](TJRJ/) | 525 |
 | [TJRN](TJRN/) | 63 |
 | [TJRO](TJRO/) | 30 |
 | [TJRR](TJRR/) | 51 |
@@ -218,20 +217,18 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [TNU](TNU/) | 483 |
 | [TRE_AC](TRE_AC/) | 2 |
 | [TRE_AL](TRE_AL/) | 9 |
-| [TRE_AM](TRE_AM/) | 0 |
-| [TRE_AP](TRE_AP/) | 0 |
 | [TRE_BA](TRE_BA/) | 11 |
 | [TRE_CE](TRE_CE/) | 5 |
 | [TRE_DF](TRE_DF/) | 5 |
-| [TRE_ES](TRE_ES/) | 0 |
 | [TRE_GO](TRE_GO/) | 1.024 |
 | [TRE_MA](TRE_MA/) | 1 |
 | [TRE_MG](TRE_MG/) | 51 |
-| [TRE_MS](TRE_MS/) | 3 |
+| [TRE_MS](TRE_MS/) | 4 |
 | [TRE_MT](TRE_MT/) | 1 |
 | [TRE_PA](TRE_PA/) | 10 |
 | [TRE_PB](TRE_PB/) | 18 |
 | [TRE_PE](TRE_PE/) | 26 |
+| [TRE_PR](TRE_PR/) | 1 |
 | [TRE_RJ](TRE_RJ/) | 27 |
 | [TRE_RN](TRE_RN/) | 42 |
 | [TRE_RR](TRE_RR/) | 5 |
@@ -270,4 +267,6 @@ Normalização de contagem: cada campo primário Identificador recebe uma identi
 | [TRT24](TRT24/) | 99 |
 | [TSE](TSE/) | 73 |
 | [TST](TST/) | 1.613 |
-| **Total** | **44.471** |
+| **Total** | **94.871** |
+
+Diretórios sem ficha contada: `TJMSP`, `TRE_AM`, `TRE_AP`, `TRE_ES`, `TRE_PI`, `TRE_RO`, `TRE_SP`, `TRE_TO`.

@@ -1,6 +1,6 @@
 # TRF05 · Forecrim · Recomendações
 
-**9 identidades nesta série.** [Fonte oficial](https://www.trf5.jus.br/index.php/eventos-do-forecrim). [Proveniência comum](../forecrim-proveniencia.md).
+**9 identidades nesta série.** [Fonte oficial](https://www.trf5.jus.br/index.php/gmf/eventos-do-forecrim). [Proveniência comum](../forecrim-proveniencia.md).
 
 | Número | Registro |
 | --- | --- |
