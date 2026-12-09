@@ -9,7 +9,8 @@
 - **Situação no catálogo:** ​ PDF (Editado pela Resolução nº 056/2021-PGE ) ​
 - **Ementa no catálogo:** Lei Federal nº 14.133, de 2021. Normas gerais de licitação e contratação para as Administrações Públicas diretas, autárquicas e fundacionais da União, dos Estados, do Distrito Federal e dos Municípios. Aplicação no âmbito da Administração Pública Direta, Autárquica e Fundacional do Estado do Paraná Momento de adoção da nova Lei.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-04/orientacaoadmnistrativa047.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-04/orientacaoadmnistrativa047.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2021-04/orientacaoadmnistrativa047.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-04/orientacaoadmnistrativa047.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `e74df511863b5aff610ca9625be38ec044ca242971927f5ce944beb86a933f06`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-04/orientacaoadmnistrativa047.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-04/orientacaoadmnistrativa047.pdf)
 
 #### Página física 1
 

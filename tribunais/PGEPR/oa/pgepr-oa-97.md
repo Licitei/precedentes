@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF ( Editado pela Resolução nº 134/2025-PGE )
 - **Ementa no catálogo:** Fundações de apoio. Lei n. 20.537/2021. Critérios de escolha de fundações de apoio para atuação junto a Instituições Científicas, Tecnológicas e de Inovação (ICTs) em projetos relacionados à área de Ciência, Tecnologia e Inovação – CT&I.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-06/resolucao_no_134-2025-dioe_11917.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-06/resolucao_no_134-2025-dioe_11917.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2025-06/resolucao_no_134-2025-dioe_11917.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2025-06/resolucao_no_134-2025-dioe_11917.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Brasão, logomarca, molduras, cores e alinhamento foram observados nas imagens; 
 
 ### Documento — SHA-256 `530402c2094630716b5385a9ac99e5b52e32bce2b3b647e9dbcddfafec282823`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-06/resolucao_no_134-2025-dioe_11917.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2025-06/resolucao_no_134-2025-dioe_11917.pdf)
 
 #### Página física 1
 

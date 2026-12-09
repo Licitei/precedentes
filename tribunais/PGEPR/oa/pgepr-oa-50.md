@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 194/2021 - PGE )
 - **Ementa no catálogo:** COBRANÇA POR MUNICÍPIO DE TAXA DE COLETA DE LIXO DE IMÓVEL. A taxa cobrada exclusivamente em razão dos serviços públicos de coleta, remoção e tratamento ou destinação de lixo ou resíduos provenientes de imóveis, não viola o artigo 145, II, da Constituição Federal. Tese fixada pelo STF por meio da Súmula Vinculante nº 19.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/orientacaoadministrativa050.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/orientacaoadministrativa050.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/orientacaoadministrativa050.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/orientacaoadministrativa050.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `441637ab6e8a49f5bd86d721cc96fbe8b159ed279d23fc9c0fb2d831d533a557`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/orientacaoadministrativa050.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/orientacaoadministrativa050.pdf)
 
 #### Página física 1
 

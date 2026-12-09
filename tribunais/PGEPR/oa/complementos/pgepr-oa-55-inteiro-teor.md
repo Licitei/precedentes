@@ -8,7 +8,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 112/2022 - PGE )
 - **Ementa no catálogo:** Processo Administrativo Estadual. Lei n. 20.656, de 03 de agosto de 2021. Aplicação dos prazos gerais estabelecidos na Lei aos atos e processos regidos por Decretos.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Fonte documental (PDF do catálogo):** [orientacaoadministrativa055pge.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-06/orientacaoadministrativa055pge.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Fonte documental (PDF do catálogo):** [orientacaoadministrativa055pge.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-06/orientacaoadministrativa055pge.pdf)
 - **Confrontação:** [Resolução PGE 112/2022](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=266011&indice=1&totalRegistros=107&anoSpan=2022&anoSelecionado=2022&mesSelecionado=0&isPaginado=true) (DIOE nº 11192 de 07/06/2022)
 - **Páginas / suporte:** 2 páginas; camada textual do PDF ilegível no corpo (Type 3 / pdftotext); texto abaixo lido visualmente na rasterização integral das duas páginas do PDF oficial (SHA-256 abaixo) e confrontado com a Resolução PGE 112/2022
 - **Capturas:** HTTP 200 em 04/11/2026; 291175 bytes; SHA-256 `56c6a8199c325079dff590126da78e5ba728737282f65e544137f68f9e3d96da`

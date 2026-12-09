@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 156/2024-PGE )
 - **Ementa no catálogo:** Competência. Advocacia Pública. Atribuições.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2024-07/Orient-adm090PGE.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2024-07/Orient-adm090PGE.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2024-07/Orient-adm090PGE.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2024-07/Orient-adm090PGE.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Brasão, logomarca, molduras, cores e alinhamento foram observados nas imagens; 
 
 ### Documento — SHA-256 `6c9df19b4bd478870e4ca4849dd9d038f8097d10cb94f50ebe081177b0c19e4c`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2024-07/Orient-adm090PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2024-07/Orient-adm090PGE.pdf)
 
 #### Página física 1
 

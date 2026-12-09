@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 152/2021-PGE )
 - **Ementa no catálogo:** MILITARES. Promoção na carreira. O ato administrativo funcional de promoção só se perfectibiliza com o preenchimento de todos os requisitos legais, pressupondo a existência de vagas na classe superior e a respectiva disponibilidade orçamentária e financeira. Os efeitos funcionais e financeiros da promoção só têm início com a publicação do ato de concessão na imprensa oficial (Diário Oficial do Estado do Paraná), sendo vedada a atribuição de efeitos retroativos, nos termos da Lei Complementar Estadual nº 231/2020. (Revoga a Orientação Administrativa nº 39/PGE )
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa039.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa039.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa039.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa039.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ O link anteriormente associado nesta ficha conduz a um PDF que imprime OA39. Ess
 
 ### Documento 1 — SHA-256 `a394e399cddb655065911b5254fee13473f2bba3c54558a3a7d7cf847e2ee9cc`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-08/orientacao_normativa48_2021.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-08/orientacao_normativa48_2021.pdf)
 
 #### Página física 1
 

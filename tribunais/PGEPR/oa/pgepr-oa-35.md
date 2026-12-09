@@ -9,6 +9,7 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 116/2019-PGE )
 - **Ementa no catálogo:** Assessoramento Jurídico da Administração Direta e Autárquica do Estado do Paraná. Prerrogativa privativa da Procuradoria-Geral do Estado e da Carreira Especial de Advogado do Estado do Paraná. Impossibilidade de existência na estrutura organizacional da Administração Direta e das autarquias estaduais, de "assessoria jurídica" que não seja composta por Procuradores do Estado do Paraná ou Advogados do Estado do Paraná. Responsabilização da autoridade que permitir o desvio funcional.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativaa035.pdf](http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/OrientacaoAdministrativaa035.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
@@ -196,7 +197,7 @@ Nenhuma lacuna textual ilegível remanescente identificada nesta leitura.  Bras�
 
 ### Documento 2 — SHA-256 `d540ab08dd6fe9e0b015dca18c8462605dd1298ea01509d8cb03cafdbe7011ef`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-02/OrientacaoAdministrativa035PGE.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-02/OrientacaoAdministrativa035PGE.pdf)
 
 #### Página física 1
 

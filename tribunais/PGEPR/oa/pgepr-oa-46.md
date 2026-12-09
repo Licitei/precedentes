@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 007/2021-PGE )
 - **Ementa no catálogo:** Medida Provisória nº 1.206, de 6 de janeiro de 2021. Contratos Administrativos. Medidas excepcionais relativas à aquisição de vacinas, insumos, bens e serviços de logística, tecnologia da informação e comunicação, comunicação social e publicitária e treinamentos destinados à vacinação contra a covid-19. Suspensão da Orientação Administrativa nº41-PGE.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa046.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa046.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa046.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa046.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,8 +21,8 @@ O mesmo arquivo também esteve associado à ficha 41 pelo portal. Seu título im
 
 ### Documento 1 — SHA-256 `c4360f3123d1b9b92754b0206e70d35218a8fc52a841fa343ce0f254254f9c7f`
 
-- [Fonte oficial](http://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa046.pdf)
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-01/orientacaoadministrativa046.pdf)
+- [Fonte oficial](http://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa046.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-01/orientacaoadministrativa046.pdf)
 
 #### Página física 1
 

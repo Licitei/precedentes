@@ -20,7 +20,8 @@ Falhas (código de saída 1):
     destino é do web.archive.org;
   - mojibake típico de UTF-8 decodificado duas vezes, fora das seções
     "Texto adicional literal do cadastro" (lixo cadastral já declarado);
-  - caractere U+FFFD.
+  - caractere U+FFFD;
+  - link para pge.pr.gov.br no caminho antigo sites/default/arquivos_restritos.
 Avisos (não falham): ficha contada sem nenhum link http(s) nem link relativo
 para documento de apoio.
 """
@@ -47,6 +48,9 @@ RE_ID = re.compile(r"^- \*\*Identificador:\*\*\s*`?([^`\s]+)`?", re.M)
 RE_EXCLUI = re.compile(r"\*\*(Registro relacionado|Identificador de suporte)")
 RE_LINK = re.compile(r"\]\(\s*<?([^)\s>]+)")
 RE_ESQUEMA = re.compile(r"https?:/", re.I)
+# Caminho antigo da PGE/PR: responde 404; o atual é /sites/pge/ (mesmos PDFs).
+# Outros hosts (ex. mppr.mp.br) usam o mesmo caminho e continuam válidos.
+RE_PGEPR_ANTIGO = re.compile(r"^https?://(www\.)?pge\.pr\.gov\.br/sites/default/arquivos_restritos/", re.I)
 RE_MOJIBAKE = re.compile(r"Ãƒ|Ã¡|Ã§|Ã£|Ãº|Â[º°ª]")
 RE_SECAO_LITERAL = re.compile(r"^#+ Texto adicional literal do cadastro\s*$")
 RE_HTTP = re.compile(r"https?://", re.I)
@@ -134,6 +138,9 @@ def varrer() -> Resultado:
                 if destino_quebrado(m.group(1)):
                     n = texto.count("\n", 0, m.start()) + 1
                     r.erro(f"{rel(p)}:{n}: destino de link com dois esquemas: {m.group(1)[:120]}")
+                if RE_PGEPR_ANTIGO.match(m.group(1)):
+                    n = texto.count("\n", 0, m.start()) + 1
+                    r.erro(f"{rel(p)}:{n}: link da PGE/PR no caminho antigo sites/default/arquivos_restritos (use sites/pge): {m.group(1)[:120]}")
 
             m = RE_ID.search(texto)
             if not m or RE_EXCLUI.search(texto) or p.parent == TRIBUNAIS:
@@ -312,6 +319,9 @@ def autoteste() -> None:
         assert destino_quebrado(d), d
     for d in validos:
         assert not destino_quebrado(d), d
+    assert RE_PGEPR_ANTIGO.match("https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-09/a.pdf")
+    assert not RE_PGEPR_ANTIGO.match("https://www.pge.pr.gov.br/sites/pge/files/documento/2025-09/a.pdf")
+    assert not RE_PGEPR_ANTIGO.match("https://mppr.mp.br/sites/default/arquivos_restritos/files/documento/2026-11/s.pdf")
     for s in ["ADVOCACIA-GERAL DA UNIÃƒO NÂº 025", "AprovaÃ§Ã£o", "anÃ¡lise", "SaÃºde", "4Âª Turma", "NÂ° 1"]:
         assert RE_MOJIBAKE.search(s), s
     for s in ["UNIÃO Nº 025", "Aprovação", "análise", "Saúde", "4ª Turma"]:

@@ -9,6 +9,7 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 122/2019-PGE )
 - **Ementa no catálogo:** Processo Seletivo Simplificado - PSS para a contratação de pessoal por tempo determinado (Lei Complementar 108/2005). Prazo máximo de contratação. Proibição de recontratação de pessoa que já tenha sido contratada antes de decorridos 12 meses do encerramento do contrato anterior. Análise prévia da minuta do edital pela Procuradoria-Geral do Estado. (Suspensa pela Resolução 131/2019-PGE ).
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
 - **Vínculo documental do catálogo na captura inicial:** [http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/Resolucao131de2019SuspendeOrientacao036.pdf](http://www.pge.pr.gov.br/arquivos/File/Orientacoes_Administrativas_/Resolucao131de2019SuspendeOrientacao036.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `53170f72e56f9b12cef1f78b5985a1df3a0647ad32d6d9e36943247adbacc421`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-04/OrientacaoAdministrativa036SUSPENSA.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-04/OrientacaoAdministrativa036SUSPENSA.pdf)
 
 #### Página física 1
 

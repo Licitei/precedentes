@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 183/2020-PGE )
 - **Ementa no catálogo:** Transferências Voluntárias. Licitações. Pregão Eletrônico. nº
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-08/orientacaoadministrativa042de2020.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-08/orientacaoadministrativa042de2020.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2020-08/orientacaoadministrativa042de2020.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2020-08/orientacaoadministrativa042de2020.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Ocorrência no Diário Oficial
@@ -24,7 +25,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `ac930d47ecb39a198bb1c8ad9d11befcd06f00c413c76e71f84f43e8e92b2e4d`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2020-08/orientacaoadministrativa042de2020.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2020-08/orientacaoadministrativa042de2020.pdf)
 
 #### Página física 1
 

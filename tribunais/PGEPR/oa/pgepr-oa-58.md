@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução n° 245/2022-PGE )
 - **Ementa no catálogo:** Contratação temporária. Processo Seletivo Simplificado (PSS). A adoção do modelo de contratação por tempo determinado para atender a necessidade temporária de excepcional interesse público deve obedecer ao disposto no art. 37, inciso IX, da Constituição da República, bem como ao previsto na legislação estadual de regência. A contratação temporária em atividades públicas permanentes é, em regra, vedada, revelando-se possível apenas na hipótese de atendimento de demanda eventual ou passageira (RE 658.026 – STF). A relação jurídica estabelecida entre a Administração Pública Estadual e os contratados possui natureza contratual, aplicando-se o disposto na legislação estadual de regência.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [orientacaoadministrativaa058_resolucao_2451.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-11/orientacaoadministrativaa058_resolucao_2451.pdf); confrontação [Resolução PGE 245/2022](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=276915&indice=1&totalRegistros=244&anoSpan=2022&anoSelecionado=2022&mesSelecionado=0&isPaginado=true)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [orientacaoadministrativaa058_resolucao_2451.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-11/orientacaoadministrativaa058_resolucao_2451.pdf); confrontação [Resolução PGE 245/2022](https://www.legislacao.pr.gov.br/legislacao/listarAtosAno.do?action=exibir&codAto=276915&indice=1&totalRegistros=244&anoSpan=2022&anoSelecionado=2022&mesSelecionado=0&isPaginado=true)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Descrições gráficas, marcadores de destaque e notas são editoriais. Onde o t
 
 ### Documento 1 — SHA-256 `a0ec7028752b8397b43e39a2abb4ec526d0bf012b5830ca97faa4b20830923e3`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2022-11/orientacaoadministrativaa058_resolucao_2451.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2022-11/orientacaoadministrativaa058_resolucao_2451.pdf)
 
 #### Página física 1
 

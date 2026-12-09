@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 038/2025-PGE )
 - **Ementa no catálogo:** Restos a pagar. Lei n.4.320/1964 (Art. 36) Proibição de empenho integral de despesas que ultrapassam o exercício financeiro.
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-03/orientacao_administrativa_no_096-pge.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-03/orientacao_administrativa_no_096-pge.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2025-03/orientacao_administrativa_no_096-pge.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2025-03/orientacao_administrativa_no_096-pge.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -20,7 +21,7 @@ Brasão, logomarca, molduras, cores e alinhamento foram observados nas imagens; 
 
 ### Documento — SHA-256 `db3f40795e687f57c917cde1501d89f8a078a8fc751d0943e57c9d777fc65306`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2025-03/orientacao_administrativa_no_096-pge.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2025-03/orientacao_administrativa_no_096-pge.pdf)
 
 #### Página física 1
 

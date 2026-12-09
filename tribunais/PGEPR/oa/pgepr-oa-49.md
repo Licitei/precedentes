@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editado pela Resolução nº 154/2021 - PGE )
 - **Ementa no catálogo:** LIBERDADE RELIGIOSA - INGRESSO E EXERCÍCIO EM CARGOS PÚBLICOS. Escusa de consciência por força de crença religiosa como justificativa para a realização de etapa de concurso público em horário diverso daquele previsto em edital ou para a fixação de critérios alternativos para o regular exercício dos deveres funcionais inerentes aos cargos públicos. Teses fixadas pelo STF com repercussão geral (Recursos Extraordinários n°s 611.874/DF e 1.099.099/SP).
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa049.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa049.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa049.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa049.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -22,7 +23,7 @@ A página 1 imprime “a Administraçã Pública” na tese citada; preservou-se
 
 ### Documento 1 — SHA-256 `5854d12455eb51705c5e1b5f9c5c3e166e52aa4da86a5d4c5c723531c7088dd9`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2021-10/OrientacaoAdministrativa049.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2021-10/OrientacaoAdministrativa049.pdf)
 
 #### Página física 1
 

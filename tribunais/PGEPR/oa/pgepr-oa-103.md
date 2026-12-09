@@ -9,7 +9,8 @@
 - **Situação no catálogo:** PDF (Editada pela Resolução nº 219/2026-PGE )
 - **Ementa no catálogo:** • MARCO REGULATÓRIO DAS ORGANIZAÇÕES DA SOCIEDADE CIVIL – MROSC (LEI FEDERAL N.º 13.019/2014 E DECRETO ESTADUAL N.º 3.513/2016) • ACORDO DE COOPERAÇÃO SEM TRANSFERÊNCIA DE RECURSOS FINANCEIROS E SEM COMPARTILHAMENTO PATRIMONIAL • CHAMAMENTO PÚBLICO DISPENSADO POR FORÇA DE LEI (ART. 29 DA LEI N.º 13.019/2014 E ART. 32 DO DECRETO N.º 3.513/2016) • EXCEÇÕES: SUBMISSÃO OBRIGATÓRIA AO RITO DO ART. 32 DA LEI N.º 13.019/2014 NOS CASOS DE COMPARTILHAMENTO PATRIMONIAL, ALTA COMPLEXIDADE OU CESSÃO DE SERVIDORES ESTADUAIS • PUBLICAÇÃO OBRIGATÓRIA DO EXTRATO NO DIOE/PR COM CITAÇÃO EXPRESSA DO ART. 29 COMO CONDIÇÃO DE EFICÁCIA (ART. 38 DA LEI N.o 13.019/2014 E ART. 19 DO DECRETO N.º 3.513/2016) • DISPENSA DE CADASTRAMENTO NO SISTEMA INTEGRADO DE TRANSFERÊNCIAS (SIT/TCE-PR) CONFORME ART. 1.º, § 4.º, DA RESOLUÇÃO N.º 140/2026 – TCE/PR
 - **Fonte:** [PGE/PR — Orientações Administrativas](https://www.pge.pr.gov.br/Pagina/Orientacoes-Administrativas)
-- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-10/resol_219-2026-_dioe-12.239.pdf](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-10/resol_219-2026-_dioe-12.239.pdf)
+- **Atualização de vínculo (09/12/2026):** os PDFs antes ligados em `/sites/default/arquivos_restritos/` respondem HTTP 404; os links apontam agora para o caminho atual do catálogo (`/sites/pge/`), cujos PDFs têm o mesmo SHA-256 das capturas registradas.
+- **Vínculo documental do catálogo na captura inicial:** [https://www.pge.pr.gov.br/sites/pge/files/documento/2026-10/resol_219-2026-_dioe-12.239.pdf](https://www.pge.pr.gov.br/sites/pge/files/documento/2026-10/resol_219-2026-_dioe-12.239.pdf)
 - **Captura do catálogo:** HTTP 200; 176692 bytes; SHA-256 `dca05a584057cdec29ee9a062ae6782487f7772f65db79a7e9bef12b59193b17`
 
 ## Transcrição visual e revisão independente
@@ -22,7 +23,7 @@ A fonte contém a Resolução nº 219/2026-PGE nas páginas 1–5, que edita a O
 
 ### Documento — SHA-256 `ee9ae3ec4dd5c95616fab6d2e4a6458f0a9a429f6b204c0f60551a472aa0c8d1`
 
-- [Fonte oficial](https://www.pge.pr.gov.br/sites/default/arquivos_restritos/files/documento/2026-10/resol_219-2026-_dioe-12.239.pdf)
+- [Fonte oficial](https://www.pge.pr.gov.br/sites/pge/files/documento/2026-10/resol_219-2026-_dioe-12.239.pdf)
 
 #### Página física 1
 
