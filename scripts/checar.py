@@ -73,7 +73,7 @@ RE_FONTE = re.compile(r"^\s*- \*\*Fonte[^*]*\*\*(.*)$", re.M)
 RE_URL = re.compile(r"https?://[^\s)<>\"\]]+")
 INDICE = RAIZ / "indice.jsonl.gz"
 RE_DOC = re.compile(r"^## Documento publicado em (\d{2})/(\d{2})/(\d{4})\s*$(.*?)(?=^## |\Z)", re.M | re.S)
-RE_SHA = re.compile(r"\b[0-9a-f]{64}\b")
+RE_SHA = re.compile(r"\b[0-9a-fA-F]{64}\b")
 
 
 def br(n: int) -> str:
@@ -155,7 +155,7 @@ class Resultado:
         self.avisos.append(msg)
 
 
-def varrer() -> Resultado:
+def varrer(com_indice: bool = False) -> Resultado:
     r = Resultado()
     r.dirs = {p.name for p in TRIBUNAIS.iterdir() if p.is_dir()}
     for raiz, dirs, arquivos in os.walk(TRIBUNAIS):
@@ -200,7 +200,8 @@ def varrer() -> Resultado:
                 r.erro(f"{rel(p)}: Identificador `{ident}` repetido (já em {r.ids[ident]})")
             else:
                 r.ids[ident] = rel(p)
-                r.registros[ident] = registro(p, ident, texto, dados)
+                if com_indice:
+                    r.registros[ident] = registro(p, ident, texto, dados)
             if ident != nome[:-3]:
                 r.nome_diferente += 1
                 r.erro(f"{rel(p)}: Identificador `{ident}` diferente do nome do arquivo")
@@ -320,26 +321,30 @@ def linhas_indice(r: Resultado) -> bytes:
     )
 
 
-def indice(r: Resultado, escrever: bool, conferir: bool) -> None:
+def indice(r: Resultado, escrever: bool) -> None:
+    """Regrava o índice se pedido; em seguida confere o versionado contra as fichas."""
     esperado = linhas_indice(r)
     if escrever:
         buf = io.BytesIO()
         with gzip.GzipFile(filename="", mode="wb", fileobj=buf, compresslevel=9, mtime=0) as gz:
             gz.write(esperado)
         INDICE.write_bytes(buf.getvalue())
-    if not conferir:
-        return
     if not INDICE.exists():
         r.erro(f"{rel(INDICE)} não existe (rode --indice)")
         return
-    atual = gzip.decompress(INDICE.read_bytes())
+    try:
+        atual = gzip.decompress(INDICE.read_bytes())
+    except (OSError, EOFError) as e:
+        r.erro(f"{rel(INDICE)}: gzip inválido ({e}; rode --indice)")
+        return
+    if atual != esperado:
+        r.erro(f"{rel(INDICE)} diverge das fichas (rode --indice)")
+        return
     linhas = [json.loads(l) for l in atual.splitlines()]
     total, orgaos = sum(r.por_orgao.values()), len(r.por_orgao)
     n_orgaos = len({l["orgao"]["sigla"] for l in linhas})
     if (len(linhas), n_orgaos) != (total, orgaos):
         r.erro(f"{rel(INDICE)}: {br(len(linhas))} linhas em {n_orgaos} órgãos; contagem dá {br(total)} em {orgaos}")
-    if atual != esperado:
-        r.erro(f"{rel(INDICE)} diverge das fichas (rode --indice)")
 
 
 # --- Links (opcional) -------------------------------------------------------
@@ -434,9 +439,10 @@ def main() -> int:
     if a.autoteste:
         return 0
 
-    r = varrer()
+    r = varrer(a.indice or a.conferir)
     checar_documentos(r, a.escrever, a.data)
-    indice(r, a.indice, a.conferir or a.indice)
+    if a.indice or a.conferir:
+        indice(r, a.indice)
 
     total = sum(r.por_orgao.values())
     print(f"Contagem: {br(total)} IDs únicos em {len(r.por_orgao)} órgãos; "
